@@ -6,7 +6,169 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 16:58:43 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:23:10 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">eefc12e5a3e5</guid>
+<pubDate>Mon, 30 Nov 2026 00:23:09 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">eca589eab183</guid>
+<pubDate>Mon, 30 Nov 2026 00:23:08 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
+<link>https://t.me/DeepStateUA/24041</link>
+<guid isPermaLink="false">700f51d37a3a</guid>
+<pubDate>Mon, 30 Nov 2026 00:14:01 +0000</pubDate>
+<category>Front line changes</category>
+<description>DeepState · Білогір&#39;я</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Пермском крае горел «Электротяжмаш-Привод» в городе Лысьва, один из крупнейших в РФ заводов тяжелого электрического машиностроения, — OSINT-анализ ASTRA В МЧС Пермского края сообщили, </title>
+<link>https://t.me/astrapress/132574</link>
+<guid isPermaLink="false">5daa6aaf117f</guid>
+<pubDate>Sun, 29 Nov 2026 23:56:54 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Perm krai, Tatarstan</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Лавров заявил, что Европа планирует вооруженный конфликт с Россией «на горизонте 3-5 лет» Об это глава МИД РФ заявил в статье для «Ведомостей».</title>
+<link>https://t.me/astrapress/132572</link>
+<guid isPermaLink="false">241e70137019</guid>
+<pubDate>Sun, 29 Nov 2026 22:13:09 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Moscow, Kyiv</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
+<link>https://t.me/DeepStateUA/24039</link>
+<guid isPermaLink="false">7296768e150f</guid>
+<pubDate>Sun, 29 Nov 2026 22:03:01 +0000</pubDate>
+<category>Front line changes</category>
+<description>DeepState · Щербаків</description>
+</item>
+
+<item>
+<title>[Media] Russia attacked Ukraine with over 3,500 drones, bombs, missiles in past week, Zelensky says</title>
+<link>https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/</link>
+<guid isPermaLink="false">89ff04029e4e</guid>
+<pubDate>Sun, 29 Nov 2026 21:03:24 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>The Kyiv Independent · &#34;The Russians are trying to take advantage of the approaching cold weather to attack energy infrastructure and other critical facilities,&#34; Zelensky said.</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 136 combat clashes · 154 guided aerial bombs dropped · 5,258 kamikaze drones used · 1,750 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43026</link>
+<guid isPermaLink="false">5d17a62da7e0</guid>
+<pubDate>Sun, 29 Nov 2026 20:04:23 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Russian strike on apartment building in Dnipro kills one, injures two</title>
+<link>https://www.ukrinform.net/rubric-ato/4189871-russian-strike-on-apartment-building-in-dnipro-kills-one-injures-two.html</link>
+<guid isPermaLink="false">eb8e961768aa</guid>
+<pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · One person was killed and two others injured in a Russian strike on Dnipro on Sunday, November 29. · Dnipro</description>
+</item>
+
+<item>
+<title>[Media] Russian attack injures child, damages homes in Lviv community</title>
+<link>https://www.ukrinform.net/rubric-ato/4189869-russian-attack-injures-child-damages-homes-in-lviv-community.html</link>
+<guid isPermaLink="false">aa81801e6713</guid>
+<pubDate>Sun, 29 Nov 2026 19:28:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A five-year-old boy was injured and homes were damaged in a Russian attack on the Lviv community. · Lviv</description>
+</item>
+
+<item>
+<title>[Unconfirmed] ВС РФ атаковали Львов, пострадал 5-летний мальчик, — власти По данным мэра Львова Андрея Садового, в результате удара ВС РФ по селу Збиранка (входит в административную часть Львова) повр</title>
+<link>https://t.me/astrapress/132564</link>
+<guid isPermaLink="false">fabb17d8e3cc</guid>
+<pubDate>Sun, 29 Nov 2026 19:14:17 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Lviv</description>
+</item>
+
+<item>
+<title>[Media] Russian invaders hit hospital in Kharkiv with drone</title>
+<link>https://www.ukrinform.net/rubric-ato/4189859-russian-invaders-hit-hospital-in-kharkiv-with-drone.html</link>
+<guid isPermaLink="false">02d0d353745b</guid>
+<pubDate>Sun, 29 Nov 2026 18:19:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A Russian drone struck a medical facility in Kharkiv&#39;s Nemyshlianskyi district. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Ukraine war latest: Ukraine hits Russia&#39;s elite &#39;Rubicon&#39; drone unit base in occupied Zaporizhzhia Oblast</title>
+<link>https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/</link>
+<guid isPermaLink="false">89f2d26bc794</guid>
+<pubDate>Sun, 29 Nov 2026 17:56:34 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>The Kyiv Independent · Key developments on Nov. · Zaporizhzhia, Odesa</description>
+</item>
+
+<item>
+<title>[Media] Russian forces strike Vinnytsia, damage industrial facility, hospital</title>
+<link>https://www.ukrinform.net/rubric-ato/4189858-russian-forces-strike-vinnytsia-damage-industrial-facility-hospital.html</link>
+<guid isPermaLink="false">9ca591e4db91</guid>
+<pubDate>Sun, 29 Nov 2026 17:53:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces have attacked Vinnytsia, damaging an industrial facility and a medical institution. · Vinnytsia</description>
+</item>
+
+<item>
+<title>[Media] Russian strike hits apartment building in central Dnipro, child injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4189855-russian-strike-hits-apartment-building-in-central-dnipro-child-injured.html</link>
+<guid isPermaLink="false">8022b604e1aa</guid>
+<pubDate>Sun, 29 Nov 2026 17:26:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces have struck Dnipro, sparking a fire in a residential building and injuring a child. · Dnipro</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 19 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/69466</link>
+<guid isPermaLink="false">f193a085ec51</guid>
+<pubDate>Sun, 29 Nov 2026 17:20:26 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Kursk oblast, Oryol oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks injure 13 in Rivne region in one day</title>
+<link>https://www.ukrinform.net/rubric-ato/4189850-russian-attacks-injure-13-in-rivne-region-in-one-day.html</link>
+<guid isPermaLink="false">45aa3085f255</guid>
+<pubDate>Sun, 29 Nov 2026 17:01:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · In the Rivne region, 13 people were injured as a result of Russian strikes throughout the day; five of them are in a serious condition. · Rivne</description>
+</item>
+
+<item>
+<title>[Media] Russian attack on Zaporizhzhia injures two</title>
+<link>https://www.ukrinform.net/rubric-ato/4189848-russian-attack-on-zaporizhzhia-injures-two.html</link>
+<guid isPermaLink="false">8718b759dbe9</guid>
+<pubDate>Sun, 29 Nov 2026 16:28:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Two people have been injured as a result of a Russian strike on the Voznesenivskyi district of Zaporizhzhia. · Zaporizhzhia</description>
+</item>
 
 <item>
 <title>[Media] 13 injured as Russia terrorizes Kharkiv in daytime attacks</title>
@@ -1194,168 +1356,6 @@
 <pubDate>Fri, 27 Nov 2026 13:59:05 +0000</pubDate>
 <category>Strikes in Russia and occupied territory</category>
 <description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Russian drone attack on Kremenchuk injures two</title>
-<link>https://www.ukrinform.net/rubric-ato/4189308-russian-drone-attack-on-kremenchuk-injures-two.html</link>
-<guid isPermaLink="false">7a75c48e51c6</guid>
-<pubDate>Fri, 27 Nov 2026 13:35:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · In Kremenchuk, in the Poltava region, a 55-year-old woman and a 17-year-old girl were injured as a result of Russian shelling. · Poltava</description>
-</item>
-
-<item>
-<title>[Media] Russian strike hits infrastructure in Zhytomyr region, leaving people injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4189286-russian-strike-hits-infrastructure-in-zhytomyr-region-leaving-people-injured.html</link>
-<guid isPermaLink="false">61be8298e036</guid>
-<pubDate>Fri, 27 Nov 2026 13:00:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces attacked an infrastructure facility in the Malyn community of the Zhytomyr region. · Zhytomyr</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Восемь человек пострадали при сегодняшних атаках ВСУ на Белгородскую область, — оперштаб В результате ударов беспилотников ранения получили шесть мужчин и две женщины.</title>
-<link>https://t.me/astrapress/132376</link>
-<guid isPermaLink="false">1ff909e867db</guid>
-<pubDate>Fri, 27 Nov 2026 12:31:28 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Belgorod oblast, Tatarstan</description>
-</item>
-
-<item>
-<title>[Media] Russian strike on enterprise in Nizhyn kills two, injures four</title>
-<link>https://www.ukrinform.net/rubric-ato/4189261-russian-strike-on-enterprise-in-nizhyn-kills-two-injures-four.html</link>
-<guid isPermaLink="false">df2f3de0e6a5</guid>
-<pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces struck an enterprise in the city of Nizhyn, Chernihiv region. · Chernihiv</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian forces strike Russian oil facilities, defense industry plants, military airfields over past week</title>
-<link>https://www.ukrinform.net/rubric-ato/4189251-ukrainian-forces-strike-russian-oil-facilities-defense-industry-plants-military-airfields-over-past-week.html</link>
-<guid isPermaLink="false">8b19c101d244</guid>
-<pubDate>Fri, 27 Nov 2026 11:39:00 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ukrinform · This week, the Ukrainian Defense Forces struck Russian oil facilities, plants involved in explosives production and other facilities supporting the war effort, as well as military airfields and aircraft.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Два человека погибли, еще 10 пострадали в результате российских ударов в Харьковской и Черниговской областях, а также в Днепре, — власти В Изюме Харьковской области в результате комбинир</title>
-<link>https://t.me/astrapress/132366</link>
-<guid isPermaLink="false">c147bf363432</guid>
-<pubDate>Fri, 27 Nov 2026 11:24:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kharkiv, Dnipro</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Один человек пострадал в результате падения обломков БПЛА в Санкт-Петербурге, — власти Женщина пострадала в Петербурге в результате падения обломков БПЛА в ЖК «Шуваловский» на улице Лиди</title>
-<link>https://t.me/astrapress/132364</link>
-<guid isPermaLink="false">7e3723d9f376</guid>
-<pubDate>Fri, 27 Nov 2026 11:04:48 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · St Petersburg</description>
-</item>
-
-<item>
-<title>[Media] Russian strikes hit railways and energy infrastructure in nine Ukrainian regions overnight – PM Koretskyi</title>
-<link>https://www.ukrinform.net/rubric-ato/4189218-russian-strikes-hit-railways-and-energy-infrastructure-in-nine-ukrainian-regions-overnight-pm-koretskyi.html</link>
-<guid isPermaLink="false">baf9a57f97ba</guid>
-<pubDate>Fri, 27 Nov 2026 10:43:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Russian forces targeted infrastructure, industrial facilities and residential buildings in nine Ukrainian regions overnight on November 27, leaving one person dead and at least six others injured.</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks kill 6, injure 25 across Ukraine over past day, power outages across 6 oblasts</title>
-<link>https://kyivindependent.com/russian-attacks-kill-6-injure-25-across-ukraine-over-past-day-power-outages-across-6-oblasts/</link>
-<guid isPermaLink="false">a51b72c3a49f</guid>
-<pubDate>Fri, 27 Nov 2026 09:59:41 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · Russian forces launched 155 drones, including 83 jet-powered ones, Gerbera drones and Parodiya decoys at Ukraine overnight on Nov.</description>
-</item>
-
-<item>
-<title>[Media] Explosions rock Russian plant producing components for Iskander missile fuel</title>
-<link>https://www.ukrinform.net/rubric-ato/4189183-explosions-rock-russian-plant-producing-components-for-iskander-missile-fuel.html</link>
-<guid isPermaLink="false">7f25af5776ce</guid>
-<pubDate>Fri, 27 Nov 2026 09:48:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Ukrinform · Drones attacked the Russian city of Yefremov in the Tula region overnight on November 27, with explosions reported near a local synthetic rubber plant. · Tula oblast</description>
-</item>
-
-<item>
-<title>[Media] War update: 136 clashes on front line over past day, two sectors see fiercest fighting</title>
-<link>https://www.ukrinform.net/rubric-ato/4189177-war-update-136-clashes-on-front-line-over-past-day-two-sectors-see-fiercest-fighting.html</link>
-<guid isPermaLink="false">78ece696036e</guid>
-<pubDate>Fri, 27 Nov 2026 09:20:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · A total of 136 combat engagements took place between the Ukrainian Defense Forces and Russian troops over the past day, with the heaviest Russian pressure concentrated on the Pokrovsk and Kostiantynivka sectors. · Pokrovsk, Kostiantynivka</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks cause power outages in six regions, with Dnipropetrovsk and Kherson most affected</title>
-<link>https://www.ukrinform.net/rubric-economy/4189163-russian-attacks-cause-power-outages-in-six-regions-with-dnipropetrovsk-and-kherson-most-affected.html</link>
-<guid isPermaLink="false">dc2404d66539</guid>
-<pubDate>Fri, 27 Nov 2026 09:06:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Consumers in six Ukrainian regions remained without electricity as of the morning of November 27 following Russian attacks, with significant outages reported in the Dnipropetrovsk and Kherson regions. · Dnipropetrovsk oblast, Kherson</description>
-</item>
-
-<item>
-<title>[Media] Russian forces launch nearly 60 strikes on Sumy region in 24 hours, injuring one</title>
-<link>https://www.ukrinform.net/rubric-ato/4189129-russian-forces-launch-nearly-60-strikes-on-sumy-region-in-24-hours-injuring-one.html</link>
-<guid isPermaLink="false">07adf81a216b</guid>
-<pubDate>Fri, 27 Nov 2026 08:58:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Over the course of 24 hours, from the morning of 26 November to the morning of 27 November, Russian invaders carried out nearly 60 strikes on 22 settlements in the Sumy region; one person was injured. · Sumy</description>
-</item>
-
-<item>
-<title>[Media] Air defences shoot down 110 of 155 Russian drones launched against Ukraine overnight</title>
-<link>https://www.ukrinform.net/rubric-ato/4189128-air-defences-shoot-down-110-of-155-russian-drones-launched-against-ukraine-overnight.html</link>
-<guid isPermaLink="false">06e087ea5bd9</guid>
-<pubDate>Fri, 27 Nov 2026 08:27:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Air defence forces shot down 110 drones used by the Russian army to attack Ukraine on the night of 27 November.</description>
-</item>
-
-<item>
-<title>[Media] Russian strike hits petrol station in Kharkiv</title>
-<link>https://www.ukrinform.net/rubric-ato/4189124-russian-strike-hits-petrol-station-in-kharkiv.html</link>
-<guid isPermaLink="false">e381de917b1c</guid>
-<pubDate>Fri, 27 Nov 2026 07:58:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Russian troops have attacked a petrol station in Kharkiv. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] General Staff: Russia has lost 1,648,161 troops in Ukraine since Feb. 24, 2022</title>
-<link>https://kyivindependent.com/general-staff-russia-has-lost-1-648-161-troops-in-ukraine-since-feb-24-2022/</link>
-<guid isPermaLink="false">a2d70b02fe9e</guid>
-<pubDate>Fri, 27 Nov 2026 07:34:52 +0000</pubDate>
-<category>Claimed losses</category>
-<description>The Kyiv Independent · The number includes 2,262 casualties that Russian forces suffered over the past day.</description>
-</item>
-
-<item>
-<title>[Media] Russian shelling of Dnipropetrovsk region kills one, injures several in more than 20 attacks</title>
-<link>https://www.ukrinform.net/rubric-ato/4189122-russian-shelling-of-dnipropetrovsk-region-kills-one-injures-several-in-more-than-20-attacks.html</link>
-<guid isPermaLink="false">422ede0f2105</guid>
-<pubDate>Fri, 27 Nov 2026 07:32:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian invaders have launched more than 20 further drone attacks on five districts in the Dnipropetrovsk region, resulting in damage, one fatality and two people injured. · Dnipropetrovsk oblast</description>
-</item>
-
-<item>
-<title>[Media] Russia loses 2,262 more soldiers in war against Ukraine</title>
-<link>https://www.ukrinform.net/rubric-ato/4189118-russia-loses-2262-more-soldiers-in-war-against-ukraine.html</link>
-<guid isPermaLink="false">55689d5283ca</guid>
-<pubDate>Fri, 27 Nov 2026 07:02:00 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Ukrinform · Between 24 February 2022 and 27 November 2026, Russian forces lost approximately 1,648,161 personnel, of whom 2,262 were lost in the last 24 hours.</description>
 </item>
 
 </channel>
