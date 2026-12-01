@@ -1,6 +1,424 @@
 {
- "generated_at": "2026-11-30 11:44",
+ "generated_at": "2026-12-01 02:20",
  "days": [
+  {
+   "date": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/132657",
+     "quote": "ВС РФ сбросили на Изюм Харьковской области 9 КАБов, пострадали десять человек, среди них ребенок, — ОВА «В результате обстрела пострадали 10 человек, среди которых 9-летняя девочка.",
+     "time": "00:56",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kharkiv"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T22:56:19+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "6b69b1c554e8"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/132660",
+     "quote": "Из 55 стратегических бомбардировщиков Ту-95МС в строю у РФ осталось только 24.",
+     "time": "02:14",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [
+      {
+       "name": "Kh-101/Kh-555 cruise missile"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Saratov oblast",
+      "Ryazan oblast",
+      "Moscow",
+      "Samara oblast",
+      "Tatarstan"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-01T00:14:45+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "6058427ae876"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "strikes_in_russia",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/132668",
+     "quote": "В Ленинградской области объявлена опасность БПЛА, губернатор заявил о шести сбитых дронах Александр Дрозденко предупредил, что возможно понижение скорости мобильного интернета.",
+     "time": "03:32",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Leningrad oblast",
+      "St Petersburg"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-01T01:32:58+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "0daa1bd436ac"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "losses_claimed",
+     "source_id": "oryx_russia",
+     "source_name": "Oryx (Russian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+     "quote": "Russia - 24341, of which: destroyed: 19294, damaged: 1012, abandoned: 1193, captured: 2842",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Russia",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 24341,
+      "destroyed": 19294,
+      "damaged": 1012,
+      "abandoned": 1193,
+      "captured": 2842
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 4461
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 2434
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 6503
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 757
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 64
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 442
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 323
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 743
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 47
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 183
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 622
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1074
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 652
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 71
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 12
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 471
+      },
+      {
+       "label": "Radars",
+       "count": 144
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 107
+      },
+      {
+       "label": "Aircraft",
+       "count": 209
+      },
+      {
+       "label": "Helicopters",
+       "count": 188
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 26
+      },
+      {
+       "label": "Naval Ships and Submarines",
+       "count": 41
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 4769
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-01T02:20:18.771534+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "e5ef1129a92f"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "losses_claimed",
+     "source_id": "oryx_ukraine",
+     "source_name": "Oryx (Ukrainian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+     "quote": "Ukraine - 12416, of which: destroyed: 9791, damaged: 730, abandoned: 694, captured: 1201",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Ukraine",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 12416,
+      "destroyed": 9791,
+      "damaged": 730,
+      "abandoned": 694,
+      "captured": 1201
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 1476
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 568
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 1628
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 1494
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 1022
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 2237
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 105
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 304
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 19
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 37
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 308
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1012
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 138
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 8
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 51
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 179
+      },
+      {
+       "label": "Radars And Communications Equipment",
+       "count": 152
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 12
+      },
+      {
+       "label": "Aircraft",
+       "count": 122
+      },
+      {
+       "label": "Helicopters",
+       "count": 59
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 29
+      },
+      {
+       "label": "Naval Ships",
+       "count": 44
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 1413
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-01T02:20:19.333403+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "e45f1e758115"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "weapons_deliveries",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-society/4189902-ukraine-receives-six-more-eutrained-dogs-to-detect-missiles-and-explosives.html",
+     "quote": "Ukraine receives six more EU-trained dogs to detect missiles and explosives",
+     "time": "01:33",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Six search dogs trained under a European Commission project have been handed over to a specialized demining unit of the National Guard of Ukraine.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T23:33:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "1f39507a738f"
+    },
+    {
+     "date": "2026-12-01",
+     "category": "weapons_deliveries",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-polytics/4189993-belgium-applies-lessons-from-ukraine-war-to-its-f16-fighter-jets-defense-minister.html",
+     "quote": "Belgium applies lessons from Ukraine war to its F-16 fighter jets – defense minister",
+     "time": "02:25",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "The Belgian Air Force has equipped its F-16 fighter jets deployed on a mission to protect the airspace of the Baltic states with Belgian-made laser-guided rockets to improve their ability to counter Russian attack drones.",
+     "weapons": [
+      {
+       "name": "F-16"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-01T00:25:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "af4974fb58b4"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "events": [
@@ -31,6 +449,34 @@
      "detail_en": null,
      "locations_en": null,
      "id": "e27fdf4ca409"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "air_attack",
+     "source_id": "mod_russia",
+     "source_name": "Ministry of Defence of Russia",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/mod_russia/69490",
+     "quote": "📆 Главное за день ▫️ Новые имена в гвардейском строю: 155-й зенитный ракетный полк и 6-я мотострелковая дивизия стали «гвардейскими».",
+     "time": null,
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "strike, as claimed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T18:33:06+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "4edca62eedad"
     },
     {
      "date": "2026-11-30",
@@ -151,6 +597,66 @@
      "detail_en": null,
      "locations_en": null,
      "id": "71efc91f67cb"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "air_attack",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190102-russian-drone-strikes-polish-medical-missions-vehicle-in-kharkiv.html",
+     "quote": "Russian drone strikes Polish medical mission’s vehicle in Kharkiv",
+     "time": "16:40",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "A Russian drone struck a vehicle belonging to a Polish medical mission in Kharkiv.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kharkiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T14:40:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "327eef7ad105"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "air_attack",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190215-russian-attack-on-odesa-region-infrastructure-facility-sparks-fire-now-extinguished.html",
+     "quote": "Russian attack on Odesa region infrastructure facility sparks fire, now extinguished",
+     "time": "22:04",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "On Monday, 30 November, Russian invaders attacked an infrastructure facility in the Odesa region, causing a fire.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Odesa"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T20:04:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "c7525d8630ee"
     },
     {
      "date": "2026-11-30",
@@ -519,6 +1025,283 @@
     },
     {
      "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190046-russian-strike-on-kamianske-injures-three-in-dnipropetrovsk-region.html",
+     "quote": "Russian strike on Kamianske injures three in Dnipropetrovsk region",
+     "time": "14:58",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "The Russian Federation’s army attacked Kamianske in the Dnipropetrovsk region.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Dnipropetrovsk oblast"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T12:58:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "f7d31e571f65"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190113-russian-drone-strikes-car-in-kramatorsk-killing-three-civilians.html",
+     "quote": "Russian drone strikes car in Kramatorsk, killing three civilians",
+     "time": "17:00",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "A Russian drone struck a car in Kramatorsk, Donetsk region, killing three civilians.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kramatorsk",
+      "Donetsk oblast"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T15:00:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "5087b2ba2956"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190135-injury-toll-in-russian-strike-on-chuhuiv-rises-to-two-one-person-killed.html",
+     "quote": "Injury toll in Russian strike on Chuhuiv rises to two, one person killed",
+     "time": "17:40",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "The number of people injured in a Russian strike on Chuhuiv, Kharkiv region, has risen to two, while one person was killed.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kharkiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T15:40:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "0b129fd4f471"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190138-russian-drone-attack-on-kharkiv-leaves-five-civilians-injured.html",
+     "quote": "Russian drone attack on Kharkiv leaves five civilians injured",
+     "time": "18:00",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Russian forces have carried out another drone strike on Kharkiv, leaving five people injured.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kharkiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T16:00:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "0e500be03870"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190170-kharkiv-hit-by-13-drone-strikes-seven-people-injured.html",
+     "quote": "Kharkiv hit by 13 drone strikes, seven people injured",
+     "time": "19:37",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Russian forces have carried out 13 strikes on Kharkiv since 10:00 on Monday, mostly using FPV drones as well as Geran-type UAVs.",
+     "weapons": [
+      {
+       "name": "FPV drone"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kharkiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T17:37:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "887decd20ff6"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen/",
+     "quote": "'You try not to look at the face' — killing Russian soldiers from behind a screen",
+     "time": "20:46",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Editor's note: Some of the former drone pilots interviewed for this story are identified by their first names or call signs due to security concerns amid the ongoing war.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T18:46:37+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "9c1d64e31827"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190213-russian-drone-strikes-ninestorey-apartment-building-in-kharkivs-saltivskyi-district.html",
+     "quote": "Russian drone strikes nine-storey apartment building in Kharkiv’s Saltivskyi district",
+     "time": "21:28",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "In the Saltivskyi district of Kharkiv, the Russians struck a nine-storey block of flats with a drone.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kharkiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T19:28:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "79a3101f2123"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190222-russian-drone-strike-kills-man-in-bilenke-zaporizhzhia-region.html",
+     "quote": "Russian drone strike kills man in Bilenke, Zaporizhzhia region",
+     "time": "23:26",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "A man has been killed in the village of Bilenke, in the Zaporizhzhia region, following a strike by a Russian drone.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T21:26:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "3d1611caac96"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/132651",
+     "quote": "ВС РФ атаковали здание первого советского небоскреба в Харькове.",
+     "time": "23:58",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [
+      {
+       "name": "Guided aerial bomb (KAB/FAB)"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kharkiv"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T21:58:03+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "5481e7ef5c5c"
+    },
+    {
+     "date": "2026-11-30",
      "category": "strikes_in_russia",
      "source_id": "mod_russia",
      "source_name": "Ministry of Defence of Russia",
@@ -563,6 +1346,42 @@
     {
      "date": "2026-11-30",
      "category": "strikes_in_russia",
+     "source_id": "mod_russia",
+     "source_name": "Ministry of Defence of Russia",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/mod_russia/69488",
+     "quote": "⚡️ В течение дня в период с 8.00 мск до 20.00 мск дежурными силами ПВО перехвачен и уничтожен 41 украинский беспилотный летательный аппарат самолетного типа над территориями Белгородской, Брянской, Курской, Орловской областей и Республики Крым.",
+     "time": null,
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "UAVs intercepted, as claimed (8:00 to 20:00 MSK)",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "intercepted_claimed": 41
+     },
+     "breakdown": [],
+     "locations": [
+      "Belgorod oblast",
+      "Bryansk oblast",
+      "Kursk oblast",
+      "Oryol oblast",
+      "Crimea"
+     ],
+     "lang": "ru",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-11-30T17:42:35+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "e085047470f8"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "strikes_in_russia",
      "source_id": "generalstaff",
      "source_name": "General Staff of the Armed Forces of Ukraine",
      "source_side": "ua_official",
@@ -590,6 +1409,103 @@
      "detail_en": null,
      "locations_en": null,
      "id": "af160599540d"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "strikes_in_russia",
+     "source_id": "generalstaff",
+     "source_name": "General Staff of the Armed Forces of Ukraine",
+     "source_side": "ua_official",
+     "source_url": "https://t.me/GeneralStaffZSU/43036",
+     "quote": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+     "time": null,
+     "actor": "Ukraine (General Staff)",
+     "target": "Russia",
+     "action": "strike, as claimed",
+     "detail": null,
+     "weapons": [
+      {
+       "name": "Guided aerial bomb (KAB/FAB)"
+      },
+      {
+       "name": "Neptune cruise missile"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Volgograd oblast",
+      "Crimea"
+     ],
+     "lang": "uk",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T17:15:17+00:00",
+     "source_tier": "operational",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "6a87dee047ad"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "strikes_in_russia",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190076-ukrainian-forces-strike-yeysk-airfield-in-russias-krasnodar-krai.html",
+     "quote": "Ukrainian forces strike Yeysk airfield in Russia’s Krasnodar Krai",
+     "time": "15:18",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": null,
+     "detail": "Ukraine’s Defense Forces have struck Yeysk airfield in Russia’s Krasnodar Krai.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Yeysk",
+      "Krasnodar krai"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T13:18:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "c0c6e303ca6a"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "strikes_in_russia",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-polytics/4190081-ukraine-could-have-retained-its-nuclear-arsenal-strategically-but-not-economically-general-nazarov.html",
+     "quote": "Ukraine could have retained its nuclear arsenal strategically, but not economically – General Nazarov",
+     "time": "15:39",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": null,
+     "detail": "In the early 1990s, Ukraine lacked the economic, technical and organizational capabilities to retain its nuclear arsenal.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T13:39:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "ba0bca06de94"
     },
     {
      "date": "2026-11-30",
@@ -717,6 +1633,66 @@
     },
     {
      "date": "2026-11-30",
+     "category": "front_line",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190092-ukrainian-forces-repel-russian-mechanized-assault-in-huliaipole-sector.html",
+     "quote": "Ukrainian forces repel Russian mechanized assault in Huliaipole sector",
+     "time": "16:20",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Ukraine’s Defense Forces have repelled an enemy mechanized assault in the Huliaipole sector.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Huliaipole"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T14:20:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "c7540065467c"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "front_line",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4190177-khartiia-fighters-capture-seven-russian-soldiers-in-underground-gas-pipeline-on-kupiansk-axis.html",
+     "quote": "Khartiia fighters capture seven Russian soldiers in underground gas pipeline on Kupiansk axis",
+     "time": "20:21",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Fighters of the 13th National Guard Brigade Khartiia stormed a Russian barricade inside an underground gas pipeline on the Kupiansk axis as part of Operation Veles, resulting in seven Russian soldiers surrendering.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kupiansk"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T18:21:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "8e0d9faf60c2"
+    },
+    {
+     "date": "2026-11-30",
      "category": "front_activity",
      "source_id": "generalstaff",
      "source_name": "General Staff of the Armed Forces of Ukraine",
@@ -756,6 +1732,40 @@
       "Chernihiv oblast: населені пункти Кореньок, Товстодубове, Нескучне, Бачівськ, Сопич, Отруба, Кружок, Степанівка, Бруски, Тополя, Лужки, Дорошівка, Фотовиж, Волфине, Гаврилова Слобода, Яструбщина, Середина-Буда, Герасимівка, Малушине, Безсалівка Сумської області, Михальчина-Слобода"
      ],
      "id": "6d4199dde80c"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "front_activity",
+     "source_id": "generalstaff",
+     "source_name": "General Staff of the Armed Forces of Ukraine",
+     "source_side": "ua_official",
+     "source_url": "https://t.me/GeneralStaffZSU/43037",
+     "quote": "Оперативна інформація станом на 22:00 30.11.2026 щодо російського вторгнення Загалом від початку цієї доби відбулося 93 бойові зіткнення.",
+     "time": "22:00",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "since 00:00, as of 22:00",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "clashes": 93,
+      "guided_bombs": 126,
+      "air_strikes": 40,
+      "kamikaze_drones": 4885,
+      "shellings": 1548
+     },
+     "breakdown": [],
+     "locations": [],
+     "lang": "uk",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-11-30T20:04:34+00:00",
+     "source_tier": "operational",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "fcf1608318f1"
     },
     {
      "date": "2026-11-30",
@@ -1085,6 +2095,64 @@
     },
     {
      "date": "2026-11-30",
+     "category": "weapons_deliveries",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/up-to-38-601-ukrainian-children-forcibly-moved-to-russia-and-occupied-crimea-yale-researchers-say/",
+     "quote": "Up to 38,601 Ukrainian children forcibly moved to Russia and occupied Crimea, Yale researchers say",
+     "time": "20:24",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "\"The number of children moved from Ukraine to Russia or occupied Crimea is likely significantly higher than documented in this report,\" researchers said.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Crimea"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T18:24:04+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "9e7c341569c1"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "logistics",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/",
+     "quote": "Estonia closes road border crossings with Russia, citing 'growing sabotage campaign'",
+     "time": "19:45",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "\"For us it's now the political level message to Russia that if they're continuing this aggressive behaviour and attacks against Europe, their border will be closed,\" Estonian Foreign Minister Margus Tsahkna said.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T17:45:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "76c3a9158f05"
+    },
+    {
+     "date": "2026-11-30",
      "category": "infrastructure",
      "source_id": "ukrinform",
      "source_name": "Ukrinform",
@@ -1166,6 +2234,36 @@
      "detail_en": null,
      "locations_en": null,
      "id": "af7d497bdfe7"
+    },
+    {
+     "date": "2026-11-30",
+     "category": "infrastructure",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/kyiv-hotels-become-wartime-offices-as-businesses-face-another-winter-without-power/",
+     "quote": "Kyiv hotels become wartime offices as businesses face another winter without power",
+     "time": "18:17",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "With sweeping views of the golden domes of Kyiv’s baroque cathedrals and bustling city center, Serhii Gazarenko is happy to have moved part of his architecture firm into a new office.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kyiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-11-30T16:17:55+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b095b5b64359"
     }
    ]
   },

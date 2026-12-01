@@ -6,7 +6,268 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 11:44:03 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 02:20:22 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">e45f1e758115</guid>
+<pubDate>Tue, 01 Dec 2026 02:20:19 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">e5ef1129a92f</guid>
+<pubDate>Tue, 01 Dec 2026 02:20:18 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Ленинградской области объявлена опасность БПЛА, губернатор заявил о шести сбитых дронах Александр Дрозденко предупредил, что возможно понижение скорости мобильного интернета.</title>
+<link>https://t.me/astrapress/132668</link>
+<guid isPermaLink="false">0daa1bd436ac</guid>
+<pubDate>Tue, 01 Dec 2026 01:32:58 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Leningrad oblast, St Petersburg</description>
+</item>
+
+<item>
+<title>[Media] Belgium applies lessons from Ukraine war to its F-16 fighter jets – defense minister</title>
+<link>https://www.ukrinform.net/rubric-polytics/4189993-belgium-applies-lessons-from-ukraine-war-to-its-f16-fighter-jets-defense-minister.html</link>
+<guid isPermaLink="false">af4974fb58b4</guid>
+<pubDate>Tue, 01 Dec 2026 00:25:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · The Belgian Air Force has equipped its F-16 fighter jets deployed on a mission to protect the airspace of the Baltic states with Belgian-made laser-guided rockets to improve their ability to counter Russian attack drones.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Из 55 стратегических бомбардировщиков Ту-95МС в строю у РФ осталось только 24.</title>
+<link>https://t.me/astrapress/132660</link>
+<guid isPermaLink="false">6058427ae876</guid>
+<pubDate>Tue, 01 Dec 2026 00:14:45 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Saratov oblast, Ryazan oblast, Moscow, Samara oblast, Tatarstan</description>
+</item>
+
+<item>
+<title>[Media] Ukraine receives six more EU-trained dogs to detect missiles and explosives</title>
+<link>https://www.ukrinform.net/rubric-society/4189902-ukraine-receives-six-more-eutrained-dogs-to-detect-missiles-and-explosives.html</link>
+<guid isPermaLink="false">1f39507a738f</guid>
+<pubDate>Mon, 30 Nov 2026 23:33:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · Six search dogs trained under a European Commission project have been handed over to a specialized demining unit of the National Guard of Ukraine.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] ВС РФ сбросили на Изюм Харьковской области 9 КАБов, пострадали десять человек, среди них ребенок, — ОВА «В результате обстрела пострадали 10 человек, среди которых 9-летняя девочка.</title>
+<link>https://t.me/astrapress/132657</link>
+<guid isPermaLink="false">6b69b1c554e8</guid>
+<pubDate>Mon, 30 Nov 2026 22:56:19 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Kharkiv</description>
+</item>
+
+<item>
+<title>[Unconfirmed] ВС РФ атаковали здание первого советского небоскреба в Харькове.</title>
+<link>https://t.me/astrapress/132651</link>
+<guid isPermaLink="false">5481e7ef5c5c</guid>
+<pubDate>Mon, 30 Nov 2026 21:58:03 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Russian drone strike kills man in Bilenke, Zaporizhzhia region</title>
+<link>https://www.ukrinform.net/rubric-ato/4190222-russian-drone-strike-kills-man-in-bilenke-zaporizhzhia-region.html</link>
+<guid isPermaLink="false">3d1611caac96</guid>
+<pubDate>Mon, 30 Nov 2026 21:26:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A man has been killed in the village of Bilenke, in the Zaporizhzhia region, following a strike by a Russian drone. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 93 combat clashes · 126 guided aerial bombs dropped · 4,885 kamikaze drones used · 1,548 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43037</link>
+<guid isPermaLink="false">fcf1608318f1</guid>
+<pubDate>Mon, 30 Nov 2026 20:04:34 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Russian attack on Odesa region infrastructure facility sparks fire, now extinguished</title>
+<link>https://www.ukrinform.net/rubric-ato/4190215-russian-attack-on-odesa-region-infrastructure-facility-sparks-fire-now-extinguished.html</link>
+<guid isPermaLink="false">c7525d8630ee</guid>
+<pubDate>Mon, 30 Nov 2026 20:04:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · On Monday, 30 November, Russian invaders attacked an infrastructure facility in the Odesa region, causing a fire. · Odesa</description>
+</item>
+
+<item>
+<title>[Media] Russian drone strikes nine-storey apartment building in Kharkiv’s Saltivskyi district</title>
+<link>https://www.ukrinform.net/rubric-ato/4190213-russian-drone-strikes-ninestorey-apartment-building-in-kharkivs-saltivskyi-district.html</link>
+<guid isPermaLink="false">79a3101f2123</guid>
+<pubDate>Mon, 30 Nov 2026 19:28:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · In the Saltivskyi district of Kharkiv, the Russians struck a nine-storey block of flats with a drone. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] &#39;You try not to look at the face&#39; — killing Russian soldiers from behind a screen</title>
+<link>https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen/</link>
+<guid isPermaLink="false">9c1d64e31827</guid>
+<pubDate>Mon, 30 Nov 2026 18:46:37 +0000</pubDate>
+<category>Civilian damage</category>
+<description>The Kyiv Independent · Editor&#39;s note: Some of the former drone pilots interviewed for this story are identified by their first names or call signs due to security concerns amid the ongoing war.</description>
+</item>
+
+<item>
+<title>[State claim] 📆 Главное за день ▫️ Новые имена в гвардейском строю: 155-й зенитный ракетный полк и 6-я мотострелковая дивизия стали «гвардейскими».</title>
+<link>https://t.me/mod_russia/69490</link>
+<guid isPermaLink="false">4edca62eedad</guid>
+<pubDate>Mon, 30 Nov 2026 18:33:06 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
+
+<item>
+<title>[Media] Up to 38,601 Ukrainian children forcibly moved to Russia and occupied Crimea, Yale researchers say</title>
+<link>https://kyivindependent.com/up-to-38-601-ukrainian-children-forcibly-moved-to-russia-and-occupied-crimea-yale-researchers-say/</link>
+<guid isPermaLink="false">9e7c341569c1</guid>
+<pubDate>Mon, 30 Nov 2026 18:24:04 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>The Kyiv Independent · &#34;The number of children moved from Ukraine to Russia or occupied Crimea is likely significantly higher than documented in this report,&#34; researchers said. · Crimea</description>
+</item>
+
+<item>
+<title>[Media] Khartiia fighters capture seven Russian soldiers in underground gas pipeline on Kupiansk axis</title>
+<link>https://www.ukrinform.net/rubric-ato/4190177-khartiia-fighters-capture-seven-russian-soldiers-in-underground-gas-pipeline-on-kupiansk-axis.html</link>
+<guid isPermaLink="false">8e0d9faf60c2</guid>
+<pubDate>Mon, 30 Nov 2026 18:21:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Fighters of the 13th National Guard Brigade Khartiia stormed a Russian barricade inside an underground gas pipeline on the Kupiansk axis as part of Operation Veles, resulting in seven Russian soldiers surrendering. · Kupiansk</description>
+</item>
+
+<item>
+<title>[Media] Estonia closes road border crossings with Russia, citing &#39;growing sabotage campaign&#39;</title>
+<link>https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/</link>
+<guid isPermaLink="false">76c3a9158f05</guid>
+<pubDate>Mon, 30 Nov 2026 17:45:00 +0000</pubDate>
+<category>Logistics and supply</category>
+<description>The Kyiv Independent · &#34;For us it&#39;s now the political level message to Russia that if they&#39;re continuing this aggressive behaviour and attacks against Europe, their border will be closed,&#34; Estonian Foreign Minister Margus Tsahkna said.</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 41 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/69488</link>
+<guid isPermaLink="false">e085047470f8</guid>
+<pubDate>Mon, 30 Nov 2026 17:42:35 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Kursk oblast, Oryol oblast, Crimea</description>
+</item>
+
+<item>
+<title>[Media] Kharkiv hit by 13 drone strikes, seven people injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4190170-kharkiv-hit-by-13-drone-strikes-seven-people-injured.html</link>
+<guid isPermaLink="false">887decd20ff6</guid>
+<pubDate>Mon, 30 Nov 2026 17:37:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces have carried out 13 strikes on Kharkiv since 10:00 on Monday, mostly using FPV drones as well as Geran-type UAVs. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Operational report] «Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.</title>
+<link>https://t.me/GeneralStaffZSU/43036</link>
+<guid isPermaLink="false">6a87dee047ad</guid>
+<pubDate>Mon, 30 Nov 2026 17:15:17 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>General Staff of the Armed Forces of Ukraine · Volgograd oblast, Crimea</description>
+</item>
+
+<item>
+<title>[Media] Kyiv hotels become wartime offices as businesses face another winter without power</title>
+<link>https://kyivindependent.com/kyiv-hotels-become-wartime-offices-as-businesses-face-another-winter-without-power/</link>
+<guid isPermaLink="false">b095b5b64359</guid>
+<pubDate>Mon, 30 Nov 2026 16:17:55 +0000</pubDate>
+<category>Infrastructure</category>
+<description>The Kyiv Independent · With sweeping views of the golden domes of Kyiv’s baroque cathedrals and bustling city center, Serhii Gazarenko is happy to have moved part of his architecture firm into a new office. · Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Russian drone attack on Kharkiv leaves five civilians injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4190138-russian-drone-attack-on-kharkiv-leaves-five-civilians-injured.html</link>
+<guid isPermaLink="false">0e500be03870</guid>
+<pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces have carried out another drone strike on Kharkiv, leaving five people injured. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Injury toll in Russian strike on Chuhuiv rises to two, one person killed</title>
+<link>https://www.ukrinform.net/rubric-ato/4190135-injury-toll-in-russian-strike-on-chuhuiv-rises-to-two-one-person-killed.html</link>
+<guid isPermaLink="false">0b129fd4f471</guid>
+<pubDate>Mon, 30 Nov 2026 15:40:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · The number of people injured in a Russian strike on Chuhuiv, Kharkiv region, has risen to two, while one person was killed. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Russian drone strikes car in Kramatorsk, killing three civilians</title>
+<link>https://www.ukrinform.net/rubric-ato/4190113-russian-drone-strikes-car-in-kramatorsk-killing-three-civilians.html</link>
+<guid isPermaLink="false">5087b2ba2956</guid>
+<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A Russian drone struck a car in Kramatorsk, Donetsk region, killing three civilians. · Kramatorsk, Donetsk oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian drone strikes Polish medical mission’s vehicle in Kharkiv</title>
+<link>https://www.ukrinform.net/rubric-ato/4190102-russian-drone-strikes-polish-medical-missions-vehicle-in-kharkiv.html</link>
+<guid isPermaLink="false">327eef7ad105</guid>
+<pubDate>Mon, 30 Nov 2026 14:40:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · A Russian drone struck a vehicle belonging to a Polish medical mission in Kharkiv. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian forces repel Russian mechanized assault in Huliaipole sector</title>
+<link>https://www.ukrinform.net/rubric-ato/4190092-ukrainian-forces-repel-russian-mechanized-assault-in-huliaipole-sector.html</link>
+<guid isPermaLink="false">c7540065467c</guid>
+<pubDate>Mon, 30 Nov 2026 14:20:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Ukraine’s Defense Forces have repelled an enemy mechanized assault in the Huliaipole sector. · Huliaipole</description>
+</item>
+
+<item>
+<title>[Media] Ukraine could have retained its nuclear arsenal strategically, but not economically – General Nazarov</title>
+<link>https://www.ukrinform.net/rubric-polytics/4190081-ukraine-could-have-retained-its-nuclear-arsenal-strategically-but-not-economically-general-nazarov.html</link>
+<guid isPermaLink="false">ba0bca06de94</guid>
+<pubDate>Mon, 30 Nov 2026 13:39:00 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ukrinform · In the early 1990s, Ukraine lacked the economic, technical and organizational capabilities to retain its nuclear arsenal.</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian forces strike Yeysk airfield in Russia’s Krasnodar Krai</title>
+<link>https://www.ukrinform.net/rubric-ato/4190076-ukrainian-forces-strike-yeysk-airfield-in-russias-krasnodar-krai.html</link>
+<guid isPermaLink="false">c0c6e303ca6a</guid>
+<pubDate>Mon, 30 Nov 2026 13:18:00 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ukrinform · Ukraine’s Defense Forces have struck Yeysk airfield in Russia’s Krasnodar Krai. · Yeysk, Krasnodar krai</description>
+</item>
+
+<item>
+<title>[Media] Russian strike on Kamianske injures three in Dnipropetrovsk region</title>
+<link>https://www.ukrinform.net/rubric-ato/4190046-russian-strike-on-kamianske-injures-three-in-dnipropetrovsk-region.html</link>
+<guid isPermaLink="false">f7d31e571f65</guid>
+<pubDate>Mon, 30 Nov 2026 12:58:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · The Russian Federation’s army attacked Kamianske in the Dnipropetrovsk region. · Dnipropetrovsk oblast</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1095,267 +1356,6 @@
 <pubDate>Sat, 28 Nov 2026 07:21:00 +0000</pubDate>
 <category>Front line changes</category>
 <description>Ukrinform · A total of 146 combat engagements between Ukraine&#39;s Defense Forces and Russian invaders were recorded along the front line on November 27, with the heaviest fighting taking place in the Kostiantynivka and Huliaipole sectors. · Kostiantynivka, Huliaipole</description>
-</item>
-
-<item>
-<title>[Media] Air defenses down 141 of 162 Russian drones launched against Ukraine overnight</title>
-<link>https://www.ukrinform.net/rubric-ato/4189482-air-defenses-down-141-of-162-russian-drones-launched-against-ukraine-overnight.html</link>
-<guid isPermaLink="false">00192ee87768</guid>
-<pubDate>Sat, 28 Nov 2026 07:00:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine&#39;s air defense forces neutralized 141 of the 162 drones used by Russian invaders to attack Ukraine since the evening of November 27.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Один человек пострадал в результате российской атаки в Киевской области, в Минобороны РФ заявили о поражении электроподстанции в Белой Церкви «В результате атаки вражеских беспилотных ле</title>
-<link>https://t.me/astrapress/132431</link>
-<guid isPermaLink="false">24a20e24b612</guid>
-<pubDate>Sat, 28 Nov 2026 06:47:01 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] 9 человек пострадали в результате удара украинского дрона по служебному автобусу «Мираторга», — губернатор «В п.</title>
-<link>https://t.me/astrapress/132430</link>
-<guid isPermaLink="false">dbaaa17017e4</guid>
-<pubDate>Sat, 28 Nov 2026 06:33:56 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Bryansk oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Два человека погибли, еще два пострадали за сутки в результате украинских атак в Курской области, — власти «В результате атак, к глубокой скорби, погибли два человека.</title>
-<link>https://t.me/astrapress/132429</link>
-<guid isPermaLink="false">71b2f49a506e</guid>
-<pubDate>Sat, 28 Nov 2026 06:28:38 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kursk oblast</description>
-</item>
-
-<item>
-<title>[Media] Russians launch 701 attacks on Zaporizhzhia region in past day, one killed, five injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4189470-russians-launch-701-attacks-on-zaporizhzhia-region-in-past-day-one-killed-five-injured.html</link>
-<guid isPermaLink="false">b0e3efa8f23f</guid>
-<pubDate>Sat, 28 Nov 2026 06:24:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian occupation forces launched 701 attacks on 49 settlements in the Zaporizhzhia region over the past day, killing one person and injuring five others. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] 1246 украинских беспилотников сбиты за ночь над регионами РФ и аннексированным Крымом, — Минобороны России «В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 1246 ук</title>
-<link>https://t.me/astrapress/132427</link>
-<guid isPermaLink="false">9cdd6d909c06</guid>
-<pubDate>Sat, 28 Nov 2026 06:13:54 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea, Bryansk oblast, Belgorod oblast, Kursk oblast, Oryol oblast, Smolensk oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Восемь человек пострадали при сегодняшних атаках ВСУ на Белгородскую область, — оперштаб В результате ударов беспилотников ранения получили шесть мужчин и две женщины.</title>
-<link>https://t.me/astrapress/132426</link>
-<guid isPermaLink="false">5b90d97a673e</guid>
-<pubDate>Sat, 28 Nov 2026 06:07:01 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Belgorod oblast</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 146 combat clashes · 245 guided aerial bombs dropped · 7,892 kamikaze drones used · 1,948 shellings · 29 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43015</link>
-<guid isPermaLink="false">d08393db7672</guid>
-<pubDate>Sat, 28 Nov 2026 06:03:26 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Кияниця · Sumy oblast: Винторівка, Гаврилова Слобода, Гута, Фотовиж, Бачівськ, Товстодубове, Кореньок, Яструбщина, Сімейкине, Бруски, Безсалівка, Отруба, Волфине, Павлівка, Малушине, Ободи, Мала Корчаківка, Корчаківка, Андріївка, Олексіївка, Іволжанське, Кияниця, Юнаківка, Лужки, Храпівщина, Миропілля, Зарічне, Запсілля, Нескучне</description>
-</item>
-
-<item>
-<title>[State claim] ❗️ Сегодня ночью Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам энергетической, топливной и транспортной инфраструктуры, а также</title>
-<link>https://t.me/mod_russia/69397</link>
-<guid isPermaLink="false">5ff2c8caf00a</guid>
-<pubDate>Sat, 28 Nov 2026 05:53:26 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Пять человек пострадали, включая ребенка, в результате российских атак в Днепропетровской области, — ОВА «Более 20 раз враг атаковал четыре района беспилотниками.</title>
-<link>https://t.me/astrapress/132424</link>
-<guid isPermaLink="false">89f898d3a53f</guid>
-<pubDate>Sat, 28 Nov 2026 05:50:01 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Mykolaiv, Pavlohrad</description>
-</item>
-
-<item>
-<title>[Unconfirmed] 123 беспилотника сбиты на подлете к Москве, на окраине Калуги при падении обломков БПЛА поврежден частный дом, — власти «В период с 23:00 27 ноября по 7:00 28 ноября в сторону Московског</title>
-<link>https://t.me/astrapress/132423</link>
-<guid isPermaLink="false">51931faca10e</guid>
-<pubDate>Sat, 28 Nov 2026 05:40:39 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Moscow, Kaluga oblast, Yaroslavl oblast</description>
-</item>
-
-<item>
-<title>[Media] Two people injured in Russian strike on transport infrastructure in Dnipro</title>
-<link>https://www.ukrinform.net/rubric-ato/4189465-two-people-injured-in-russian-strike-on-transport-infrastructure-in-dnipro.html</link>
-<guid isPermaLink="false">df1714e2d821</guid>
-<pubDate>Sat, 28 Nov 2026 05:38:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Two people were injured when Russian forces struck transport infrastructure in Dnipro on Friday. · Dnipro</description>
-</item>
-
-<item>
-<title>[Unconfirmed] На Новошахтинском НПЗ, вероятно, горят резервуары с топливом, — OSINT-анализ ASTRA Новошахтинск Ростовской области, как ранее сообщали местные СМИ, под атакой тяжелых дронов.</title>
-<link>https://t.me/astrapress/132422</link>
-<guid isPermaLink="false">88ceccfa51ee</guid>
-<pubDate>Sat, 28 Nov 2026 05:33:14 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Rostov oblast</description>
-</item>
-
-<item>
-<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 50 БПЛА уничтожены в городе Новошахтинск и 7 районах области: Боковском, Верхнедонском, Красносулинском, Облив</title>
-<link>https://t.me/Yuri_Slusar/8052</link>
-<guid isPermaLink="false">9fc171d869c7</guid>
-<pubDate>Sat, 28 Nov 2026 04:18:33 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Media] Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says</title>
-<link>https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/</link>
-<guid isPermaLink="false">1e2c711ba1f4</guid>
-<pubDate>Sat, 28 Nov 2026 04:06:01 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>The Kyiv Independent · &#34;The fuel resources that power Russia&#39;s war are being systematically depleted,&#34; the Defense Ministry said on Nov. · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Венгрия отменила трехгодичный запрет на въезд для командующего Силами беспилотных систем ВСУ Роберта «Мадяра» Бровди Венгрия сняла трехлетний запрет на въезд и проживание для командующег</title>
-<link>https://t.me/astrapress/132420</link>
-<guid isPermaLink="false">640a71b28be0</guid>
-<pubDate>Sat, 28 Nov 2026 03:25:22 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>ASTRA · Zakarpattia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Самарской области, возможно, атакована и горит ЛПДС «Самара» у поселка Просвет Местные мониторинговые каналы пишут, что атака на линейную производственно-диспетчерскую станцию «была пр</title>
-<link>https://t.me/astrapress/132418</link>
-<guid isPermaLink="false">4ac2e98e7ffc</guid>
-<pubDate>Sat, 28 Nov 2026 01:19:55 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Samara oblast</description>
-</item>
-
-<item>
-<title>[Media] Russian soldier who was 13 when Russia launched full-scale invasion killed in Ukraine, media reports</title>
-<link>https://kyivindependent.com/russian-soldier-who-was-13-when-full-scale-invasion-began-killed-in-ukraine-media-reports/</link>
-<guid isPermaLink="false">bd635e02da40</guid>
-<pubDate>Sat, 28 Nov 2026 00:23:30 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>The Kyiv Independent · It remains unclear when or how he joined the Russian military or where exactly he was killed.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Новошахтинске горит НПЗ.</title>
-<link>https://t.me/astrapress/132414</link>
-<guid isPermaLink="false">efcd5e37800f</guid>
-<pubDate>Sat, 28 Nov 2026 00:22:31 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Москва под атакой БПЛА, в аэропортах введены ограничения, — власти С 23:10 мэр российской столицы Сергей Собянин сообщил об уничтожении уже 48 БПЛА.</title>
-<link>https://t.me/astrapress/132412</link>
-<guid isPermaLink="false">6e7c7aa3aae8</guid>
-<pubDate>Fri, 27 Nov 2026 23:35:27 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Moscow, Kaluga oblast, Saratov oblast, Tambov oblast</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
-<guid isPermaLink="false">eefc12e5a3e5</guid>
-<pubDate>Fri, 27 Nov 2026 22:45:39 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Ukrainian equipment losses)</description>
-</item>
-
-<item>
-<title>[Media] Russian drone attack on Kremenchuk injures 4, including 3 children</title>
-<link>https://kyivindependent.com/russian-drone-attack-on-kremenchuk-injures-4-including-3-children/</link>
-<guid isPermaLink="false">aa1cc7dc584a</guid>
-<pubDate>Fri, 27 Nov 2026 22:13:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · In Kremenchuk, a Russian drone attack damaged two educational institutions in the city center, Poltava Oblast Governor Vitalii Diakivnych reported. · Poltava</description>
-</item>
-
-<item>
-<title>[Unconfirmed] За 27 ноября в Харькове и Харьковской области от российских атак пострадали 13 человек, — прокуратура Харьковская областная прокуратура сообщила, что начала досудебные расследования по ш</title>
-<link>https://t.me/astrapress/132408</link>
-<guid isPermaLink="false">6aac310c323d</guid>
-<pubDate>Fri, 27 Nov 2026 22:03:39 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kharkiv, Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] ВС РФ атаковали БПЛА центр Кременчука Полтавской области, ранены трое детей, — ОВА Глава Полтавской военной областной администрации Виталий Дякивнич сообщил, что в результате атаки беспи</title>
-<link>https://t.me/astrapress/132407</link>
-<guid isPermaLink="false">c95a82ad78da</guid>
-<pubDate>Fri, 27 Nov 2026 21:51:34 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Poltava</description>
-</item>
-
-<item>
-<title>[Media] Russian drone attack damages two educational facilities in Kremenchuk, injuring two children</title>
-<link>https://www.ukrinform.net/rubric-ato/4189423-russian-drone-attack-damages-two-educational-facilities-in-kremenchuk-injuring-two-children.html</link>
-<guid isPermaLink="false">e212d27a52ff</guid>
-<pubDate>Fri, 27 Nov 2026 20:20:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Two educational facilities were damaged and two children injured in a Russian drone attack on Kremenchuk, Poltava region. · Poltava</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 134 combat clashes · 143 guided aerial bombs dropped · 4,940 kamikaze drones used · 1,526 shellings</title>
-<link>https://t.me/GeneralStaffZSU/43013</link>
-<guid isPermaLink="false">4d74b81bb7f1</guid>
-<pubDate>Fri, 27 Nov 2026 20:02:29 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Rheinmetall may drop plans to build ammunition plant in Ukraine, CEO says</title>
-<link>https://kyivindependent.com/rheinmetall-may-drop-plans-to-build-ammunition-plant-in-ukraine-ceo-says/</link>
-<guid isPermaLink="false">6433b49f865f</guid>
-<pubDate>Fri, 27 Nov 2026 19:24:47 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>The Kyiv Independent · The project, first announced in February 2024, has faced repeated delays, with Papperger previously citing bureaucratic hurdles in Ukraine.</description>
-</item>
-
-<item>
-<title>[Media] Death toll in Russian strike on Nizhyn rises to three, seven injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4189402-death-toll-in-russian-strike-on-nizhyn-rises-to-three-seven-injured.html</link>
-<guid isPermaLink="false">de3cd386ac2f</guid>
-<pubDate>Fri, 27 Nov 2026 18:42:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Three people were killed and seven others injured in a Russian strike on an industrial facility in Nizhyn, Chernihiv region. · Chernihiv</description>
-</item>
-
-<item>
-<title>[Media] Ukraine war latest: Ukraine hits missile fuel production facility in Russia&#39;s Tula Oblast, military says</title>
-<link>https://kyivindependent.com/ukraine-war-latest-ukraine-hits-missile-fuel-production-facility-in-russias-tula-oblast-military-says/</link>
-<guid isPermaLink="false">e9a7367163ba</guid>
-<pubDate>Fri, 27 Nov 2026 18:36:27 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>The Kyiv Independent · Key developments on Nov. · Tula oblast</description>
 </item>
 
 </channel>
