@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T19:35:16+00:00",
+ "generated_at": "2026-12-02T16:14:24+00:00",
  "events": [
   {
    "date": "2026-12-01",
@@ -1027,6 +1027,41 @@
     "Chernihiv oblast: Єліне, Лісківщина, Хрінівка"
    ],
    "id": "9c424c4465e5"
+  },
+  {
+   "date": "2026-12-01",
+   "category": "front_activity",
+   "source_id": "generalstaff",
+   "source_name": "General Staff of the Armed Forces of Ukraine",
+   "source_side": "ua_official",
+   "source_url": "https://t.me/GeneralStaffZSU/43046",
+   "quote": "Оперативна інформація станом на 22:00 01.12.2026 щодо російського вторгнення Загалом від початку цієї доби відбулося 110 бойових зіткнень.",
+   "time": "22:00",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "since 00:00, as of 22:00",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "clashes": 110,
+    "guided_bombs": 141,
+    "air_strikes": 50,
+    "kamikaze_drones": 4954,
+    "shellings": 1361,
+    "missile_strikes": 1
+   },
+   "breakdown": [],
+   "locations": [],
+   "lang": "uk",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-01T20:00:11+00:00",
+   "source_tier": "operational",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "1a937aeaec2a"
   },
   {
    "date": "2026-12-01",
