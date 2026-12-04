@@ -1,0 +1,1182 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T09:43:52+00:00",
+ "events": [
+  {
+   "date": "2026-12-04",
+   "category": "air_attack",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/69580",
+   "quote": "❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по объектам энергетической инфраструктуры и морским судам, задействованным в интересах ВСУ.",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "strike, as claimed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T05:48:14+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "1349322a5b37"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "air_attack",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/",
+   "quote": "Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine",
+   "time": "01:39",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "Kremlin spokesperson Dmitry Peskov's comments come a week after Polish officials proposed shooting down Russian missiles flying over Ukraine and towards NATO countries in response to repeated Russian airspace violations.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-03T23:39:09+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "8b0a43d3d36a"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "air_attack",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html",
+   "quote": "Air defenses intercept 44 of 71 Russian drones launched against Ukraine overnight",
+   "time": "09:15",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "Ukraine's air defense forces neutralized 44 of the 71 drones launched by Russian forces against Ukraine on the night of December 3-4.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:15:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "f501eb98a297"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "civilian_damage",
+   "source_id": "gov_rostov",
+   "source_name": "Governor of Rostov oblast",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/Yuri_Slusar/8129",
+   "quote": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 80 БПЛА уничтожены 4 районах области: Верхнедонском, Миллеровском, Чертковском, Шолоховском.",
+   "time": "05:53",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "attack on the region, as reported by the governor",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "uav_shot_down": 80
+   },
+   "breakdown": [],
+   "locations": [
+    "Rostov oblast"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T03:53:46+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "80d3fd9d3d47"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/132997",
+   "quote": "Несколько гражданских объектов и местных предприятий повреждены в Кропивницком в результате российской атаки, — ОВА «В Кропивницком в результате утренней вражеской атаки повреждены несколько гражданских объектов и местных предприятий.",
+   "time": "07:50",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kirovohrad oblast"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T05:50:01+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "4b982f5f4b54"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133000",
+   "quote": "5 человек пострадали в результате атак ВС РФ по гражданской инфраструктуре в Одесской области, — ОВА «Россия вновь нанесла серию ударов по гражданской инфраструктуре в Одесской области.",
+   "time": "08:48",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Odesa",
+    "Black Sea"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T06:48:15+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "206455d08c5d"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "civilian_damage",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191572-seven-civilians-injured-in-russian-attacks-on-kherson-region-over-past-day.html",
+   "quote": "Seven civilians injured in Russian attacks on Kherson region over past day",
+   "time": "08:53",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "Russian invaders used drones, aircraft and artillery to attack 29 settlements in the Kherson region over the past 24 hours, injuring seven people.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kherson"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T06:53:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "53bc9601f8a3"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133005",
+   "quote": "2 человека пострадали в результате российской атаки в Харькове, — ОВА «Враг нанес удар по Основянскому району.",
+   "time": "09:10",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kharkiv"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:10:10+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "edc8f1fd11b9"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "civilian_damage",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191592-russian-forces-attack-kropyvnytskyi-damage-civilian-facilities-businesses.html",
+   "quote": "Russian forces attack Kropyvnytskyi, damage civilian facilities, businesses",
+   "time": "09:37",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "Several civilian facilities and businesses in Kropyvnytskyi were damaged in a Russian attack this morning.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kirovohrad oblast"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:37:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "8aa201c7aa7b"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133010",
+   "quote": "4 человека погибли, еще восемь — получили ранения в результате украинской ночной атаки по гостинице в оккупированном Скадовске Херсонской области, — «власти» «В результате ночной атаки беспилотников в Скадовске погибли четыре человека, восемь мирных жителей пострадали.",
+   "time": "09:54",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kherson",
+    "Black Sea"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:54:53+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "f88a102524d9"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "strikes_in_russia",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/69581",
+   "quote": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 332 украинских беспилотных летательных аппарата самолетного типа над территориями Белгородской, Брянской, Воронежской, Курской, Нижегородской, Орловской, Ростовской, Саратовской областей, Краснодарского края, Республики Крым и над акваториями Че…",
+   "time": null,
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "UAVs intercepted, as claimed (overnight)",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "intercepted_claimed": 332
+   },
+   "breakdown": [],
+   "locations": [
+    "Belgorod oblast",
+    "Bryansk oblast",
+    "Voronezh oblast",
+    "Kursk oblast",
+    "Nizhny Novgorod oblast",
+    "Oryol oblast",
+    "Rostov oblast",
+    "Saratov oblast",
+    "Krasnodar krai",
+    "Crimea",
+    "над акваториями Черного",
+    "Sea of Azov"
+   ],
+   "lang": "ru",
+   "extraction": "structured",
+   "also_reported_by": [
+    {
+     "name": "ASTRA",
+     "url": "https://t.me/astrapress/132998",
+     "quote": "332 украинских беспилотника сбиты за ночь над регионами РФ, аннексированным Крымом, Азовским и Черным морями, — Минобороны России «В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 332 украинских беспилотных летательных аппарата самолетного типа над территориями Белгородской, Брянской, Воронежской…"
+    }
+   ],
+   "published": "2026-12-04T05:49:06+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": [
+    "Belgorod oblast",
+    "Bryansk oblast",
+    "Voronezh oblast",
+    "Kursk oblast",
+    "Nizhny Novgorod oblast",
+    "Oryol oblast",
+    "Rostov oblast",
+    "Saratov oblast",
+    "Krasnodar krai",
+    "Crimea",
+    "над акваториями Черного",
+    "Sea of Azov"
+   ],
+   "id": "f2da435224a0"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "strikes_in_russia",
+   "source_id": "generalstaff",
+   "source_name": "General Staff of the Armed Forces of Ukraine",
+   "source_side": "ua_official",
+   "source_url": "https://t.me/GeneralStaffZSU/43065",
+   "quote": "4 грудня – День ракетних військ і артилерії.",
+   "time": null,
+   "actor": "Ukraine (General Staff)",
+   "target": "Russia",
+   "action": "strike, as claimed",
+   "detail": null,
+   "weapons": [
+    {
+     "name": "Neptune cruise missile"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Black Sea",
+    "Moscow"
+   ],
+   "lang": "uk",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:19:35+00:00",
+   "source_tier": "operational",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "b247df119fe0"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133004",
+   "quote": "В Нижегородской области атакован завод им.",
+   "time": "09:01",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Nizhny Novgorod oblast"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:01:12+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "0c8580a2c5b4"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133006",
+   "quote": "«Есть тяжелые последствия».",
+   "time": "09:13",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Nizhny Novgorod oblast"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:13:45+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "dab01490c920"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133007",
+   "quote": "МИД Эстонии заплатил 86,5 тыс.",
+   "time": "09:40",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Tatarstan",
+    "St Petersburg"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:40:10+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "c30e50ca4962"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "front_line",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/69584",
+   "quote": "⚡️ Подразделения группировки войск «Центр» в результате активных наступательных действий освободили населенный пункт Петровское Донецкой Народной Республики.",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "settlement captured, as claimed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Петровское Донецкой"
+   ],
+   "lang": "ru",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-04T09:08:50+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": [
+    "Петровское Донецкой"
+   ],
+   "id": "e6559bc3586a"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "front_line",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-society/4191140-warsaw-volunteers-collect-festive-gifts-for-children-in-frontline-areas.html",
+   "quote": "Warsaw volunteers collect festive gifts for children in frontline areas",
+   "time": "00:33",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The Warsaw-based Uniters Foundation has launched its 13th Christmas campaign to collect presents for Ukrainian children affected by the war.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-03T22:33:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "77bb770bf16f"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "front_line",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191597-war-update-119-clashes-over-past-day-pokrovsk-kostiantynivka-sectors-hottest.html",
+   "quote": "War update: 119 clashes over past day, Pokrovsk, Kostiantynivka sectors hottest",
+   "time": "10:00",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "A total of 119 combat engagements between Ukraine's Defense Forces and Russian invaders were recorded along the front line on December 3.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Pokrovsk",
+    "Kostiantynivka"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T08:00:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "bbe0a671f8ec"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "front_activity",
+   "source_id": "generalstaff",
+   "source_name": "General Staff of the Armed Forces of Ukraine",
+   "source_side": "ua_official",
+   "source_url": "https://t.me/GeneralStaffZSU/43063",
+   "quote": "Оперативна інформація станом на 08:00 04.12.2026 щодо відбиття російського вторгнення Слава Україні!",
+   "time": "08:00",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "past 24 hours to 08:00, as reported",
+   "detail": "Air strikes on: Корчаківка, Кореньок, Стецьківка, Іволжанське",
+   "weapons": [],
+   "counts": {
+    "clashes": 119,
+    "guided_bombs": 244,
+    "air_strikes": 80,
+    "kamikaze_drones": 7953,
+    "shellings": 1885,
+    "concentration_areas_struck": 1,
+    "settlements_shelled": 56
+   },
+   "breakdown": [],
+   "locations": [
+    "Sumy oblast: Нова Січ, Кіндратівка, Корчаківка, Олексіївка, Запсілля, Андріївка, Миропілля, Павлівка, Макіївка, Юнаківка, Бачівськ, Товстодубове, Кореньок, Пустогород, Яструбщина, Сопич, Гірки, Лужки, Тополя, Безсалівка, Волфине, Чуйківка, Малушине, Ходине, Іскрисківщина, Хлібороб, Вовківка",
+    "Chernihiv oblast: Блешня",
+    "Sumy oblast: населені пункти Нова Січ, Кіндратівка, Корчаківка, Олексіївка, Запсілля, Андріївка, Миропілля, Павлівка, Макіївка, Юнаківка, Бачівськ, Товстодубове, Кореньок, Пустогород, Яструбщина, Сопич, Гірки, Лужки, Тополя, Безсалівка, Волфине, Чуйківка, Малушине, Ходине, Іскрисківщина, Хлібороб, Вовківка"
+   ],
+   "lang": "uk",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-04T06:18:31+00:00",
+   "source_tier": "operational",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": [
+    "Sumy oblast: Нова Січ, Кіндратівка, Корчаківка, Олексіївка, Запсілля, Андріївка, Миропілля, Павлівка, Макіївка, Юнаківка, Бачівськ, Товстодубове, Кореньок, Пустогород, Яструбщина, Сопич, Гірки, Лужки, Тополя, Безсалівка, Волфине, Чуйківка, Малушине, Ходине, Іскрисківщина, Хлібороб, Вовківка",
+    "Chernihiv oblast: Блешня",
+    "Sumy oblast: населені пункти Нова Січ, Кіндратівка, Корчаківка, Олексіївка, Запсілля, Андріївка, Миропілля, Павлівка, Макіївка, Юнаківка, Бачівськ, Товстодубове, Кореньок, Пустогород, Яструбщина, Сопич, Гірки, Лужки, Тополя, Безсалівка, Волфине, Чуйківка, Малушине, Ходине, Іскрисківщина, Хлібороб, Вовківка"
+   ],
+   "id": "887b35030a42"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "losses_claimed",
+   "source_id": "oryx_russia",
+   "source_name": "Oryx (Russian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+   "quote": "Russia - 24341, of which: destroyed: 19294, damaged: 1012, abandoned: 1193, captured: 2842",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Russia",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 24341,
+    "destroyed": 19294,
+    "damaged": 1012,
+    "abandoned": 1193,
+    "captured": 2842
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 4461
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 2434
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 6503
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 757
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 64
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 442
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 323
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 743
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 47
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 183
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 622
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1074
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 652
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 71
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 12
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 471
+    },
+    {
+     "label": "Radars",
+     "count": 144
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 107
+    },
+    {
+     "label": "Aircraft",
+     "count": 209
+    },
+    {
+     "label": "Helicopters",
+     "count": 188
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 26
+    },
+    {
+     "label": "Naval Ships and Submarines",
+     "count": 41
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 4769
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-04T09:43:50.195590+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "e5ef1129a92f"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "losses_claimed",
+   "source_id": "oryx_ukraine",
+   "source_name": "Oryx (Ukrainian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+   "quote": "Ukraine - 12416, of which: destroyed: 9791, damaged: 730, abandoned: 694, captured: 1201",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Ukraine",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 12416,
+    "destroyed": 9791,
+    "damaged": 730,
+    "abandoned": 694,
+    "captured": 1201
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 1476
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 568
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 1628
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 1494
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 1022
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 2237
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 105
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 304
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 19
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 37
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 308
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1012
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 138
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 8
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 51
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 179
+    },
+    {
+     "label": "Radars And Communications Equipment",
+     "count": 152
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 12
+    },
+    {
+     "label": "Aircraft",
+     "count": 122
+    },
+    {
+     "label": "Helicopters",
+     "count": 59
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 29
+    },
+    {
+     "label": "Naval Ships",
+     "count": 44
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 1413
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-04T09:43:50.602927+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "e45f1e758115"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "losses_claimed",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191571-russias-war-casualty-toll-in-ukraine-up-by-2451-over-past-day.html",
+   "quote": "Russia’s war casualty toll in Ukraine up by 2,451 over past day",
+   "time": "08:31",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Russia’s total estimated combat losses in its full-scale invasion of Ukraine from February 24, 2022, to December 4, 2026, have reached approximately 1,665,157 personnel, including 2,451 troops killed or wounded over the past day.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T06:31:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "f49187bbeaa6"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "losses_claimed",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/general-staff-russia-has-lost-1-665-157-troops-in-ukraine-since-feb-24-2022/",
+   "quote": "General Staff: Russia has lost 1,665,157 troops in Ukraine since Feb. 24, 2022",
+   "time": "09:27",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The number includes 2,451 casualties that Russian forces suffered over the past day.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T07:27:56+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "a739530ba45f"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "weapons_deliveries",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+   "quote": "Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy",
+   "time": "00:19",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "\"We will increase our support once again in the coming months and quickly supply IRIS-T guided missiles from our stocks,\" Germany's Defense Minister Boris Pistorius said in a statement.",
+   "weapons": [
+    {
+     "name": "IRIS-T"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-03T22:19:18+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "cc3a5b22b454"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "weapons_deliveries",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191565-germany-to-supply-ukraine-with-batch-of-irist-missiles.html",
+   "quote": "Germany to supply Ukraine with batch of IRIS-T missiles",
+   "time": "07:23",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Germany will supply Ukraine with guided missiles for IRIS-T SLM air defense systems from Bundeswehr stockpiles.",
+   "weapons": [
+    {
+     "name": "IRIS-T"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T05:23:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "d955dd4b0dcc"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "weapons_deliveries",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-polytics/4191566-nato-says-us-not-blocking-patriot-missile-deliveries-to-ukraine.html",
+   "quote": "NATO says US not blocking Patriot missile deliveries to Ukraine",
+   "time": "07:45",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The United States is not blocking the delivery of missiles for Patriot air defense systems to Ukraine, and the delays are due to a severe shortage of these munitions.",
+   "weapons": [
+    {
+     "name": "Patriot"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T05:45:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "93f82058faf7"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "weapons_deliveries",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191568-drones-attack-plant-run-by-one-of-russias-largest-explosives-manufacturers.html",
+   "quote": "Drones attack plant run by one of Russia's largest explosives manufacturers",
+   "time": "08:08",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Drones attacked the Ya.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Nizhny Novgorod oblast"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T06:08:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "ba1da8e8d6a6"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "logistics",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/",
+   "quote": "Russian explosives plant, military arsenal damaged in reported drone attack, media reports",
+   "time": "05:14",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Residents in Yuganets reported a fire and detonations near a Russian Defense Ministry arsenal, while residents in Dzerzhinsk reported an attack on the Sverdlov explosives plant.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T03:14:27+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "9e684648c7af"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "naval",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/",
+   "quote": "Explosions reported at Temryuk port amid Ukrainian drone attack",
+   "time": "02:54",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Temryuk, in the Krasnodar Krai region of southern Russia, is located roughly 72 kilometers (45 miles) from the border of Russian-occupied Crimea on the Azov Sea.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Krasnodar krai",
+    "Crimea",
+    "Sea of Azov"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T00:54:52+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "9ddebfedc61c"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "naval",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191605-russian-port-used-to-supply-occupied-crimea-attacked-in-krasnodar-region-media.html",
+   "quote": "Russian port used to supply occupied Crimea attacked in Krasnodar region – media",
+   "time": "10:26",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The Temryuk seaport in Russia's Krasnodar region, which Russian forces use to supply goods to temporarily occupied Crimea, was attacked overnight on December 4.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Crimea",
+    "Krasnodar krai"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T08:26:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "5d86cd7611f6"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "infrastructure",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-economy/4191642-russia-targets-ukraines-energy-infrastructure-overnight-damage-reported-in-three-regions.html",
+   "quote": "Russia targets Ukraine's energy infrastructure overnight, damage reported in three regions",
+   "time": "11:41",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Russia launched a large-scale overnight attack on Ukraine's energy infrastructure, damaging facilities in three regions.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-04T09:41:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "2a7480209dd4"
+  }
+ ]
+}
