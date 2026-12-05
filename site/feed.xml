@@ -6,13 +6,13 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 13:26:15 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 21:55:54 +0000</lastBuildDate>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
 <link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
 <guid isPermaLink="false">e45f1e758115</guid>
-<pubDate>Sat, 05 Dec 2026 13:26:13 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 21:55:52 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Ukrainian equipment losses)</description>
 </item>
@@ -21,9 +21,225 @@
 <title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
 <link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
 <guid isPermaLink="false">e5ef1129a92f</guid>
-<pubDate>Sat, 05 Dec 2026 13:26:12 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 21:55:51 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] ВС РФ атаковали центр Запорожья КАБами.</title>
+<link>https://t.me/astrapress/133145</link>
+<guid isPermaLink="false">1cb287a016da</guid>
+<pubDate>Sat, 05 Dec 2026 21:39:51 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports</title>
+<link>https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/</link>
+<guid isPermaLink="false">416f08a06c3b</guid>
+<pubDate>Sat, 05 Dec 2026 21:06:16 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>The Kyiv Independent · Streeting&#39;s comments come following repeated violations of NATO airspace by Russia, and after European and American leaders publicly suggested allowing missile interceptions.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] «Мы хотим не просто выживать».</title>
+<link>https://t.me/astrapress/133143</link>
+<guid isPermaLink="false">eb33b976e845</guid>
+<pubDate>Sat, 05 Dec 2026 20:49:39 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea, Moscow</description>
+</item>
+
+<item>
+<title>[Media] Two people injured in Russian artillery attack in Kherson region</title>
+<link>https://www.ukrinform.net/rubric-ato/4192120-two-people-injured-in-russian-artillery-attack-in-kherson-region.html</link>
+<guid isPermaLink="false">71d3b5efa792</guid>
+<pubDate>Sat, 05 Dec 2026 20:25:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces shelled the settlement of Novovorontsovka in Kherson region with artillery at around 05:15 on December 5. · Kherson</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 109 combat clashes · 123 guided aerial bombs dropped · 6,059 kamikaze drones used · 1,326 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43089</link>
+<guid isPermaLink="false">99f569029401</guid>
+<pubDate>Sat, 05 Dec 2026 20:01:23 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs</title>
+<link>https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/</link>
+<guid isPermaLink="false">4cc0b705d5d9</guid>
+<pubDate>Sat, 05 Dec 2026 19:48:55 +0000</pubDate>
+<category>Infrastructure</category>
+<description>The Kyiv Independent · The temporary ceasefire comes after strikes on the ZNPP disconnected the facility from its external power line, leaving it to rely on emergency diesel generators to maintain essential nuclear safety and security functions, the IAEA said in a statement. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Курской области пострадали два ребенка из-за найденной взрывчатки Губернатор Курской области Александр Хинштейн сообщил, что в деревне Красная Поляна два брата нашли взрывное устройств</title>
+<link>https://t.me/astrapress/133139</link>
+<guid isPermaLink="false">52f5146cae49</guid>
+<pubDate>Sat, 05 Dec 2026 19:45:07 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Kursk oblast</description>
+</item>
+
+<item>
+<title>[Media] Stefanchuk briefs Commonwealth Parliamentary Association secretary-general on Russian attacks against civilians</title>
+<link>https://www.ukrinform.net/rubric-polytics/4192114-stefanchuk-briefs-commonwealth-parliamentary-association-secretarygeneral-on-russian-attacks-against-civilians.html</link>
+<guid isPermaLink="false">5cf4d82d8619</guid>
+<pubDate>Sat, 05 Dec 2026 19:27:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Verkhovna Rada Chairman Ruslan Stefanchuk has briefed Commonwealth Parliamentary Association (CPA) Secretary-General Stephen Twigg on the latest Russian attacks targeting civilians.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Под Рязанью после взрыва обрушился трехэтажный жилой дом.</title>
+<link>https://t.me/astrapress/133129</link>
+<guid isPermaLink="false">e29bc87fa8e2</guid>
+<pubDate>Sat, 05 Dec 2026 18:57:57 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Ryazan oblast</description>
+</item>
+
+<item>
+<title>[Media] Two people injured in Russian attack on Izium community</title>
+<link>https://www.ukrinform.net/rubric-ato/4192106-two-people-injured-in-russian-attack-on-izium-community.html</link>
+<guid isPermaLink="false">3e7e7906a6ad</guid>
+<pubDate>Sat, 05 Dec 2026 18:57:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces attacked the Izium community in the Kharkiv region with a drone, leaving two people injured. · Izium, Kharkiv</description>
+</item>
+
+<item>
+<title>[State claim] 📆 Главное за день 👊 Обнуляем вражеский потенциал: нанесли массированный удар по объектам военно-промышленного комплекса, транспортной и энергетической инфраструктуре, а также судам, заде</title>
+<link>https://t.me/mod_russia/69634</link>
+<guid isPermaLink="false">a67c496c697c</guid>
+<pubDate>Sat, 05 Dec 2026 18:30:42 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
+
+<item>
+<title>[Media] Russian forces launch more than 30 attacks on Dnipropetrovsk region, two injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4192101-russian-forces-launch-more-than-30-attacks-on-dnipropetrovsk-region-two-injured.html</link>
+<guid isPermaLink="false">ae0089ffdae2</guid>
+<pubDate>Sat, 05 Dec 2026 18:11:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces attacked the Dnipropetrovsk region more than 30 times during the day using FPV drones, artillery and other unmanned aerial vehicles, leaving two people injured. · Dnipropetrovsk oblast</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 332 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/69632</link>
+<guid isPermaLink="false">4fdb0ce35e25</guid>
+<pubDate>Sat, 05 Dec 2026 17:24:23 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Kursk oblast, Oryol oblast, Smolensk oblast, Kaluga oblast, Tula oblast, Tver oblast, Moscow oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian forces attack infrastructure facility in Ivano-Frankivsk, two people injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4192084-russian-forces-attack-infrastructure-facility-in-ivanofrankivsk-two-people-injured.html</link>
+<guid isPermaLink="false">7b2296cdf01f</guid>
+<pubDate>Sat, 05 Dec 2026 17:23:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · An infrastructure facility was damaged in a Russian attack on Ivano-Frankivsk, leaving two people injured. · Ivano-Frankivsk</description>
+</item>
+
+<item>
+<title>[Media] Russian drone strike sets residential building ablaze in Pyriatyn, injures three</title>
+<link>https://www.ukrinform.net/rubric-ato/4192079-russian-drone-strike-sets-residential-building-ablaze-in-pyriatyn-injures-three.html</link>
+<guid isPermaLink="false">5169eb6f9a55</guid>
+<pubDate>Sat, 05 Dec 2026 17:01:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A Russian drone struck a two-storey residential building in Pyriatyn, Poltava region, causing a fire and injuring three people, including a child. · Poltava</description>
+</item>
+
+<item>
+<title>[Media] Death toll from Russian attacks in Rivne region rises to two</title>
+<link>https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html</link>
+<guid isPermaLink="false">5743da5838ce</guid>
+<pubDate>Sat, 05 Dec 2026 16:25:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · The death toll from Russian attacks in the Rivne region has risen to two, as another person has been reported injured. · Rivne</description>
+</item>
+
+<item>
+<title>[Media] Russian drone strikes evacuation vehicle in Donetsk region</title>
+<link>https://www.ukrinform.net/rubric-ato/4192074-russian-drone-strikes-evacuation-vehicle-in-donetsk-region.html</link>
+<guid isPermaLink="false">6aea796ccd64</guid>
+<pubDate>Sat, 05 Dec 2026 16:03:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A Russian FPV drone attacked a vehicle of the Phoenix emergency evacuation team of the State Emergency Service of Ukraine (SES) in the Sviatohirsk community of the Donetsk region. · Donetsk oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian attack damages energy equipment in Khmelnytskyi region, causing power outages</title>
+<link>https://www.ukrinform.net/rubric-economy/4192069-russian-attack-damages-energy-equipment-in-khmelnytskyi-region-causing-power-outages.html</link>
+<guid isPermaLink="false">5493ca2c67dc</guid>
+<pubDate>Sat, 05 Dec 2026 15:41:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Energy equipment was damaged in another Russian attack on the Khmelnytskyi region. · Khmelnytskyi</description>
+</item>
+
+<item>
+<title>[Media] Civilian killed, another injured in Russian attack on Rivne</title>
+<link>https://www.ukrinform.net/rubric-ato/4192057-civilian-killed-another-injured-in-russian-attack-on-rivne.html</link>
+<guid isPermaLink="false">c47a7fec9083</guid>
+<pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · One person was killed and another injured in a Russian attack on a service center in Rivne. · Rivne</description>
+</item>
+
+<item>
+<title>[Media] Fire at critical infrastructure facility in Kaniv extinguished after Russian attack</title>
+<link>https://www.ukrinform.net/rubric-ato/4192053-fire-at-critical-infrastructure-facility-in-kaniv-extinguished-after-russian-attack.html</link>
+<guid isPermaLink="false">65aa59f16c23</guid>
+<pubDate>Sat, 05 Dec 2026 14:40:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Rescuers have extinguished a fire at a critical infrastructure facility in Kaniv, Cherkasy region, following a Russian strike in the morning of December 5. · Cherkasy</description>
+</item>
+
+<item>
+<title>[State claim] ❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам энергетической инфраструктуры и морскому судну, задействованным в</title>
+<link>https://t.me/mod_russia/69626</link>
+<guid isPermaLink="false">04e14b37eed5</guid>
+<pubDate>Sat, 05 Dec 2026 14:27:44 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
+
+<item>
+<title>[Media] President Zelensky thanks Ukrainian volunteers for supporting military and helping people</title>
+<link>https://www.ukrinform.net/rubric-society/4192044-president-zelensky-thanks-ukrainian-volunteers-for-supporting-military-and-helping-people.html</link>
+<guid isPermaLink="false">58705bf9f03d</guid>
+<pubDate>Sat, 05 Dec 2026 14:05:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · President of Ukraine Volodymyr Zelensky, marking International Volunteer Day, thanked Ukrainians and international friends for supporting the military, helping residents of frontline and border areas, and assisting everyone affected by Russian attacks.</description>
+</item>
+
+<item>
+<title>[Media] Ukraine strikes key Russian explosives factory, ammunition depot, General Staff confirms</title>
+<link>https://kyivindependent.com/ukraine-strikes-key-russian-explosives-factory-ammunition-depot-general-staff-confirms-2/</link>
+<guid isPermaLink="false">2800d5e068f6</guid>
+<pubDate>Sat, 05 Dec 2026 13:53:46 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>The Kyiv Independent · The Sverdlov plant is one of Russia&#39;s largest manufacturers of explosives used in ammunition and missile warheads.</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks hit 13 regions of Ukraine overnight – PM Koretsky</title>
+<link>https://www.ukrinform.net/rubric-ato/4192040-russian-attacks-hit-13-regions-of-ukraine-overnight-pm-koretsky.html</link>
+<guid isPermaLink="false">7b3222c438d7</guid>
+<pubDate>Sat, 05 Dec 2026 13:43:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Russia attacked Ukraine with missiles and drones overnight and in the morning, with the consequences of the attacks reported in 13 regions of the country.</description>
 </item>
 
 <item>
@@ -1140,222 +1356,6 @@
 <pubDate>Thu, 03 Dec 2026 09:55:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · The number of people injured in Russia&#39;s drone attack on Kyiv on December 3 has risen to 26. · Kyiv</description>
-</item>
-
-<item>
-<title>[State claim] ✅ По уточненной информации, по состоянию на данный момент движение пригородных поездов на железнодорожном перегоне Матвеев Курган – Неклиновка – Марцево восстановлено.</title>
-<link>https://t.me/Yuri_Slusar/8124</link>
-<guid isPermaLink="false">a99020ae65ed</guid>
-<pubDate>Thu, 03 Dec 2026 09:48:55 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Media] Another shopping mall damaged in Russian attack on Kyiv&#39;s Obolonskyi district – mayor</title>
-<link>https://www.ukrinform.net/rubric-ato/4191236-another-shopping-mall-damaged-in-russian-attack-on-kyivs-obolonskyi-district-mayor.html</link>
-<guid isPermaLink="false">06b3764dd929</guid>
-<pubDate>Thu, 03 Dec 2026 09:41:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · A non-residential building was damaged in a Russian attack on Kyiv&#39;s Obolonskyi district. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Novoshakhtinsk oil refinery&#39;s tank farm almost completely destroyed by Ukrainian strikes – media</title>
-<link>https://www.ukrinform.net/rubric-ato/4191222-novoshakhtinsk-oil-refinerys-tank-farm-almost-completely-destroyed-by-ukrainian-strikes-media.html</link>
-<guid isPermaLink="false">82114afd900c</guid>
-<pubDate>Thu, 03 Dec 2026 09:19:00 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ukrinform · The Novoshakhtinsk oil refinery in Russia&#39;s Rostov region remains on fire following two Ukrainian strikes carried out on November 23 and 28. · Rostov oblast</description>
-</item>
-
-<item>
-<title>[State claim] Russia → Ukraine · settlement captured, as claimed</title>
-<link>https://t.me/mod_russia/69561</link>
-<guid isPermaLink="false">9c3f1f4aff88</guid>
-<pubDate>Thu, 03 Dec 2026 09:04:17 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ministry of Defence of Russia · Юрьевка Донецкой</description>
-</item>
-
-<item>
-<title>[Media] Russian attack damages Kyiv shopping centre, killing four and injuring others</title>
-<link>https://www.ukrinform.net/rubric-ato/4191178-russian-attack-damages-kyiv-shopping-centre-killing-four-and-injuring-others.html</link>
-<guid isPermaLink="false">5ec361d0c6ac</guid>
-<pubDate>Thu, 03 Dec 2026 08:58:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · In the Obolon district of Kyiv, according to preliminary reports, a shopping centre building has been damaged as a result of a Russian attack; four people have been killed and there are casualties. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russia bombards Kyiv with drones on third day of terror, several killed in shopping center strike</title>
-<link>https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/</link>
-<guid isPermaLink="false">c4a13b1306a4</guid>
-<pubDate>Thu, 03 Dec 2026 08:39:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · Kyiv Independent reporters in the district said the shopping mall hit is located directly above the Heroiv Dnipra metro station. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Air defences down 76 of 88 Russian drones launched against Ukraine since evening</title>
-<link>https://www.ukrinform.net/rubric-ato/4191174-air-defences-down-76-of-88-russian-drones-launched-against-ukraine-since-evening.html</link>
-<guid isPermaLink="false">07c2b4ae1fac</guid>
-<pubDate>Thu, 03 Dec 2026 08:29:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Air defence forces have shot down 76 of the 88 drones used by Russian invaders to attack Ukraine since the evening of 2 December.</description>
-</item>
-
-<item>
-<title>[Media] Russian night-time attack injures nine in Kharkiv’s Industrial District</title>
-<link>https://www.ukrinform.net/rubric-ato/4191172-russian-nighttime-attack-injures-nine-in-kharkivs-industrial-district.html</link>
-<guid isPermaLink="false">6a5adc45ddc1</guid>
-<pubDate>Thu, 03 Dec 2026 07:33:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Nine people were injured in Kharkiv’s Industrial District following a Russian attack on the night of 3 December. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 113 combat clashes · 198 guided aerial bombs dropped · 8,836 kamikaze drones used · 1,891 shellings · 24 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43055</link>
-<guid isPermaLink="false">5b7fef529dd1</guid>
-<pubDate>Thu, 03 Dec 2026 06:40:37 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Павлівка, Семенівка · Sumy oblast: Лужки, Кореньок, Тополя, Писарівка, Мала Корчаківка, Суходіл, Бруски, Покровське, Юнаківка, Гірки, Товстодубове, Хлібороб, Sumy oblast: населені пункти Лужки, Кореньок, Тополя, Писарівка, Мала Корчаківка, Суходіл, Бруски, Покровське, Юнаківка, Гірки, Товстодубове, Хлібороб</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 918 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/69557</link>
-<guid isPermaLink="false">07374992db9c</guid>
-<pubDate>Thu, 03 Dec 2026 05:22:47 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Volgograd oblast, Voronezh oblast, Kaluga oblast, Kursk oblast, Lipetsk oblast, Oryol oblast, Penza oblast, Rostov oblast, Saratov oblast, Smolensk oblast, Tver oblast, Tula oblast, Ulyanovsk oblast, Moscow oblast, Crimea, Tatarstan, Sea of Azov</description>
-</item>
-
-<item>
-<title>[State claim] ❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по морским судам, задействованным в интересах ВСУ.</title>
-<link>https://t.me/mod_russia/69556</link>
-<guid isPermaLink="false">2ca7f433bc1c</guid>
-<pubDate>Thu, 03 Dec 2026 05:11:29 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[State claim] Сегодня ночью Ростовская область подвергалась массированной воздушной атаке, в ходе отражения которой было уничтожено и подавлено более 70 БПЛА в шести районах области: Азовском, Верхнед</title>
-<link>https://t.me/Yuri_Slusar/8123</link>
-<guid isPermaLink="false">957441e9585d</guid>
-<pubDate>Thu, 03 Dec 2026 04:08:35 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Media] 5 killed, 14 injured in Zaporizhzhia following Russian glide bomb attack</title>
-<link>https://kyivindependent.com/4-killed-14-injured-in-zaporizhzhia-following-russian-glide-bomb-attack/</link>
-<guid isPermaLink="false">22125b9e1e0c</guid>
-<pubDate>Thu, 03 Dec 2026 03:44:09 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · Russia launched glide bombs on Zaporizhzhia on Dec. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
-<link>https://t.me/DeepStateUA/24090</link>
-<guid isPermaLink="false">488e27d15b15</guid>
-<pubDate>Wed, 02 Dec 2026 20:47:50 +0000</pubDate>
-<category>Front line changes</category>
-<description>DeepState · Костянтинівці</description>
-</item>
-
-<item>
-<title>[Operational report] Українську балістичну ракету «Сапсан» уже випробовують по цілях на території росії Про це повідомив начальник ракетних військ і артилерії ЗСУ, Герой України полковник Сергій Мусіє</title>
-<link>https://t.me/GeneralStaffZSU/43053</link>
-<guid isPermaLink="false">40df60e173f6</guid>
-<pubDate>Wed, 02 Dec 2026 20:25:23 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 93 combat clashes · 142 guided aerial bombs dropped · 1,226 shellings</title>
-<link>https://t.me/GeneralStaffZSU/43052</link>
-<guid isPermaLink="false">c253f3d53cae</guid>
-<pubDate>Wed, 02 Dec 2026 20:04:04 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
-<guid isPermaLink="false">e45f1e758115</guid>
-<pubDate>Wed, 02 Dec 2026 16:14:22 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Ukrainian equipment losses)</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
-<guid isPermaLink="false">e5ef1129a92f</guid>
-<pubDate>Wed, 02 Dec 2026 16:14:15 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Russian equipment losses)</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Центрально-Городском районе оккупированной Горловки Донецкой области в результате удара украинского беспилотника полностью уничтожен пассажирский автобус.</title>
-<link>https://t.me/astrapress/132841</link>
-<guid isPermaLink="false">f21931960331</guid>
-<pubDate>Wed, 02 Dec 2026 16:05:29 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Oryol oblast, Donetsk oblast</description>
-</item>
-
-<item>
-<title>[Media] Inside a Ukrainian power plant Russia is trying to destroy — again</title>
-<link>https://kyivindependent.com/inside-a-ukrainian-power-plant-russia-is-trying-to-destroy-again/</link>
-<guid isPermaLink="false">3c69b5618204</guid>
-<pubDate>Wed, 02 Dec 2026 15:44:51 +0000</pubDate>
-<category>Infrastructure</category>
-<description>The Kyiv Independent · In this report, the Kyiv Independent’s Dominic Culverwell visits a thermal power plant operated by DTEK, Ukraine’s largest private energy company, after a Russian attack. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russian strike hits residential building in Zaporizhzhia, people may be trapped under rubble</title>
-<link>https://www.ukrinform.net/rubric-ato/4190960-russian-strike-hits-residential-building-in-zaporizhzhia-people-may-be-trapped-under-rubble.html</link>
-<guid isPermaLink="false">1cf1a23039f2</guid>
-<pubDate>Wed, 02 Dec 2026 15:36:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian troops have attacked Zaporizhzhia. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Два человека погибли в Запорожье в результате российской атаки, — ОВА Пятеро человек ранены.</title>
-<link>https://t.me/astrapress/132836</link>
-<guid isPermaLink="false">2e6769f3830c</guid>
-<pubDate>Wed, 02 Dec 2026 15:21:58 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Russian drone strike on Kyiv infrastructure facility kills three, injures five</title>
-<link>https://www.ukrinform.net/rubric-ato/4190937-russian-drone-strike-on-kyiv-infrastructure-facility-kills-three-injures-five.html</link>
-<guid isPermaLink="false">13226a88b60b</guid>
-<pubDate>Wed, 02 Dec 2026 14:48:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Three people were killed and five injured at an infrastructure site in the Dniprovskyi district of Kyiv after it was struck by a Russian UAV. · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] ВС РФ нанесли удар по центру Запорожья.</title>
-<link>https://t.me/astrapress/132830</link>
-<guid isPermaLink="false">9495270df63d</guid>
-<pubDate>Wed, 02 Dec 2026 14:44:38 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
 </item>
 
 </channel>
