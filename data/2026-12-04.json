@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-05T02:28:43+00:00",
+ "generated_at": "2026-12-05T13:26:15+00:00",
  "events": [
   {
    "date": "2026-12-04",
@@ -728,7 +728,7 @@
    "source_name": "The Kyiv Independent",
    "source_side": "media",
    "source_url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
-   "quote": "'Children may be trapped beneath the rubble' — Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 12",
+   "quote": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
    "time": "21:37",
    "actor": "Russia",
    "target": "Ukraine",
@@ -749,7 +749,7 @@
    "quote_en": null,
    "detail_en": null,
    "locations_en": null,
-   "id": "14a6dc604da2"
+   "id": "f8d1834f4439"
   },
   {
    "date": "2026-12-04",
