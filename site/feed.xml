@@ -6,7 +6,79 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 19:11:55 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 02:28:43 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">e45f1e758115</guid>
+<pubDate>Sat, 05 Dec 2026 02:28:41 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">e5ef1129a92f</guid>
+<pubDate>Sat, 05 Dec 2026 02:28:40 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Russian strike damages Suspilne central office in Kyiv</title>
+<link>https://www.ukrinform.net/rubric-ato/4191868-russian-strike-damages-suspilne-central-office-in-kyiv.html</link>
+<guid isPermaLink="false">89a8c20967c1</guid>
+<pubDate>Fri, 04 Dec 2026 20:59:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · As a result of Russian shelling on the evening of 4 December, the premises of “Suspilne”central office in Kyiv were damaged. · Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Injuries from Russian attack in Kyiv’s Shevchenkivskyi district rise to four</title>
+<link>https://www.ukrinform.net/rubric-ato/4191867-injuries-from-russian-attack-in-kyivs-shevchenkivskyi-district-rise-to-four.html</link>
+<guid isPermaLink="false">960c4aa5a045</guid>
+<pubDate>Fri, 04 Dec 2026 20:28:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · In the Shevchenkivskyi district of Kyiv, four people have already been injured as a result of debris falling from a Russian drone, including a child. · Kyiv</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 178 combat clashes · 157 guided aerial bombs dropped · 3,819 kamikaze drones used · 1,251 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43079</link>
+<guid isPermaLink="false">79de8704d2fa</guid>
+<pubDate>Fri, 04 Dec 2026 20:03:12 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Russian forces deliberately kill cyclist with drone in Sumy region</title>
+<link>https://www.ukrinform.net/rubric-ato/4191865-russian-forces-deliberately-kill-cyclist-with-drone-in-sumy-region.html</link>
+<guid isPermaLink="false">5b27f4731d83</guid>
+<pubDate>Fri, 04 Dec 2026 19:57:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · In the Shalyhyne community of the Shostka district in the Sumy region, a local resident who was riding a bicycle was killed as a result of a Russian drone attack. · Sumy</description>
+</item>
+
+<item>
+<title>[Media] &#39;Children may be trapped beneath the rubble&#39; — Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 12</title>
+<link>https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/</link>
+<guid isPermaLink="false">14a6dc604da2</guid>
+<pubDate>Fri, 04 Dec 2026 19:37:02 +0000</pubDate>
+<category>Civilian damage</category>
+<description>The Kyiv Independent · Six homes in the city&#39;s Dniprovskyi district came under fire during the combined attack, authorities said. · Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Drone debris falls in open area in Kyiv’s Shevchenkivskyi district, casualties reported</title>
+<link>https://www.ukrinform.net/rubric-ato/4191855-drone-debris-falls-in-open-area-in-kyivs-shevchenkivskyi-district-casualties-reported.html</link>
+<guid isPermaLink="false">7ef7a3078bec</guid>
+<pubDate>Fri, 04 Dec 2026 19:31:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · In the Shevchenkivskyi district of Kyiv, debris from a drone has fallen in an open area; there are casualties. · Kyiv</description>
+</item>
 
 <item>
 <title>[Unconfirmed] В подмосковном Ногинске прошли одиночные пикеты против переименования города В Ногинске жители продолжают выступать против инициативы переименовать город в Богородск.</title>
@@ -18,12 +90,12 @@
 </item>
 
 <item>
-<title>[Media] Russian drone hits central Kyiv, casualties reported</title>
+<title>[Media] Russian drone hits central Kyiv, injuring 4</title>
 <link>https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/</link>
-<guid isPermaLink="false">4cf3e0a0b12a</guid>
+<guid isPermaLink="false">5b210785f5f8</guid>
 <pubDate>Fri, 04 Dec 2026 18:44:15 +0000</pubDate>
 <category>Civilian damage</category>
-<description>The Kyiv Independent · Kyiv Independent journalists on the ground reported hearing loud explosions at just after 7:48 p.m. · Kyiv</description>
+<description>The Kyiv Independent · A 15-year-old boy is hospitalized and in serious condition after being injured in the attack. · Kyiv</description>
 </item>
 
 <item>
@@ -1284,78 +1356,6 @@
 <pubDate>Wed, 02 Dec 2026 09:25:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · Russian forces struck a bus station in the Osnovianskyi district of Kharkiv with a Banderol missile, killing six people and injuring 12. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] Finland ready to consider proposal to intercept Russian missiles over Ukraine – FM</title>
-<link>https://www.ukrinform.net/rubric-polytics/4190762-finland-ready-to-consider-proposal-to-intercept-russian-missiles-over-ukraine-fm.html</link>
-<guid isPermaLink="false">c104c7045284</guid>
-<pubDate>Wed, 02 Dec 2026 09:10:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Finland is ready to consider Poland’s proposal to intercept Russian missiles heading toward NATO countries over Ukrainian territory and discuss the initiative with other Alliance members.</description>
-</item>
-
-<item>
-<title>[Media] Romania says Black Sea ceasefire should be first step toward peace</title>
-<link>https://www.ukrinform.net/rubric-polytics/4190757-romania-says-black-sea-ceasefire-should-be-first-step-toward-peace.html</link>
-<guid isPermaLink="false">dccf4d73f689</guid>
-<pubDate>Wed, 02 Dec 2026 08:53:00 +0000</pubDate>
-<category>Naval</category>
-<description>Ukrinform · Romania is calling for a ceasefire in the Black Sea as the first step toward peace and wants to remain involved in the peace negotiations, including through consultations with Türkiye, Poland and other NATO allies. · Black Sea</description>
-</item>
-
-<item>
-<title>[State claim] 🏆 Отличная новость: наш железнодорожный вокзал, один из самых красивых в стране, — теперь признан лучшим проектом развития железнодорожной инфраструктуры в России.</title>
-<link>https://t.me/Hinshtein/19889</link>
-<guid isPermaLink="false">d052fdff7092</guid>
-<pubDate>Wed, 02 Dec 2026 08:51:48 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Kursk oblast · Kursk oblast</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 115 combat clashes · 215 guided aerial bombs dropped · 7,978 kamikaze drones used · 1,879 shellings · 28 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43048</link>
-<guid isPermaLink="false">f5bcc7d795b2</guid>
-<pubDate>Wed, 02 Dec 2026 06:29:01 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Яструбине, Вільшанка · Sumy oblast: Заріччя, Гаврилова Слобода, Гута, Фотовиж, Бачівськ, Товстодубове, Суходіл, Кучерівка, Кореньок, Яструбщина, Гірки, Безсалівка, Отруба, Волфине, Павлівка, Ободи, Корчаківка, Андріївка, Кіндратівка, Олексіївка, Юнаківка, Лужки, Храпівщина, Малі Рибці, Миропілля, Запсілля, Chernihiv oblast: Єліне, Бучки</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 852 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/69536</link>
-<guid isPermaLink="false">8bb5596137b7</guid>
-<pubDate>Wed, 02 Dec 2026 06:06:21 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Bryansk oblast, Belgorod oblast, Kursk oblast, Kaluga oblast, Oryol oblast, Tula oblast, Voronezh oblast, Tver oblast, Tambov oblast, Ryazan oblast, Vladimir oblast, Smolensk oblast, Saratov oblast, Rostov oblast, Volgograd oblast, Moscow oblast, Crimea, над акваториями Черного, Sea of Azov</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian drones reportedly target Russian Tambov gunpowder plant, Port of Azov</title>
-<link>https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/</link>
-<guid isPermaLink="false">070f4cb7e0ef</guid>
-<pubDate>Wed, 02 Dec 2026 05:45:40 +0000</pubDate>
-<category>Naval</category>
-<description>The Kyiv Independent · The Tambov Gunpowder Plant, owned by Russian state defense conglomerate Rostec, is one of Russia&#39;s largest gunpowder manufacturers. · Tambov oblast</description>
-</item>
-
-<item>
-<title>[State claim] ❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по объектам топливной, транспортной, телекоммуникационной и логист</title>
-<link>https://t.me/mod_russia/69535</link>
-<guid isPermaLink="false">82cd66245ce8</guid>
-<pubDate>Wed, 02 Dec 2026 05:06:45 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 20 БПЛА уничтожены в городе Ростове-на-Дону, а также в 6 районах области: Азовском, Боковском, Верхнедонском, </title>
-<link>https://t.me/Yuri_Slusar/8100</link>
-<guid isPermaLink="false">82c8af8d5654</guid>
-<pubDate>Wed, 02 Dec 2026 04:11:49 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
 </item>
 
 </channel>
