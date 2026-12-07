@@ -6,7 +6,61 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 21:55:32 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 03:33:18 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">8a10a14393c6</guid>
+<pubDate>Mon, 07 Dec 2026 03:33:16 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">0ae94b039386</guid>
+<pubDate>Mon, 07 Dec 2026 03:33:15 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Семь человек пострадали в результате атаки ВС РФ на Харьков, — власти По словам Олега Синегубова, главы Харьковской ОГА, были атакованы Холодногорский и Основянский районы.</title>
+<link>https://t.me/astrapress/133212</link>
+<guid isPermaLink="false">d418792ce920</guid>
+<pubDate>Mon, 07 Dec 2026 00:18:45 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Ukraine expected to receive upgraded Ruta cruise missiles by year&#39;s end, manufacturer says</title>
+<link>https://kyivindependent.com/ukraine-expected-to-receive-upgraded-ruta-cruise-missiles-by-years-end-manufacturer-says/</link>
+<guid isPermaLink="false">61294a86cb6f</guid>
+<pubDate>Sun, 06 Dec 2026 23:22:36 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>The Kyiv Independent · The company originally focused on developing high-speed passenger aircraft before moving into defense manufacturing in response to Russia&#39;s invasion, Kokorich told the Guardian.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Белгородская область под атакой БПЛА, в городе Строитель горит частный дом, — OSINT-анализ ASTRA Около полуночи местные тг-каналы сообщили, что в Белгородском округе прозвучало не менее </title>
+<link>https://t.me/astrapress/133209</link>
+<guid isPermaLink="false">be4c7151b582</guid>
+<pubDate>Sun, 06 Dec 2026 23:10:25 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Belgorod oblast</description>
+</item>
+
+<item>
+<title>[Media] Destroying Russian ballistic missile launchers, disabling oil refineries — Ukraine&#39;s top commander details wins on Armed Forces Day</title>
+<link>https://kyivindependent.com/destroying-russian-ballistic-missile-launchers-disabling-oil-refineries-ukraines-top-commander-details-wins-on-armed-forces-day/</link>
+<guid isPermaLink="false">06e3d91aedd9</guid>
+<pubDate>Sun, 06 Dec 2026 22:14:25 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>The Kyiv Independent · Ukraine has hit at least 13 Russian ballistic missile launchers since August and crippled over half of Russia&#39;s oil refining capacity, among other successes, Commander-in-Chief Mykhailo Drapatyi said on Dec.</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1302,60 +1356,6 @@
 <pubDate>Fri, 04 Dec 2026 07:37:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · Several civilian facilities and businesses in Kropyvnytskyi were damaged in a Russian attack this morning. · Kirovohrad oblast</description>
-</item>
-
-<item>
-<title>[Media] General Staff: Russia has lost 1,665,157 troops in Ukraine since Feb. 24, 2022</title>
-<link>https://kyivindependent.com/general-staff-russia-has-lost-1-665-157-troops-in-ukraine-since-feb-24-2022/</link>
-<guid isPermaLink="false">a739530ba45f</guid>
-<pubDate>Fri, 04 Dec 2026 07:27:56 +0000</pubDate>
-<category>Claimed losses</category>
-<description>The Kyiv Independent · The number includes 2,451 casualties that Russian forces suffered over the past day.</description>
-</item>
-
-<item>
-<title>[Operational report] 4 грудня – День ракетних військ і артилерії.</title>
-<link>https://t.me/GeneralStaffZSU/43065</link>
-<guid isPermaLink="false">b247df119fe0</guid>
-<pubDate>Fri, 04 Dec 2026 07:19:35 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>General Staff of the Armed Forces of Ukraine · Black Sea, Moscow</description>
-</item>
-
-<item>
-<title>[Media] Air defenses intercept 44 of 71 Russian drones launched against Ukraine overnight</title>
-<link>https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html</link>
-<guid isPermaLink="false">f501eb98a297</guid>
-<pubDate>Fri, 04 Dec 2026 07:15:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine&#39;s air defense forces neutralized 44 of the 71 drones launched by Russian forces against Ukraine on the night of December 3-4.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] «Есть тяжелые последствия».</title>
-<link>https://t.me/astrapress/133006</link>
-<guid isPermaLink="false">dab01490c920</guid>
-<pubDate>Fri, 04 Dec 2026 07:13:45 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Nizhny Novgorod oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] 2 человека пострадали в результате российской атаки в Харькове, — ОВА «Враг нанес удар по Основянскому району.</title>
-<link>https://t.me/astrapress/133005</link>
-<guid isPermaLink="false">edc8f1fd11b9</guid>
-<pubDate>Fri, 04 Dec 2026 07:10:10 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kharkiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Нижегородской области атакован завод им.</title>
-<link>https://t.me/astrapress/133004</link>
-<guid isPermaLink="false">0c8580a2c5b4</guid>
-<pubDate>Fri, 04 Dec 2026 07:01:12 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Nizhny Novgorod oblast</description>
 </item>
 
 </channel>
