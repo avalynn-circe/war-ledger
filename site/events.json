@@ -1,6 +1,440 @@
 {
- "generated_at": "2026-12-07 15:31",
+ "generated_at": "2026-12-08 05:06",
  "days": [
+  {
+   "date": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "category": "air_attack",
+     "source_id": "mod_russia",
+     "source_name": "Ministry of Defence of Russia",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/mod_russia/69687",
+     "quote": "❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по промышленным объектам и морским судам, задействованным в интересах ВСУ.",
+     "time": null,
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "strike, as claimed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T05:01:37+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "a719ded3f2a8"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "air_attack",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
+     "quote": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
+     "time": "01:49",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "The reported preparations follow President Donald Trump's warning earlier on Dec.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T23:49:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "7300ad783df4"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/133303",
+     "quote": "В Запорожье в результате российской атаки повреждено здание медучреждения, — ОВА «В результате вражеской атаки на Вознесеновский район Запорожья повреждено здание медицинского учреждения.",
+     "time": "04:22",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T02:22:02+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "31c9f6e6042e"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "civilian_damage",
+     "source_id": "gov_rostov",
+     "source_name": "Governor of Rostov oblast",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/Yuri_Slusar/8151",
+     "quote": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область около полутора десятков БПЛА уничтожены в городе Каменске-Шахтинском и Каменском районе.",
+     "time": "05:41",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "attack on the region, as reported by the governor",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Rostov oblast"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T03:41:43+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "855763ccbac9"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "strikes_in_russia",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/133305",
+     "quote": "Генсек НАТО заявил, что требования России о выводе войск НАТО из восточных стран-членов «не будут выполнены» и «не станут предметом обсуждения» «Инфраструктура НАТО вообще не рассматривается.",
+     "time": "05:44",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Moscow",
+      "Kyiv"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T03:44:33+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "f4d30f1d085c"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "losses_claimed",
+     "source_id": "oryx_russia",
+     "source_name": "Oryx (Russian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+     "quote": "Russia - 24363, of which: destroyed: 19316, damaged: 1012, abandoned: 1193, captured: 2842",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Russia",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 24363,
+      "destroyed": 19316,
+      "damaged": 1012,
+      "abandoned": 1193,
+      "captured": 2842
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 4464
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 2436
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 6508
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 757
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 65
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 443
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 323
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 744
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 47
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 183
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 622
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1074
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 653
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 71
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 12
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 471
+      },
+      {
+       "label": "Radars",
+       "count": 144
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 108
+      },
+      {
+       "label": "Aircraft",
+       "count": 210
+      },
+      {
+       "label": "Helicopters",
+       "count": 188
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 26
+      },
+      {
+       "label": "Naval Ships and Submarines",
+       "count": 41
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 4775
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-08T05:06:00.266950+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "0ae94b039386"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "losses_claimed",
+     "source_id": "oryx_ukraine",
+     "source_name": "Oryx (Ukrainian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+     "quote": "Ukraine - 12428, of which: destroyed: 9800, damaged: 732, abandoned: 695, captured: 1201",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Ukraine",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 12428,
+      "destroyed": 9800,
+      "damaged": 732,
+      "abandoned": 695,
+      "captured": 1201
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 1477
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 568
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 1628
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 1498
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 1022
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 2237
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 105
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 304
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 19
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 37
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 308
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1015
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 139
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 8
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 51
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 179
+      },
+      {
+       "label": "Radars And Communications Equipment",
+       "count": 152
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 12
+      },
+      {
+       "label": "Aircraft",
+       "count": 122
+      },
+      {
+       "label": "Helicopters",
+       "count": 59
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 29
+      },
+      {
+       "label": "Naval Ships",
+       "count": 44
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 1414
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-08T05:06:00.709605+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "8a10a14393c6"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "weapons_deliveries",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/",
+     "quote": "'We will not leave Ukrainians out in the cold' — Netherlands to provide $380 million in military aid to Ukraine",
+     "time": "04:05",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Amsterdam's contribution will be directed to NATO's Prioritized Ukraine Requirements List (PURL), which funds U.S.-made weapons purchases for Ukraine.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T02:05:45+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "05e09cbc314b"
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "events": [
@@ -205,6 +639,120 @@
      "detail_en": null,
      "locations_en": null,
      "id": "5b1f764440b3"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "air_attack",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4192741-russian-attack-sparks-large-fire-at-car-park-in-bila-tserkva.html",
+     "quote": "Russian attack sparks large fire at car park in Bila Tserkva",
+     "time": "19:42",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "A Russian attack has caused a fire at a vehicle parking lot in Bila Tserkva, Kyiv region.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kyiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T17:42:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "885c341d41f1"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "air_attack",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-polytics/4192757-poland-technically-ready-to-shoot-down-russian-missiles-over-ukraine-polish-general.html",
+     "quote": "Poland technically ready to shoot down Russian missiles over Ukraine -- Polish general",
+     "time": "20:18",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "The Polish Armed Forces, in coordination with Ukraine, are technically ready to shoot down Russian missiles heading toward Poland while they are still in Ukrainian airspace, but political will is needed to do so.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T18:18:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b4ec5549df15"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "air_attack",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+     "quote": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+     "time": "21:55",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "His warning comes as lawmakers face a Dec.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T19:55:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "4a6142b1b488"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "air_attack",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-polytics/4192790-trump-criticises-congress-and-threatens-to-cut-off-ukraine-aid-amid-shutdown.html",
+     "quote": "Trump criticises Congress and threatens to cut off Ukraine aid amid shutdown",
+     "time": "22:59",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "US President Donald Trump has stated that, in the event of a federal government shutdown, the United States would be forced to redeploy troops from Europe, Asia and Africa, as well as to halt further foreign aid, particularly to Ukraine.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T20:59:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "707a4d375bbd"
     },
     {
      "date": "2026-12-07",
@@ -615,6 +1163,66 @@
     },
     {
      "date": "2026-12-07",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4192693-russian-drone-strike-on-dnipro-injures-four-damages-business.html",
+     "quote": "Russian drone strike on Dnipro injures four, damages business",
+     "time": "17:43",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "The number of people injured in a Russian drone attack on Dnipro has risen to four, while a business facility has been damaged.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Dnipro"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T15:43:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "632e44abec1a"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/133293",
+     "quote": "ВС РФ атаковали частный сектор в Запорожье, два человека ранены, разрушены дома, — ОВА «Враг атаковал Космический район Запорожья.",
+     "time": "23:31",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T21:31:15+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "c1de9ac74e40"
+    },
+    {
+     "date": "2026-12-07",
      "category": "strikes_in_russia",
      "source_id": "mod_russia",
      "source_name": "Ministry of Defence of Russia",
@@ -659,6 +1267,60 @@
     {
      "date": "2026-12-07",
      "category": "strikes_in_russia",
+     "source_id": "mod_russia",
+     "source_name": "Ministry of Defence of Russia",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/mod_russia/69681",
+     "quote": "⚡️ В течение дня в период с 8.00 до 20.00 мск дежурными силами ПВО перехвачены и уничтожены 60 украинских беспилотных летательных аппаратов самолетного типа над территориями Белгородской, Брянской, Оренбургской, Самарской, Саратовской, Свердловской, Тюменской, Челябинской областей, Пермского края, Республики Башкортос…",
+     "time": null,
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "UAVs intercepted, as claimed (8:00 to 20:00 MSK)",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "intercepted_claimed": 60
+     },
+     "breakdown": [],
+     "locations": [
+      "Belgorod oblast",
+      "Bryansk oblast",
+      "Orenburg oblast",
+      "Samara oblast",
+      "Saratov oblast",
+      "Sverdlovsk oblast",
+      "Tyumen oblast",
+      "Челябинской областей",
+      "Perm krai",
+      "Bashkortostan",
+      "Crimea"
+     ],
+     "lang": "ru",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-07T17:33:16+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": [
+      "Belgorod oblast",
+      "Bryansk oblast",
+      "Orenburg oblast",
+      "Samara oblast",
+      "Saratov oblast",
+      "Sverdlovsk oblast",
+      "Tyumen oblast",
+      "Челябинской областей",
+      "Perm krai",
+      "Bashkortostan",
+      "Crimea"
+     ],
+     "id": "d5b295195bbb"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "strikes_in_russia",
      "source_id": "generalstaff",
      "source_name": "General Staff of the Armed Forces of Ukraine",
      "source_side": "ua_official",
@@ -683,6 +1345,43 @@
      "detail_en": null,
      "locations_en": null,
      "id": "8a653c7f11ba"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "strikes_in_russia",
+     "source_id": "generalstaff",
+     "source_name": "General Staff of the Armed Forces of Ukraine",
+     "source_side": "ua_official",
+     "source_url": "https://t.me/GeneralStaffZSU/43111",
+     "quote": "514 збитих дронів і зачистка Добропілля.",
+     "time": null,
+     "actor": "Ukraine (General Staff)",
+     "target": "Russia",
+     "action": "strike, as claimed",
+     "detail": null,
+     "weapons": [
+      {
+       "name": "Shahed/Geran-2 strike UAV"
+      },
+      {
+       "name": "Electronic warfare"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Bryansk oblast"
+     ],
+     "lang": "uk",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T16:01:01+00:00",
+     "source_tier": "operational",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "890d3d9921c5"
     },
     {
      "date": "2026-12-07",
@@ -775,6 +1474,34 @@
     },
     {
      "date": "2026-12-07",
+     "category": "front_line",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-polytics/4192748-zelensky-burnham-discuss-sanctions-against-russia-frontline-situation.html",
+     "quote": "Zelensky, Burnham discuss sanctions against Russia, frontline situation",
+     "time": "20:00",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Ukrainian President Volodymyr Zelensky and UK Prime Minister Andy Burnham discussed the situation on the front line, sanctions against Russia and diplomatic efforts to end the war.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T18:00:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "acdc5651445d"
+    },
+    {
+     "date": "2026-12-07",
      "category": "front_activity",
      "source_id": "generalstaff",
      "source_name": "General Staff of the Armed Forces of Ukraine",
@@ -813,6 +1540,40 @@
       "Sumy oblast: населені пункти Бачівськ, Кореньок, Юнаківка, Бучки, Гірки"
      ],
      "id": "c89a55ad07cc"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "front_activity",
+     "source_id": "generalstaff",
+     "source_name": "General Staff of the Armed Forces of Ukraine",
+     "source_side": "ua_official",
+     "source_url": "https://t.me/GeneralStaffZSU/43112",
+     "quote": "Оперативна інформація станом на 22:00 07.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 91 бойове зіткнення.",
+     "time": "22:00",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "since 00:00, as of 22:00",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "clashes": 91,
+      "guided_bombs": 168,
+      "air_strikes": 53,
+      "kamikaze_drones": 4267,
+      "shellings": 1413
+     },
+     "breakdown": [],
+     "locations": [],
+     "lang": "uk",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-07T20:00:25+00:00",
+     "source_tier": "operational",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "f210cecd4b16"
     },
     {
      "date": "2026-12-07",
@@ -1198,6 +1959,34 @@
     },
     {
      "date": "2026-12-07",
+     "category": "air_defense",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4192764-germany-revives-army-air-defense-units-drawing-on-lessons-from-ukraine.html",
+     "quote": "Germany revives army air defense units, drawing on lessons from Ukraine",
+     "time": "21:00",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Germany is re-establishing the Bundeswehr's Army air defense units, which were disbanded in 2012, in response to growing aerial threats and lessons learned from Russia's war against Ukraine.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T19:00:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "513555f9a54c"
+    },
+    {
+     "date": "2026-12-07",
      "category": "electronic_warfare",
      "source_id": "ukrinform",
      "source_name": "Ukrinform",
@@ -1390,6 +2179,66 @@
     },
     {
      "date": "2026-12-07",
+     "category": "weapons_deliveries",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+     "quote": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+     "time": "21:04",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Key developments on Dec.",
+     "weapons": [
+      {
+       "name": "Storm Shadow/SCALP"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T19:04:39+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "d3d24c35afd3"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "logistics",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/attacks-on-ukraines-warehouses-logistics-facilities-surge-in-2026-business-register-shows/",
+     "quote": "Attacks on Ukraine's warehouses, logistics facilities surge in 2026, business register shows",
+     "time": "22:35",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "A register tracking damage to businesses recorded 56 entries in western and central Ukraine in 2026, more than in the previous three years combined.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T20:35:25+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "14352f0d79b2"
+    },
+    {
+     "date": "2026-12-07",
      "category": "naval",
      "source_id": "ukrinform",
      "source_name": "Ukrinform",
@@ -1418,6 +2267,34 @@
     },
     {
      "date": "2026-12-07",
+     "category": "naval",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/belgium-set-to-receive-lng-from-russian-shadow-fleet-days-ahead-of-eu-ban/",
+     "quote": "Belgium set to receive LNG from Russian shadow fleet, days ahead of EU ban",
+     "time": "23:35",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Belgium had weaned itself off Russian LNG imports earlier in 2026, but the port of Zeebrugge resumed shipments in November.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T21:35:47+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "3684dbd6082d"
+    },
+    {
+     "date": "2026-12-07",
      "category": "infrastructure",
      "source_id": "ukrinform",
      "source_name": "Ukrinform",
@@ -1443,6 +2320,40 @@
      "detail_en": null,
      "locations_en": null,
      "id": "a9ddeb1fc9ec"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "infrastructure",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/russia-launched-150-attacks-on-ukraines-energy-infrastructure-last-week-energy-ministry-says/",
+     "quote": "Russia launched 150 attacks on Ukraine's energy infrastructure last week, Energy Ministry says",
+     "time": "17:46",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Ukraine recorded over 300 incidents that damaged energy infrastructure over the past week, leaving consumers without electricity in Chernihiv, Kharkiv, Kyiv, Sumy, and Zaporizhzhia oblasts, Nekrasov said.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Chernihiv",
+      "Kharkiv",
+      "Kyiv",
+      "Sumy",
+      "Zaporizhzhia"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-07T15:46:15+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "a3e8da35e72b"
     }
    ]
   },
