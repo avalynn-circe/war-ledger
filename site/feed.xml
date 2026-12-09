@@ -6,7 +6,160 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 18:38:46 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:50:33 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">8a10a14393c6</guid>
+<pubDate>Wed, 09 Dec 2026 04:50:31 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">0ae94b039386</guid>
+<pubDate>Wed, 09 Dec 2026 04:50:30 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Губернатор Ростовской области заявил о более чем 50 сбитых БПЛА и повреждении дома в Шахтах По словам Юрия Слюсаря, минувшей ночью более 50 БПЛА были сбиты в городах Таганроге и Шахтах, </title>
+<link>https://t.me/astrapress/133373</link>
+<guid isPermaLink="false">06c72097092b</guid>
+<pubDate>Wed, 09 Dec 2026 04:23:27 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Rostov oblast, Taganrog, Tatarstan</description>
+</item>
+
+<item>
+<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 50 БПЛА уничтожены в городах Таганроге и Шахтах, а также в 6 районах области: Неклиновском, Усть-Донецком, Чер</title>
+<link>https://t.me/Yuri_Slusar/8155</link>
+<guid isPermaLink="false">8c41e4d8ba48</guid>
+<pubDate>Wed, 09 Dec 2026 03:56:10 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] EU to allocate additional EUR 37M to support Ukrainians and build shelters</title>
+<link>https://www.ukrinform.net/rubric-society/4193105-eu-to-allocate-additional-eur-37m-to-support-ukrainians-and-build-shelters.html</link>
+<guid isPermaLink="false">da5e27b96c66</guid>
+<pubDate>Wed, 09 Dec 2026 02:34:00 +0000</pubDate>
+<category>Field adaptations</category>
+<description>Ukrinform · The European Union has allocated an additional EUR 12 million in humanitarian aid to support the people of Ukraine during the winter, as well as a further EUR 25 million in grants, in partnership with the European Investment Bank (EIB), for the construction of shelters.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] ВС РФ атаковали Заводской район Запорожья, пострадали две женщины, — ОВА «В результате удара ранены две женщины.</title>
+<link>https://t.me/astrapress/133371</link>
+<guid isPermaLink="false">b4ae25971ed3</guid>
+<pubDate>Wed, 09 Dec 2026 01:37:15 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] AI-powered interceptor drone downs Russian Geran-5 for first time in head-on interception in Ukraine</title>
+<link>https://www.ukrinform.net/rubric-ato/4192989-aipowered-interceptor-drone-downs-russian-geran5-for-first-time-in-headon-interception-in-ukraine.html</link>
+<guid isPermaLink="false">d9c3543cd5b2</guid>
+<pubDate>Wed, 09 Dec 2026 00:40:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Ukraine has recorded the first successful head-on interception of a Russian jet-powered Shahed-type attack drone, with an AI-powered interceptor drone bringing down a Geran-5.</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian company develops multiplayer combat simulator to train commanders, drone operators</title>
+<link>https://kyivindependent.com/ukrainian-company-develops-multiplayer-combat-simulator-to-train-commanders-drone-operators/</link>
+<guid isPermaLink="false">726de2925932</guid>
+<pubDate>Wed, 09 Dec 2026 00:38:15 +0000</pubDate>
+<category>Infrastructure</category>
+<description>The Kyiv Independent · The simulator uses satellite and drone imagery to create three-dimensional models of real terrain, giving military personnel the opportunity to train in virtual environments that reflect actual battlefield conditions.</description>
+</item>
+
+<item>
+<title>[Media] Sweden deploys Patriot system to Poland to protect Ukrainian logistics hub</title>
+<link>https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/</link>
+<guid isPermaLink="false">7044a53bee16</guid>
+<pubDate>Tue, 08 Dec 2026 22:16:40 +0000</pubDate>
+<category>Air defence</category>
+<description>The Kyiv Independent · The Swedish commitment, which mark the first time Stockholm has participated in an international operation with the Patriot Air Defence System, aims to better protect NATO airspace along the military alliance&#39;s eastern flank.</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
+<link>https://t.me/DeepStateUA/24170</link>
+<guid isPermaLink="false">5b587614588f</guid>
+<pubDate>Tue, 08 Dec 2026 21:50:15 +0000</pubDate>
+<category>Front line changes</category>
+<description>DeepState · Костянтинівці</description>
+</item>
+
+<item>
+<title>[Media] Operation Whale: Paratroopers describe how they destroyed concrete bunkers and enemy drone operators</title>
+<link>https://www.ukrinform.net/rubric-ato/4192932-operation-whale-paratroopers-describe-how-they-destroyed-concrete-bunkers-and-enemy-drone-operators.html</link>
+<guid isPermaLink="false">fcb67e9b4474</guid>
+<pubDate>Tue, 08 Dec 2026 21:36:00 +0000</pubDate>
+<category>Field adaptations</category>
+<description>Ukrinform · During Operation Whale on the Oleksandrivka axis, soldiers of the 82nd Air Assault Brigade destroyed enemy concrete pillboxes and used armored vehicles to eliminate enemy drone operators.</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian PM, German ambassador discuss strengthening air defense, joint defense production</title>
+<link>https://www.ukrinform.net/rubric-polytics/4193184-ukrainian-pm-german-ambassador-discuss-strengthening-air-defense-joint-defense-production.html</link>
+<guid isPermaLink="false">a5b1989c855c</guid>
+<pubDate>Tue, 08 Dec 2026 20:58:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · Ukrainian Prime Minister Sergii Koretskyi discussed strengthening the country&#39;s air defenses and developing joint defense production with German Ambassador to Ukraine Boris Ruge.</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 129 combat clashes · 132 guided aerial bombs dropped · 4,088 kamikaze drones used · 1,122 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43119</link>
+<guid isPermaLink="false">076a90e542f1</guid>
+<pubDate>Tue, 08 Dec 2026 20:01:17 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Large fire reported following Ukrainian strike on oil depot</title>
+<link>https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/</link>
+<guid isPermaLink="false">68f17d5ec6ae</guid>
+<pubDate>Tue, 08 Dec 2026 19:53:44 +0000</pubDate>
+<category>Logistics and supply</category>
+<description>The Kyiv Independent · Explosions and a large fire were seen emanating from the site of the Rosneft-owned oil depot in the town of Dinskaya, according to monitoring channels.</description>
+</item>
+
+<item>
+<title>[Media] Latvian volunteer killed fighting on Ukraine’s front line</title>
+<link>https://www.ukrinform.net/rubric-ato/4193158-latvian-volunteer-killed-fighting-on-ukraines-front-line.html</link>
+<guid isPermaLink="false">631b26257f37</guid>
+<pubDate>Tue, 08 Dec 2026 19:21:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · A Latvian volunteer has been killed fighting Russian forces on the front line in Ukraine, becoming the sixth volunteer from Latvia to lose his life in Ukraine since Russia launched its full-scale invasion.</description>
+</item>
+
+<item>
+<title>[Media] Belgium allocates EUR 3M for mobile and school shelters in Ukraine</title>
+<link>https://www.ukrinform.net/rubric-society/4193151-belgium-allocates-eur-3m-for-mobile-and-school-shelters-in-ukraine.html</link>
+<guid isPermaLink="false">322d169f3974</guid>
+<pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
+<category>Field adaptations</category>
+<description>Ukrinform · The Belgian government has announced EUR 3 million in new funding to equip shelters for Ukraine&#39;s civilian population.</description>
+</item>
+
+<item>
+<title>[Media] Ukraine war latest: Ukraine says AI-guided interceptor drone downed Russian jet-powered Geran-5 in head-on strike</title>
+<link>https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/</link>
+<guid isPermaLink="false">b4064d89dfd7</guid>
+<pubDate>Tue, 08 Dec 2026 18:53:46 +0000</pubDate>
+<category>Air defence</category>
+<description>The Kyiv Independent · Key developments on Dec.</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1203,159 +1356,6 @@
 <pubDate>Sun, 06 Dec 2026 06:56:28 +0000</pubDate>
 <category>Air attacks on Ukraine</category>
 <description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[Media] Air defense intercepts 117 of 127 drones launched by Russia against Ukraine</title>
-<link>https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html</link>
-<guid isPermaLink="false">adef478fc86c</guid>
-<pubDate>Sun, 06 Dec 2026 06:39:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine&#39;s air defense forces neutralized 117 of the 127 drones used by Russian invaders to attack Ukraine since the evening of December 5.</description>
-</item>
-
-<item>
-<title>[Media] Russian army loses 2,293 troops in war against Ukraine over past day</title>
-<link>https://www.ukrinform.net/rubric-ato/4192151-russian-army-loses-2293-troops-in-war-against-ukraine-over-past-day.html</link>
-<guid isPermaLink="false">c11fd4552dd2</guid>
-<pubDate>Sun, 06 Dec 2026 06:24:00 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Ukrinform · The total combat losses of Russian troops since the start of the full-scale invasion of Ukraine, from February 24, 2022, to December 6, 2026, have reached approximately 1,670,117 personnel, including 2,293 killed or wounded over the past day.</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian forces neutralize more than 900 jet-powered Shahed drones over past week</title>
-<link>https://www.ukrinform.net/rubric-ato/4192149-ukrainian-forces-neutralize-more-than-900-jetpowered-shahed-drones-over-past-week.html</link>
-<guid isPermaLink="false">b37e4f9c9893</guid>
-<pubDate>Sun, 06 Dec 2026 06:06:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine&#39;s Defense Forces neutralized more than 1,400 attack drones and decoys over the past week, including more than 900 jet-powered Shahed drones.</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 117 combat clashes · 206 guided aerial bombs dropped · 8,543 kamikaze drones used · 1,699 shellings · 27 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43091</link>
-<guid isPermaLink="false">0e7334c22f94</guid>
-<pubDate>Sun, 06 Dec 2026 05:54:41 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Корчаківка, Іволжанське · Sumy oblast: Середина-Буда, Рожковичі, Гаврилова Слобода, Фотовиж, Бачівськ, Товстодубове, Сопич, Студенок, Кореньок, Яструбщина, Сімейкине, Вовківка, Гірки, Безсалівка, Отруба, Волфине, Павлівка, Корчаківка, Кіндратівка, Нова Січ, Писарівка, Іволжанське, Юнаківка, Миропілля, Запсілля, Микільське, Chernihiv oblast: Бучки</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian paratroopers thwart Russian attempt to retake positions lost in Operation Whale</title>
-<link>https://www.ukrinform.net/rubric-ato/4192146-ukrainian-paratroopers-thwart-russian-attempt-to-retake-positions-lost-in-operation-whale.html</link>
-<guid isPermaLink="false">87e17416aed2</guid>
-<pubDate>Sun, 06 Dec 2026 05:42:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · Fighters of the 80th Air Assault Brigade thwarted an attempt by Russian forces to retake positions they had lost following the Ukrainian Defense Forces&#39; Operation Whale.</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 417 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/69638</link>
-<guid isPermaLink="false">0b6a111284e1</guid>
-<pubDate>Sun, 06 Dec 2026 05:38:25 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Kaluga oblast, Oryol oblast, Tula oblast, Smolensk oblast, Kursk oblast, Ryazan oblast, Tver oblast, Nizhny Novgorod oblast, Vladimir oblast, Moscow oblast, Crimea</description>
-</item>
-
-<item>
-<title>[Media] Russian strike on Zaporizhzhia injures 23, including four children</title>
-<link>https://www.ukrinform.net/rubric-ato/4192145-russian-strike-on-zaporizhzhia-injures-23-including-four-children.html</link>
-<guid isPermaLink="false">74dc31a29975</guid>
-<pubDate>Sun, 06 Dec 2026 05:18:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · The number of people injured in a Russian attack on Zaporizhzhia on the evening of December 5 has risen to 23, including four children. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] ВС РФ атаковали центр Запорожья КАБами.</title>
-<link>https://t.me/astrapress/133160</link>
-<guid isPermaLink="false">07f155f24f02</guid>
-<pubDate>Sun, 06 Dec 2026 01:31:38 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] БПЛА в Тверской области атакуют Редкинский опытный завод, производителя компонентов топлива для крылатых ракет, — OSINT-анализ ASTRA О взрывах и пролетах ракет и дронов местные жители на</title>
-<link>https://t.me/astrapress/133158</link>
-<guid isPermaLink="false">79f4e767834b</guid>
-<pubDate>Sun, 06 Dec 2026 00:52:13 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Tver oblast</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
-<link>https://t.me/DeepStateUA/24137</link>
-<guid isPermaLink="false">f6ea4e6bfbb1</guid>
-<pubDate>Sat, 05 Dec 2026 22:51:03 +0000</pubDate>
-<category>Front line changes</category>
-<description>DeepState · Калеників, Юрківки</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Военкоматы РФ начали возвращать эмигрантов на воинский учет при въезде в страну Погранслужба ФСБ, вероятно, начала автоматический обмен информацией о пересечении границы с военкоматами, </title>
-<link>https://t.me/astrapress/133154</link>
-<guid isPermaLink="false">3b32417dffdf</guid>
-<pubDate>Sat, 05 Dec 2026 22:39:19 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · St Petersburg</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В трех аэропортах Москвы ввели ограничения полетов из-за атаки дронов — в Шереметьево, Внуково и Домодедово.</title>
-<link>https://t.me/astrapress/133153</link>
-<guid isPermaLink="false">17227d49576d</guid>
-<pubDate>Sat, 05 Dec 2026 22:18:32 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Moscow</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
-<guid isPermaLink="false">e45f1e758115</guid>
-<pubDate>Sat, 05 Dec 2026 21:55:52 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Ukrainian equipment losses)</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
-<guid isPermaLink="false">e5ef1129a92f</guid>
-<pubDate>Sat, 05 Dec 2026 21:55:51 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Russian equipment losses)</description>
-</item>
-
-<item>
-<title>[Unconfirmed] ВС РФ атаковали центр Запорожья КАБами.</title>
-<link>https://t.me/astrapress/133145</link>
-<guid isPermaLink="false">1cb287a016da</guid>
-<pubDate>Sat, 05 Dec 2026 21:39:51 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports</title>
-<link>https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/</link>
-<guid isPermaLink="false">416f08a06c3b</guid>
-<pubDate>Sat, 05 Dec 2026 21:06:16 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>The Kyiv Independent · Streeting&#39;s comments come following repeated violations of NATO airspace by Russia, and after European and American leaders publicly suggested allowing missile interceptions.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] «Мы хотим не просто выживать».</title>
-<link>https://t.me/astrapress/133143</link>
-<guid isPermaLink="false">eb33b976e845</guid>
-<pubDate>Sat, 05 Dec 2026 20:49:39 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea, Moscow</description>
 </item>
 
 </channel>

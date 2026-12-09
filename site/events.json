@@ -1,6 +1,482 @@
 {
- "generated_at": "2026-12-08 18:38",
+ "generated_at": "2026-12-09 04:50",
  "days": [
+  {
+   "date": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "category": "air_attack",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4192989-aipowered-interceptor-drone-downs-russian-geran5-for-first-time-in-headon-interception-in-ukraine.html",
+     "quote": "AI-powered interceptor drone downs Russian Geran-5 for first time in head-on interception in Ukraine",
+     "time": "02:40",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Ukraine has recorded the first successful head-on interception of a Russian jet-powered Shahed-type attack drone, with an AI-powered interceptor drone bringing down a Geran-5.",
+     "weapons": [
+      {
+       "name": "Shahed/Geran-2 strike UAV"
+      },
+      {
+       "name": "Interceptor drone"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-09T00:40:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "d9c3543cd5b2"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/133371",
+     "quote": "ВС РФ атаковали Заводской район Запорожья, пострадали две женщины, — ОВА «В результате удара ранены две женщины.",
+     "time": "03:37",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-09T01:37:15+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b4ae25971ed3"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "civilian_damage",
+     "source_id": "gov_rostov",
+     "source_name": "Governor of Rostov oblast",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/Yuri_Slusar/8155",
+     "quote": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 50 БПЛА уничтожены в городах Таганроге и Шахтах, а также в 6 районах области: Неклиновском, Усть-Донецком, Чертковском, Шолоховском, Миллеровском, Верхнедонском.",
+     "time": "05:56",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "attack on the region, as reported by the governor",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "uav_shot_down": 50
+     },
+     "breakdown": [],
+     "locations": [
+      "Rostov oblast"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-09T03:56:10+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "8c41e4d8ba48"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/133373",
+     "quote": "Губернатор Ростовской области заявил о более чем 50 сбитых БПЛА и повреждении дома в Шахтах По словам Юрия Слюсаря, минувшей ночью более 50 БПЛА были сбиты в городах Таганроге и Шахтах, а также в шести районах Ростовской области.",
+     "time": "06:23",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Rostov oblast",
+      "Taganrog",
+      "Tatarstan"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-09T04:23:27+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "06c72097092b"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "losses_claimed",
+     "source_id": "oryx_russia",
+     "source_name": "Oryx (Russian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+     "quote": "Russia - 24363, of which: destroyed: 19316, damaged: 1012, abandoned: 1193, captured: 2842",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Russia",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 24363,
+      "destroyed": 19316,
+      "damaged": 1012,
+      "abandoned": 1193,
+      "captured": 2842
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 4464
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 2436
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 6508
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 757
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 65
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 443
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 323
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 744
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 47
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 183
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 622
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1074
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 653
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 71
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 12
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 471
+      },
+      {
+       "label": "Radars",
+       "count": 144
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 108
+      },
+      {
+       "label": "Aircraft",
+       "count": 210
+      },
+      {
+       "label": "Helicopters",
+       "count": 188
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 26
+      },
+      {
+       "label": "Naval Ships and Submarines",
+       "count": 41
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 4775
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-09T04:50:30.851692+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "0ae94b039386"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "losses_claimed",
+     "source_id": "oryx_ukraine",
+     "source_name": "Oryx (Ukrainian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+     "quote": "Ukraine - 12428, of which: destroyed: 9800, damaged: 732, abandoned: 695, captured: 1201",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Ukraine",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 12428,
+      "destroyed": 9800,
+      "damaged": 732,
+      "abandoned": 695,
+      "captured": 1201
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 1477
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 568
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 1628
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 1498
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 1022
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 2237
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 105
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 304
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 19
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 37
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 308
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1015
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 139
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 8
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 51
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 179
+      },
+      {
+       "label": "Radars And Communications Equipment",
+       "count": 152
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 12
+      },
+      {
+       "label": "Aircraft",
+       "count": 122
+      },
+      {
+       "label": "Helicopters",
+       "count": 59
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 29
+      },
+      {
+       "label": "Naval Ships",
+       "count": 44
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 1414
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-09T04:50:31.356239+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "8a10a14393c6"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "air_defense",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+     "quote": "Sweden deploys Patriot system to Poland to protect Ukrainian logistics hub",
+     "time": "00:16",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "The Swedish commitment, which mark the first time Stockholm has participated in an international operation with the Patriot Air Defence System, aims to better protect NATO airspace along the military alliance's eastern flank.",
+     "weapons": [
+      {
+       "name": "Patriot"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T22:16:40+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "7044a53bee16"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "field_adaptation",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-society/4193105-eu-to-allocate-additional-eur-37m-to-support-ukrainians-and-build-shelters.html",
+     "quote": "EU to allocate additional EUR 37M to support Ukrainians and build shelters",
+     "time": "04:34",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "The European Union has allocated an additional EUR 12 million in humanitarian aid to support the people of Ukraine during the winter, as well as a further EUR 25 million in grants, in partnership with the European Investment Bank (EIB), for the construction of shelters.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-09T02:34:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "da5e27b96c66"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "infrastructure",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/ukrainian-company-develops-multiplayer-combat-simulator-to-train-commanders-drone-operators/",
+     "quote": "Ukrainian company develops multiplayer combat simulator to train commanders, drone operators",
+     "time": "02:38",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "The simulator uses satellite and drone imagery to create three-dimensional models of real terrain, giving military personnel the opportunity to train in virtual environments that reflect actual battlefield conditions.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-09T00:38:15+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "726de2925932"
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "events": [
@@ -719,6 +1195,38 @@
     {
      "date": "2026-12-08",
      "category": "front_line",
+     "source_id": "deepstate",
+     "source_name": "DeepState",
+     "source_side": "osint",
+     "source_url": "https://t.me/DeepStateUA/24170",
+     "quote": "🔄 Мапу оновлено ⚔️ Ворог просунувся у Костянтинівці.",
+     "time": null,
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "advanced near",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Костянтинівці"
+     ],
+     "lang": "uk",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-08T21:50:15+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": [
+      "Костянтинівці"
+     ],
+     "id": "5b587614588f"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "front_line",
      "source_id": "ukrinform",
      "source_name": "Ukrinform",
      "source_side": "media",
@@ -776,6 +1284,34 @@
     },
     {
      "date": "2026-12-08",
+     "category": "front_line",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4193158-latvian-volunteer-killed-fighting-on-ukraines-front-line.html",
+     "quote": "Latvian volunteer killed fighting on Ukraine’s front line",
+     "time": "21:21",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "A Latvian volunteer has been killed fighting Russian forces on the front line in Ukraine, becoming the sixth volunteer from Latvia to lose his life in Ukraine since Russia launched its full-scale invasion.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T19:21:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "631b26257f37"
+    },
+    {
+     "date": "2026-12-08",
      "category": "front_activity",
      "source_id": "generalstaff",
      "source_name": "General Staff of the Armed Forces of Ukraine",
@@ -815,6 +1351,40 @@
       "Sumy oblast: населені пункти Бачівськ, Кореньок, Товстодубове, Потапівка, Павлівка, Корчаківка, Сопич, Нескучне, Гірки, Безсалівка, Волфине, Мала Корчаківка, Іскрисківщина, Запсілля, Стара Гута, Рожковичі, Хотінь, Вишеньки, Вільна Слобода, Писарівка, Лужки, Уланове, Суходіл, Гаврилова Слобода, Мар’їне, Юнаківка"
      ],
      "id": "33871e761bb9"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "front_activity",
+     "source_id": "generalstaff",
+     "source_name": "General Staff of the Armed Forces of Ukraine",
+     "source_side": "ua_official",
+     "source_url": "https://t.me/GeneralStaffZSU/43119",
+     "quote": "Оперативна інформація станом на 22:00 08.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 129 бойових зіткнень.",
+     "time": "22:00",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "since 00:00, as of 22:00",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "clashes": 129,
+      "guided_bombs": 132,
+      "air_strikes": 35,
+      "kamikaze_drones": 4088,
+      "shellings": 1122
+     },
+     "breakdown": [],
+     "locations": [],
+     "lang": "uk",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-08T20:01:17+00:00",
+     "source_tier": "operational",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "076a90e542f1"
     },
     {
      "date": "2026-12-08",
@@ -1156,6 +1726,38 @@
     },
     {
      "date": "2026-12-08",
+     "category": "air_defense",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/",
+     "quote": "Ukraine war latest: Ukraine says AI-guided interceptor drone downed Russian jet-powered Geran-5 in head-on strike",
+     "time": "20:53",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Key developments on Dec.",
+     "weapons": [
+      {
+       "name": "Interceptor drone"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T18:53:46+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b4064d89dfd7"
+    },
+    {
+     "date": "2026-12-08",
      "category": "field_adaptation",
      "source_id": "ukrinform",
      "source_name": "Ukrinform",
@@ -1324,6 +1926,62 @@
     },
     {
      "date": "2026-12-08",
+     "category": "field_adaptation",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-society/4193151-belgium-allocates-eur-3m-for-mobile-and-school-shelters-in-ukraine.html",
+     "quote": "Belgium allocates EUR 3M for mobile and school shelters in Ukraine",
+     "time": "21:00",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "The Belgian government has announced EUR 3 million in new funding to equip shelters for Ukraine's civilian population.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T19:00:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "322d169f3974"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "field_adaptation",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4192932-operation-whale-paratroopers-describe-how-they-destroyed-concrete-bunkers-and-enemy-drone-operators.html",
+     "quote": "Operation Whale: Paratroopers describe how they destroyed concrete bunkers and enemy drone operators",
+     "time": "23:36",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "During Operation Whale on the Oleksandrivka axis, soldiers of the 82nd Air Assault Brigade destroyed enemy concrete pillboxes and used armored vehicles to eliminate enemy drone operators.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T21:36:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "fcb67e9b4474"
+    },
+    {
+     "date": "2026-12-08",
      "category": "weapons_deliveries",
      "source_id": "kyivindependent",
      "source_name": "The Kyiv Independent",
@@ -1405,6 +2063,62 @@
      "detail_en": null,
      "locations_en": null,
      "id": "42c465115935"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "weapons_deliveries",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-polytics/4193184-ukrainian-pm-german-ambassador-discuss-strengthening-air-defense-joint-defense-production.html",
+     "quote": "Ukrainian PM, German ambassador discuss strengthening air defense, joint defense production",
+     "time": "22:58",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Ukrainian Prime Minister Sergii Koretskyi discussed strengthening the country's air defenses and developing joint defense production with German Ambassador to Ukraine Boris Ruge.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T20:58:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "a5b1989c855c"
+    },
+    {
+     "date": "2026-12-08",
+     "category": "logistics",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
+     "quote": "Large fire reported following Ukrainian strike on oil depot",
+     "time": "21:53",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Explosions and a large fire were seen emanating from the site of the Rosneft-owned oil depot in the town of Dinskaya, according to monitoring channels.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-08T19:53:44+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "68f17d5ec6ae"
     },
     {
      "date": "2026-12-08",
