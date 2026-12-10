@@ -6,7 +6,250 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 21:11:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 10:27:42 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">8a10a14393c6</guid>
+<pubDate>Thu, 10 Dec 2026 10:27:40 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">0ae94b039386</guid>
+<pubDate>Thu, 10 Dec 2026 10:27:39 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Путин заявил об общей «генетической основе русского, украинского и белорусского народа», это выяснили исследователи из «Сириуса» «Начиная где-то в 2020 году еще, наши специалисты, ученые</title>
+<link>https://t.me/astrapress/133508</link>
+<guid isPermaLink="false">f4e32fee7d04</guid>
+<pubDate>Thu, 10 Dec 2026 10:23:50 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Yaroslavl oblast, Kyiv</description>
+</item>
+
+<item>
+<title>[Media] SBU puts former Zelensky press secretary Mendel on wanted list</title>
+<link>https://www.ukrinform.net/rubric-polytics/4193712-sbu-puts-former-zelensky-press-secretary-mendel-on-wanted-list.html</link>
+<guid isPermaLink="false">339004d53465</guid>
+<pubDate>Thu, 10 Dec 2026 10:22:00 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ukrinform · The Security Service of Ukraine (SBU) has placed Ukrainian President Volodymyr Zelensky&#39;s former press secretary, Yuliia Mendel, on the wanted list as part of a criminal investigation into high treason.</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks leave consumers without power in five regions – Ukrenergo</title>
+<link>https://www.ukrinform.net/rubric-economy/4193709-russian-attacks-leave-consumers-without-power-in-five-regions-ukrenergo.html</link>
+<guid isPermaLink="false">02dc876f254e</guid>
+<pubDate>Thu, 10 Dec 2026 10:03:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · As of the morning of December 10, new Russian attacks have left consumers without electricity in five regions, while emergency power outages are being implemented in the Kharkiv region. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian drones strike Russian logistics hub in Zaporizhzhia region</title>
+<link>https://www.ukrinform.net/rubric-ato/4193672-ukrainian-drones-strike-russian-logistics-hub-in-zaporizhzhia-region.html</link>
+<guid isPermaLink="false">c8535e5cf171</guid>
+<pubDate>Thu, 10 Dec 2026 08:59:00 +0000</pubDate>
+<category>Logistics and supply</category>
+<description>Ukrinform · Soldiers of the Apachi 237th Separate Unmanned Systems Battalion of the 7th Air Assault Corps of the Ukrainian Armed Forces have struck a logistics hub of Russia’s 35th Combined Arms Army in the Zaporizhzhia region. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Район предприятия «Атлант Аэро» в Таганроге до сих пор оцеплен после сообщений о воздушном ударе 9 декабря Об этом сообщила глава Таганрога Светлана Камбулова: «Оперативные службы продол</title>
+<link>https://t.me/astrapress/133502</link>
+<guid isPermaLink="false">46ca815be67c</guid>
+<pubDate>Thu, 10 Dec 2026 08:37:27 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Taganrog</description>
+</item>
+
+<item>
+<title>[State claim] На Дон пришло большое горе.</title>
+<link>https://t.me/Yuri_Slusar/8169</link>
+<guid isPermaLink="false">56536a7122ad</guid>
+<pubDate>Thu, 10 Dec 2026 08:22:05 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Москве произошел пожар на складе в районе Павелецкого вокзала Горят, предположительно, складские помещения по адресу Партийный переулок, 1, сообщают СМИ.</title>
+<link>https://t.me/astrapress/133498</link>
+<guid isPermaLink="false">d2cac76d2c65</guid>
+<pubDate>Thu, 10 Dec 2026 07:37:16 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Moscow</description>
+</item>
+
+<item>
+<title>[Media] War update: 164 clashes on front line over past day, fiercest fighting in Pokrovsk, Kostiantynivka sectors</title>
+<link>https://www.ukrinform.net/rubric-ato/4193637-war-update-164-clashes-on-front-line-over-past-day-fiercest-fighting-in-pokrovsk-kostiantynivka-sectors.html</link>
+<guid isPermaLink="false">7a1b0ce1a85e</guid>
+<pubDate>Thu, 10 Dec 2026 07:33:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · A total of 164 combat engagements between Ukraine&#39;s Defense Forces and Russian invading troops were recorded along the front line on December 9. · Pokrovsk, Kostiantynivka</description>
+</item>
+
+<item>
+<title>[Media] General Staff: Russia has lost 1,678,639 troops in Ukraine since Feb. 24, 2022</title>
+<link>https://kyivindependent.com/general-staff-russia-has-lost-1-678-639-troops-in-ukraine-since-feb-24-2022/</link>
+<guid isPermaLink="false">0b600a361f17</guid>
+<pubDate>Thu, 10 Dec 2026 07:30:17 +0000</pubDate>
+<category>Claimed losses</category>
+<description>The Kyiv Independent · The number includes 2,274 casualties that Russian forces suffered over the past day.</description>
+</item>
+
+<item>
+<title>[Media] Injury toll in Russian attacks on Chernihiv rises to 35, one person killed</title>
+<link>https://www.ukrinform.net/rubric-ato/4193636-injury-toll-in-russian-attacks-on-chernihiv-rises-to-35-one-person-killed.html</link>
+<guid isPermaLink="false">cda26f324c83</guid>
+<pubDate>Thu, 10 Dec 2026 07:15:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · The number of people injured in Russian attacks on Chernihiv has risen to 35, while one person was killed. · Chernihiv</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Перед прямой линией с Путиным журналистов заставили сдавать тест на ковид «Жду результатов ПЦР-теста.</title>
+<link>https://t.me/astrapress/133490</link>
+<guid isPermaLink="false">efc4851791a1</guid>
+<pubDate>Thu, 10 Dec 2026 07:09:18 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Moscow</description>
+</item>
+
+<item>
+<title>[Media] Air defenses downs 81 of 105 Russian drones launched at Ukraine overnight</title>
+<link>https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html</link>
+<guid isPermaLink="false">2dfe01dc951b</guid>
+<pubDate>Thu, 10 Dec 2026 06:55:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Ukraine&#39;s air defense forces neutralized 81 of the 105 drones launched by Russian forces against Ukraine since the evening of December 9.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Один пожарный погиб, еще двое пострадали в результате повторной украинской атаки на жилой дом в Брянской области, — губернатор В Злынке один пожарный погиб, двое его коллег с осколочными</title>
+<link>https://t.me/astrapress/133489</link>
+<guid isPermaLink="false">f84d1e2228c3</guid>
+<pubDate>Thu, 10 Dec 2026 06:50:01 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Bryansk oblast, Tatarstan</description>
+</item>
+
+<item>
+<title>[Media] Russian drone attacks on Dnipropetrovsk region leave one dead, one injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4193622-russian-drone-attacks-on-dnipropetrovsk-region-leave-one-dead-one-injured.html</link>
+<guid isPermaLink="false">63724667d706</guid>
+<pubDate>Thu, 10 Dec 2026 06:38:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces have attacked the Dnipropetrovsk region with drones, killing one person and injuring another. · Dnipropetrovsk oblast</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 164 combat clashes · 191 guided aerial bombs dropped · 5,427 kamikaze drones used · 1,775 shellings · 12 settlements shelled</title>
+<link>https://t.me/GeneralStaffZSU/43126</link>
+<guid isPermaLink="false">0ab10d56e396</guid>
+<pubDate>Thu, 10 Dec 2026 06:24:09 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Юнаківка, Вакалівщина · Sumy oblast: Ходине, Отруба, Мала Корчаківка, Корчаківка, Андріївка, Кіндратівка, Хотінь, Нова Січ, Писарівка, Юнаківка, Могриця, Миропілля</description>
+</item>
+
+<item>
+<title>[Media] Russia’s war casualty toll in Ukraine up by 2,274 over past day</title>
+<link>https://www.ukrinform.net/rubric-ato/4193613-russias-war-casualty-toll-in-ukraine-up-by-2274-over-past-day.html</link>
+<guid isPermaLink="false">66ed43750244</guid>
+<pubDate>Thu, 10 Dec 2026 06:20:00 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Ukrinform · Russia&#39;s total combat losses since the start of its full-scale invasion of Ukraine on February 24, 2022, have reached approximately 1,678,639 personnel, including 2,274 over the past 24 hours.</description>
+</item>
+
+<item>
+<title>[Media] Nighttime attack on Zaporizhzhia injures three, including child</title>
+<link>https://www.ukrinform.net/rubric-ato/4193611-nighttime-attack-on-zaporizhzhia-injures-three-including-child.html</link>
+<guid isPermaLink="false">c4197b260be4</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Three people, including a child, were injured in a nighttime attack on Zaporizhzhia. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] &#39;Why am I doing your job?&#39; — US Senator slams Elon Musk, Hegseth for Ukraine&#39;s Starshield slowdown</title>
+<link>https://kyivindependent.com/why-am-i-doing-your-job-us-senator-slams-elon-musk-hegseth-for-ukraines-starshield-slowdown/</link>
+<guid isPermaLink="false">6a6c38ad566b</guid>
+<pubDate>Thu, 10 Dec 2026 05:55:22 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>The Kyiv Independent · &#34;While you&#39;re keeping Ukraine in the dark, I&#39;m doing everything in my power to help them beat our enemy,&#34; Sen.</description>
+</item>
+
+<item>
+<title>[Media] Russian attack targets critical infrastructure in Ternopil, leaving parts of city without power and water</title>
+<link>https://www.ukrinform.net/rubric-ato/4193608-russian-attack-targets-critical-infrastructure-in-ternopil-leaving-parts-of-city-without-power-and-water.html</link>
+<guid isPermaLink="false">f5874070f6aa</guid>
+<pubDate>Thu, 10 Dec 2026 05:39:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Russian forces have attacked critical infrastructure in Ternopil, which is being switched to backup power. · Ternopil</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 122 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/69757</link>
+<guid isPermaLink="false">210a1fa4bb72</guid>
+<pubDate>Thu, 10 Dec 2026 05:37:00 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Bryansk oblast, Belgorod oblast, Rostov oblast, Krasnodar krai, Stavropol krai, Crimea, Adygea, над акваториями Черного, Sea of Azov</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks on Chernihiv leave 33 injured, including children, one person killed</title>
+<link>https://www.ukrinform.net/rubric-ato/4193607-russian-attacks-on-chernihiv-leave-33-injured-including-children-one-person-killed.html</link>
+<guid isPermaLink="false">4af31e3e36d6</guid>
+<pubDate>Thu, 10 Dec 2026 05:18:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Thirty-three people, including 26 adults and seven children, were injured in Russian attacks on Wednesday, while one person was confirmed killed. · Chernihiv</description>
+</item>
+
+<item>
+<title>[State claim] ❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по промышленным и энергетическим объектам, а также морским судам, </title>
+<link>https://t.me/mod_russia/69756</link>
+<guid isPermaLink="false">cd6f9c7b84e0</guid>
+<pubDate>Thu, 10 Dec 2026 05:14:39 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
+
+<item>
+<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городах Таганроге и Ростове-на-Дону, а также в Аксайском районе области.</title>
+<link>https://t.me/Yuri_Slusar/8168</link>
+<guid isPermaLink="false">3d01eab38688</guid>
+<pubDate>Thu, 10 Dec 2026 03:47:23 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian attack against western Ukraine&#39;s Ternopil damages critical infrastructure, causing blackout</title>
+<link>https://kyivindependent.com/russian-attack-against-western-ukraines-ternopil-damages-critical-infrastructure-causing-blackout/</link>
+<guid isPermaLink="false">3228bda2096c</guid>
+<pubDate>Thu, 10 Dec 2026 03:40:01 +0000</pubDate>
+<category>Infrastructure</category>
+<description>The Kyiv Independent · A Russian attack on the western Ukrainian city of Ternopil left partial power and water outages overnight on Dec. · Ternopil</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian forces have reached parity with Russian troops along entire front line – DeepState</title>
+<link>https://www.ukrinform.net/rubric-ato/4193461-ukrainian-forces-have-reached-parity-with-russian-troops-along-entire-front-line-deepstate.html</link>
+<guid isPermaLink="false">89db32a908f3</guid>
+<pubDate>Thu, 10 Dec 2026 01:40:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Ukraine&#39;s Defense Forces have halted Russia&#39;s active advances and reached parity with Russian forces along the entire front line, although the situation remains difficult in some sectors.</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -108,12 +351,12 @@
 </item>
 
 <item>
-<title>[Media] &#39;Vile war crime&#39; — Russia attacks shopping mall in Chernihiv, injures 25, including 7 children</title>
+<title>[Media] &#39;Vile war crime&#39; — Russia attacks shopping mall in Chernihiv, killing 1, injuring 35, including children</title>
 <link>https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/</link>
-<guid isPermaLink="false">35e5887a2c54</guid>
+<guid isPermaLink="false">1af8664868af</guid>
 <pubDate>Wed, 09 Dec 2026 18:21:18 +0000</pubDate>
 <category>Civilian damage</category>
-<description>The Kyiv Independent · A 4-year-old child is among the victims, according to Chernihiv Oblast Governor Dmytro Bryzhynskyi. · Chernihiv</description>
+<description>The Kyiv Independent · Emergency workers retrieved the body of a woman from the rubble of the destroyed shopping center, authorities said. · Chernihiv</description>
 </item>
 
 <item>
@@ -1113,249 +1356,6 @@
 <pubDate>Mon, 07 Dec 2026 12:29:16 +0000</pubDate>
 <category>Weapons and deliveries</category>
 <description>The Kyiv Independent · Since its introduction, the Molniya has become one of Russia&#39;s most widely used strike UAVs, given its low cost, relatively simple production, and reported effectiveness.</description>
-</item>
-
-<item>
-<title>[Media] Russian forces attack residential area in Sumy this morning</title>
-<link>https://www.ukrinform.net/rubric-ato/4192564-russian-forces-attack-residential-area-in-sumy-this-morning.html</link>
-<guid isPermaLink="false">16a487afb1d1</guid>
-<pubDate>Mon, 07 Dec 2026 12:28:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces launched a drone strike using ‘Molniya’ drones this morning on a residential area in the Zarichne district of Sumy, damaging cars. · Sumy</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Британия направит Украине новую партию ракет Storm Shadow Об этом сообщило британское правительство перед встречей президента Владимира Зеленского с премьер-министром Энди Бернемом на Да</title>
-<link>https://t.me/astrapress/133267</link>
-<guid isPermaLink="false">30dc43c08f72</guid>
-<pubDate>Mon, 07 Dec 2026 12:26:37 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Syrskyi says front line was on verge of collapse by end of 2023</title>
-<link>https://www.ukrinform.net/rubric-ato/4192561-syrskyi-says-front-line-was-on-verge-of-collapse-by-end-of-2023.html</link>
-<guid isPermaLink="false">1874b4785ef0</guid>
-<pubDate>Mon, 07 Dec 2026 11:57:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · The former Commander-in-Chief of the Armed Forces of Ukraine, Oleksandr Syrskyi, stated that in late 2023 and early 2024, the situation on the front line was critical: following the counter-offensive, Ukrainian troops were effectively left without reserves, and mobilisation levels were very low.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Новый руководитель Белгородского округа, призывавший обнимать березы при атаке БПЛА, обязал подчиненных начинать работу с пения гимна РФ «Все подразделения округа начинают неделю с испол</title>
-<link>https://t.me/astrapress/133260</link>
-<guid isPermaLink="false">314adb85dd0e</guid>
-<pubDate>Mon, 07 Dec 2026 11:44:04 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Belgorod oblast, Stavropol krai, Ryazan oblast</description>
-</item>
-
-<item>
-<title>[Media] MP Venislavskyi explains proposal to install EW equipment on buildings without residents’ consent</title>
-<link>https://www.ukrinform.net/rubric-society/4192572-mp-venislavskyi-explains-proposal-to-install-ew-equipment-on-buildings-without-residents-consent.html</link>
-<guid isPermaLink="false">52f3010be17c</guid>
-<pubDate>Mon, 07 Dec 2026 11:43:00 +0000</pubDate>
-<category>Electronic warfare</category>
-<description>Ukrinform · Electronic warfare equipment will not be installed on every building, and the systems themselves are not priority targets for the enemy.</description>
-</item>
-
-<item>
-<title>[Media] Russian shelling damages residential buildings in Rivne region</title>
-<link>https://www.ukrinform.net/rubric-ato/4192541-russian-shelling-damages-residential-buildings-in-rivne-region.html</link>
-<guid isPermaLink="false">4cfeac1bb992</guid>
-<pubDate>Mon, 07 Dec 2026 10:58:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Nine houses have been damaged in the Rivne district as a result of an enemy attack. · Rivne</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks kill 7, injure 47, across Ukraine over past day, as glide bomb injures 5 children in Izium</title>
-<link>https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/</link>
-<guid isPermaLink="false">45d2c0a4d50a</guid>
-<pubDate>Mon, 07 Dec 2026 10:12:27 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · In Kharkiv Oblast, a glide bomb hit a residential area in the city of Izium on Dec. · Izium, Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] Pletenchuk: Russia still has five ships, two submarines capable of launching up to 50 missiles</title>
-<link>https://www.ukrinform.net/rubric-ato/4192528-pletenchuk-russia-still-has-five-ships-two-submarines-capable-of-launching-up-to-50-missiles.html</link>
-<guid isPermaLink="false">e3a1d0725847</guid>
-<pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-<category>Naval</category>
-<description>Ukrinform · Russia still has five ships and two submarines capable of launching an average of up to 50 missiles, but drones currently pose the main threat.</description>
-</item>
-
-<item>
-<title>[Media] Russian airstrike on Izium kills two</title>
-<link>https://www.ukrinform.net/rubric-ato/4192519-russian-airstrike-on-izium-kills-two.html</link>
-<guid isPermaLink="false">c9c14e6dde8e</guid>
-<pubDate>Mon, 07 Dec 2026 09:45:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces launched an airstrike on the city of Izium early on December 7, killing two women and injuring three others. · Izium</description>
-</item>
-
-<item>
-<title>[Media] Foreign components, manufacturers, modifications: Ukraine&#39;s intelligence reveals details of Russia&#39;s Molniya drone</title>
-<link>https://www.ukrinform.net/rubric-ato/4192492-foreign-components-manufacturers-modifications-ukraines-intelligence-reveals-details-of-russias-molniya-drone.html</link>
-<guid isPermaLink="false">ddd6592afe95</guid>
-<pubDate>Mon, 07 Dec 2026 09:05:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Ukrinform · The Ukrainian Defense Ministry&#39;s Main Intelligence Directorate (HUR) has published information about companies and employees involved in producing Russia&#39;s Molniya drone, as well as its foreign components.</description>
-</item>
-
-<item>
-<title>[Media] Russian forces strike administrative building in Kharkiv, two people injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4192455-russian-forces-strike-administrative-building-in-kharkiv-two-people-injured.html</link>
-<guid isPermaLink="false">5c8d8dce810e</guid>
-<pubDate>Mon, 07 Dec 2026 08:24:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces struck an administrative building in Kharkiv on the morning of December 7. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] War update: 203 clashes over past day, heaviest fighting in Kostiantynivka, Pokrovsk sectors</title>
-<link>https://www.ukrinform.net/rubric-ato/4192447-war-update-203-clashes-over-past-day-heaviest-fighting-in-kostiantynivka-pokrovsk-sectors.html</link>
-<guid isPermaLink="false">163d94fc595c</guid>
-<pubDate>Mon, 07 Dec 2026 07:40:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · A total of 203 combat engagements between Ukraine&#39;s Defense Forces and Russian invading forces were recorded along the front line on December 6. · Kostiantynivka, Pokrovsk</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 203 combat clashes · 242 guided aerial bombs dropped · 6,224 kamikaze drones used · 1,976 shellings · 10 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43107</link>
-<guid isPermaLink="false">c89a55ad07cc</guid>
-<pubDate>Mon, 07 Dec 2026 06:49:40 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Новий Путь, Радьківка, Уланове, Писарівка · Sumy oblast: Бачівськ, Кореньок, Юнаківка, Бучки, Гірки, Sumy oblast: населені пункти Бачівськ, Кореньок, Юнаківка, Бучки, Гірки</description>
-</item>
-
-<item>
-<title>[Media] Russian forces attack Bila Tserkva, damaging school, businesses and homes</title>
-<link>https://www.ukrinform.net/rubric-ato/4192433-russian-forces-attack-bila-tserkva-damaging-school-businesses-and-homes.html</link>
-<guid isPermaLink="false">c8cdcdfdde7a</guid>
-<pubDate>Mon, 07 Dec 2026 06:45:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian invaders attacked the town of Bila Tserkva in the Kyiv region in the morning of December 7, damaging a school building, business premises and residential buildings. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Air defenses down 88 drones used by Russian to attack Ukraine overnight</title>
-<link>https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html</link>
-<guid isPermaLink="false">3f589ac3b635</guid>
-<pubDate>Mon, 07 Dec 2026 06:30:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine’s air defense forces neutralized 88 drones used by Russian invaders to attack the country since the evening of December 6.</description>
-</item>
-
-<item>
-<title>[State claim] ❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по предприятиям военно-промышленного комплекса Украины и морским с</title>
-<link>https://t.me/mod_russia/69670</link>
-<guid isPermaLink="false">2aed5a949bbb</guid>
-<pubDate>Mon, 07 Dec 2026 05:41:54 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian paratroopers shoot down Russian Ajax V300 reconnaissance drone for first time</title>
-<link>https://www.ukrinform.net/rubric-ato/4192419-ukrainian-paratroopers-shoot-down-russian-ajax-v300-reconnaissance-drone-for-first-time.html</link>
-<guid isPermaLink="false">0c709b989375</guid>
-<pubDate>Mon, 07 Dec 2026 05:35:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · During Operation Whale in the Oleksandrivka sector, servicemen of the 82nd Bukovyna Air Assault Brigade detected and shot down a Russian Ajax V300 reconnaissance drone for the first time.</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 210 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/69668</link>
-<guid isPermaLink="false">f4fe63dc2f0b</guid>
-<pubDate>Mon, 07 Dec 2026 05:18:31 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Volgograd oblast, Voronezh oblast, Kursk oblast, Rostov oblast, Samara oblast, Saratov oblast, Ulyanovsk oblast, Bashkortostan, Crimea, Black Sea</description>
-</item>
-
-<item>
-<title>[Media] One person killed, six injured as Russian drone hits apartment building in Kryvyi Rih</title>
-<link>https://www.ukrinform.net/rubric-ato/4192417-one-person-killed-six-injured-as-russian-drone-hits-apartment-building-in-kryvyi-rih.html</link>
-<guid isPermaLink="false">8ad47f8cb96e</guid>
-<pubDate>Mon, 07 Dec 2026 05:16:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · One person was killed and six others injured when a Russian drone struck a multi-story apartment building in Kryvyi Rih. · Kryvyi Rih</description>
-</item>
-
-<item>
-<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 70 БПЛА уничтожены в городе Таганроге и 5 районах области: Верхнедонском, Каменском, Миллеровском, Чертковском</title>
-<link>https://t.me/Yuri_Slusar/8149</link>
-<guid isPermaLink="false">8299b257c5f9</guid>
-<pubDate>Mon, 07 Dec 2026 03:46:21 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
-<guid isPermaLink="false">0ae94b039386</guid>
-<pubDate>Mon, 07 Dec 2026 03:33:15 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Russian equipment losses)</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Семь человек пострадали в результате атаки ВС РФ на Харьков, — власти По словам Олега Синегубова, главы Харьковской ОГА, были атакованы Холодногорский и Основянский районы.</title>
-<link>https://t.me/astrapress/133212</link>
-<guid isPermaLink="false">d418792ce920</guid>
-<pubDate>Mon, 07 Dec 2026 00:18:45 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] Ukraine expected to receive upgraded Ruta cruise missiles by year&#39;s end, manufacturer says</title>
-<link>https://kyivindependent.com/ukraine-expected-to-receive-upgraded-ruta-cruise-missiles-by-years-end-manufacturer-says/</link>
-<guid isPermaLink="false">61294a86cb6f</guid>
-<pubDate>Sun, 06 Dec 2026 23:22:36 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>The Kyiv Independent · The company originally focused on developing high-speed passenger aircraft before moving into defense manufacturing in response to Russia&#39;s invasion, Kokorich told the Guardian.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Белгородская область под атакой БПЛА, в городе Строитель горит частный дом, — OSINT-анализ ASTRA Около полуночи местные тг-каналы сообщили, что в Белгородском округе прозвучало не менее </title>
-<link>https://t.me/astrapress/133209</link>
-<guid isPermaLink="false">be4c7151b582</guid>
-<pubDate>Sun, 06 Dec 2026 23:10:25 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Belgorod oblast</description>
-</item>
-
-<item>
-<title>[Media] Destroying Russian ballistic missile launchers, disabling oil refineries — Ukraine&#39;s top commander details wins on Armed Forces Day</title>
-<link>https://kyivindependent.com/destroying-russian-ballistic-missile-launchers-disabling-oil-refineries-ukraines-top-commander-details-wins-on-armed-forces-day/</link>
-<guid isPermaLink="false">06e3d91aedd9</guid>
-<pubDate>Sun, 06 Dec 2026 22:14:25 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>The Kyiv Independent · Ukraine has hit at least 13 Russian ballistic missile launchers since August and crippled over half of Russia&#39;s oil refining capacity, among other successes, Commander-in-Chief Mykhailo Drapatyi said on Dec.</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
-<guid isPermaLink="false">8a10a14393c6</guid>
-<pubDate>Sun, 06 Dec 2026 21:55:31 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Ukrainian equipment losses)</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
-<guid isPermaLink="false">0ae94b039386</guid>
-<pubDate>Sun, 06 Dec 2026 21:55:30 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Russian equipment losses)</description>
 </item>
 
 </channel>

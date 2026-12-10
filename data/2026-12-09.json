@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T21:11:54+00:00",
+ "generated_at": "2026-12-10T10:27:42+00:00",
  "events": [
   {
    "date": "2026-12-09",
@@ -557,12 +557,12 @@
    "source_name": "The Kyiv Independent",
    "source_side": "media",
    "source_url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/",
-   "quote": "'Vile war crime' — Russia attacks shopping mall in Chernihiv, injures 25, including 7 children",
+   "quote": "'Vile war crime' — Russia attacks shopping mall in Chernihiv, killing 1, injuring 35, including children",
    "time": "20:21",
    "actor": "Russia",
    "target": "Ukraine",
    "action": null,
-   "detail": "A 4-year-old child is among the victims, according to Chernihiv Oblast Governor Dmytro Bryzhynskyi.",
+   "detail": "Emergency workers retrieved the body of a woman from the rubble of the destroyed shopping center, authorities said.",
    "weapons": [],
    "counts": {},
    "breakdown": [],
@@ -578,7 +578,7 @@
    "quote_en": null,
    "detail_en": null,
    "locations_en": null,
-   "id": "35e5887a2c54"
+   "id": "1af8664868af"
   },
   {
    "date": "2026-12-09",
