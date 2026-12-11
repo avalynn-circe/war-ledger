@@ -1,0 +1,762 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T05:56:00+00:00",
+ "events": [
+  {
+   "date": "2026-12-11",
+   "category": "air_attack",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/69787",
+   "quote": "❗️ Сегодня ночью Вооруженными Силами Российской Федерации нанесен массированный удар высокоточным оружием наземного и воздушного базирования, ударными беспилотными летательными аппаратами по объектам военно-промышленного комплекса, энергетики, транспортной инфраструктуры, используемым в интересах ВСУ в городе Киеве, К…",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "strike, as claimed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T05:34:49+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "1b11507beef9"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "air_attack",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133591",
+   "quote": "Инфраструктура киевского метрополитена повреждена после российской ракетной атаки Движение поездов между станциями «Славутич» и «Красный хутор» временно приостановлено — эти станции находятся в районе Южного моста, об атаке на который ранее заявлял мэр украинской…",
+   "time": "00:15",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kyiv"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-10T22:15:06+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "770cecb1933e"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "air_attack",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/",
+   "quote": "Macron, Zelensky agree to convene ballistic missile defense coalition in Paris",
+   "time": "04:38",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "Two diplomats told Reuters that Zelensky was expected to travel to Paris on Dec.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T02:38:09+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "06a5fa1feebf"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133598",
+   "quote": "ВС РФ атакуют Киев баллистикой, мэр сообщил о четырех пострадавших в украинской столице Виталий Кличко сообщил, что в результате атак ранены четыре человека в Киеве.",
+   "time": "02:35",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kyiv",
+    "Dnipro"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [
+    {
+     "name": "ASTRA",
+     "url": "https://t.me/astrapress/133611"
+    }
+   ],
+   "published": "2026-12-11T00:35:08+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "98a2a05829c2"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133605",
+   "quote": "Уже 16 пострадавших при российском ударе по центральному району Запорожья, — власти Среди раненых девять мужчин и семь женщин, уточнили в ОВА.",
+   "time": "07:10",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Zaporizhzhia"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T05:10:00+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "7971b402912f"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133606",
+   "quote": "Два человека погибли, четверо пострадали в результате российского удара по Днепру, — ОВА «Утром враг атаковал Днепр беспилотниками.",
+   "time": "07:17",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Dnipro"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T05:17:56+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "98a6e28ac76f"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133608",
+   "quote": "Три человека погибли, еще 12 получили ранения, среди них — двое детей, за сутки в результате российских обстрелов в Сумской области, — полиция «В Краснопольской общине в результате удара беспилотника по автомобилю погибли две женщины, еще двое мужчин получили ранения.",
+   "time": "07:23",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Mykolaiv"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T05:23:01+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "eb55e3c7b252"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133612",
+   "quote": "Два человека погибли в Киевской области в результате российского удара баллистическими ракетами, — власти ВС РФ с вечера 10 декабря атакуют Киев и Киевскую область баллистикой и дронами.",
+   "time": "07:51",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kyiv"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T05:51:27+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "76ad8c5f71e5"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "strikes_in_russia",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/69786",
+   "quote": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 482 украинских беспилотных летательных аппарата самолетного типа над территориями Белгородской, Брянской, Калужской, Курской, Ленинградской, Новгородской, Псковской, Рязанской, Смоленской, Тверской, Тульской областей, Московского региона, Красно…",
+   "time": null,
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "UAVs intercepted, as claimed (overnight)",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "intercepted_claimed": 482
+   },
+   "breakdown": [],
+   "locations": [
+    "Belgorod oblast",
+    "Bryansk oblast",
+    "Kaluga oblast",
+    "Kursk oblast",
+    "Leningrad oblast",
+    "Novgorod oblast",
+    "Pskov oblast",
+    "Ryazan oblast",
+    "Smolensk oblast",
+    "Tver oblast",
+    "Tula oblast",
+    "Moscow oblast",
+    "Krasnodar krai",
+    "Crimea",
+    "Sea of Azov",
+    "Черного морей"
+   ],
+   "lang": "ru",
+   "extraction": "structured",
+   "also_reported_by": [
+    {
+     "name": "ASTRA",
+     "url": "https://t.me/astrapress/133610",
+     "quote": "482 украинских беспилотника сбиты за сутки над регионами РФ, аннексированным Крымом, Азовским и Черным морями, — Минобороны России «В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 482 украинских беспилотных летательных аппарата самолетного типа над территориями Белгородской, Брянской, Калужской,…"
+    }
+   ],
+   "published": "2026-12-11T05:17:22+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": [
+    "Belgorod oblast",
+    "Bryansk oblast",
+    "Kaluga oblast",
+    "Kursk oblast",
+    "Leningrad oblast",
+    "Novgorod oblast",
+    "Pskov oblast",
+    "Ryazan oblast",
+    "Smolensk oblast",
+    "Tver oblast",
+    "Tula oblast",
+    "Moscow oblast",
+    "Krasnodar krai",
+    "Crimea",
+    "Sea of Azov",
+    "Черного морей"
+   ],
+   "id": "e6a121f6eadc"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133597",
+   "quote": "Момент прилета БПЛА по жилому дому в Брянске — на видео Ранее ASTRA выяснила, что в Брянске после атаки горит дом по адресу улица А.Ф.",
+   "time": "01:10",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Bryansk oblast"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-10T23:10:35+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "76c5fb0a742c"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133600",
+   "quote": "Над Ленинградской областью сбито 58 беспилотников, — губернатор Александр Дрозденко объявил опасность БПЛА около трех часов ночи.",
+   "time": "03:45",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Leningrad oblast"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [
+    {
+     "name": "ASTRA",
+     "url": "https://t.me/astrapress/133604"
+    }
+   ],
+   "published": "2026-12-11T01:45:55+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "fdc6348e9b7a"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/133601",
+   "quote": "В Великом Новгороде, вероятно, атакован и горит завод «Акрон», производитель компонентов для взрывчатки.",
+   "time": "06:21",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Smolensk oblast"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T04:21:05+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "0de486a19ae0"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "front_line",
+   "source_id": "deepstate",
+   "source_name": "DeepState",
+   "source_side": "osint",
+   "source_url": "https://t.me/DeepStateUA/24190",
+   "quote": "🔄 Мапу оновлено ⚔️ Ворог окупував Білицьке та просунувся поблизу Світлого.",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "occupied",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Білицьке"
+   ],
+   "lang": "uk",
+   "extraction": "structured",
+   "also_reported_by": [
+    {
+     "name": "DeepState",
+     "url": "https://t.me/DeepStateUA/24190"
+    }
+   ],
+   "published": "2026-12-10T22:36:34+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": [
+    "Білицьке"
+   ],
+   "id": "e580e398d095"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "front_line",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4193753-khartiia-commander-reveals-details-of-underground-operation-veles-on-kupiansk-axis.html",
+   "quote": "Khartiia commander reveals details of underground Operation Veles on Kupiansk axis",
+   "time": "03:40",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Ukrainian troops sustained minimal combat losses during the underground Operation Veles on the Kupiansk axis, with one company suffering no fatalities over a six-month period.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kupiansk"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T01:40:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "5f0728661a40"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "losses_claimed",
+   "source_id": "oryx_russia",
+   "source_name": "Oryx (Russian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+   "quote": "Russia - 24365, of which: destroyed: 19317, damaged: 1013, abandoned: 1193, captured: 2842",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Russia",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 24365,
+    "destroyed": 19317,
+    "damaged": 1013,
+    "abandoned": 1193,
+    "captured": 2842
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 4464
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 2436
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 6508
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 757
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 65
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 443
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 323
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 744
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 47
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 183
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 622
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1074
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 653
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 71
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 12
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 471
+    },
+    {
+     "label": "Radars",
+     "count": 144
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 108
+    },
+    {
+     "label": "Aircraft",
+     "count": 210
+    },
+    {
+     "label": "Helicopters",
+     "count": 188
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 26
+    },
+    {
+     "label": "Naval Ships and Submarines",
+     "count": 41
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 4775
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-11T05:55:58.439856+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "aeda5ccc11e1"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "losses_claimed",
+   "source_id": "oryx_ukraine",
+   "source_name": "Oryx (Ukrainian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+   "quote": "Ukraine - 12428, of which: destroyed: 9800, damaged: 732, abandoned: 695, captured: 1201",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Ukraine",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 12428,
+    "destroyed": 9800,
+    "damaged": 732,
+    "abandoned": 695,
+    "captured": 1201
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 1477
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 568
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 1628
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 1498
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 1022
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 2237
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 105
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 304
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 19
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 37
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 308
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1015
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 139
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 8
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 51
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 179
+    },
+    {
+     "label": "Radars And Communications Equipment",
+     "count": 152
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 12
+    },
+    {
+     "label": "Aircraft",
+     "count": 122
+    },
+    {
+     "label": "Helicopters",
+     "count": 59
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 29
+    },
+    {
+     "label": "Naval Ships",
+     "count": 44
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 1414
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-11T05:55:58.919627+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "8a10a14393c6"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "naval",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
+   "quote": "Fires reported at Russian Baltic Sea port, near chemical plant amid overnight drone attacks",
+   "time": "07:21",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The suspected strike comes exactly one year after a reported drone attack started a fire near the same chemical plant on Dec.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-11T05:21:35+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "829bdc495e47"
+  }
+ ]
+}
