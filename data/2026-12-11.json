@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T23:39:39+00:00",
+ "generated_at": "2026-12-12T14:53:34+00:00",
  "events": [
   {
    "date": "2026-12-11",
@@ -545,7 +545,7 @@
    "source_name": "The Kyiv Independent",
    "source_side": "media",
    "source_url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-   "quote": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
+   "quote": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 27, injure 50",
    "time": "15:04",
    "actor": "Russia",
    "target": "Ukraine",
@@ -566,7 +566,7 @@
    "quote_en": null,
    "detail_en": null,
    "locations_en": null,
-   "id": "1c6c3ce620cb"
+   "id": "9e7caf11699b"
   },
   {
    "date": "2026-12-11",
