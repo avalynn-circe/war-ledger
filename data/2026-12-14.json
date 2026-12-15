@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T14:19:09+00:00",
+ "generated_at": "2026-12-15T11:33:11+00:00",
  "events": [
   {
    "date": "2026-12-14",
@@ -775,6 +775,38 @@
   {
    "date": "2026-12-14",
    "category": "front_line",
+   "source_id": "deepstate",
+   "source_name": "DeepState",
+   "source_side": "osint",
+   "source_url": "https://t.me/DeepStateUA/24219",
+   "quote": "🔄 Мапу оновлено ⚔️ Ворог просунувся поблизу Кучерового Яру.",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "advanced near",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Кучерового Яру"
+   ],
+   "lang": "uk",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-14T14:39:37+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": [
+    "Кучерового Яру"
+   ],
+   "id": "6e16547768ea"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "front_line",
    "source_id": "ukrinform",
    "source_name": "Ukrinform",
    "source_side": "media",
@@ -850,6 +882,40 @@
     "Sumy oblast: населені пункти Бачівськ, Кореньок, Юнаківка, Мала Корчаківка, Миропілля"
    ],
    "id": "35c79c453679"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "front_activity",
+   "source_id": "generalstaff",
+   "source_name": "General Staff of the Armed Forces of Ukraine",
+   "source_side": "ua_official",
+   "source_url": "https://t.me/GeneralStaffZSU/43179",
+   "quote": "Оперативна інформація станом на 22:00 14.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 145 бойових зіткнень.",
+   "time": "22:00",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "since 00:00, as of 22:00",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "clashes": 145,
+    "guided_bombs": 30,
+    "air_strikes": 10,
+    "kamikaze_drones": 4553,
+    "shellings": 1295
+   },
+   "breakdown": [],
+   "locations": [],
+   "lang": "uk",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-14T20:01:16+00:00",
+   "source_tier": "operational",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "0e4f4d476145"
   },
   {
    "date": "2026-12-14",
