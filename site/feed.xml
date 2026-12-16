@@ -6,15 +6,195 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:59:15 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 17:20:12 +0000</lastBuildDate>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
 <link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
 <guid isPermaLink="false">8a10a14393c6</guid>
-<pubDate>Wed, 16 Dec 2026 05:59:13 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 17:20:10 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">aeda5ccc11e1</guid>
+<pubDate>Wed, 16 Dec 2026 17:20:09 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 20 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/69948</link>
+<guid isPermaLink="false">76c9e7057df7</guid>
+<pubDate>Wed, 16 Dec 2026 17:14:51 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Kursk oblast, Lipetsk oblast</description>
+</item>
+
+<item>
+<title>[Media] Ukrposhta vehicle comes under Russian fire in Zaporizhzhia region, two employees injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4196026-ukrposhta-vehicle-comes-under-russian-fire-in-zaporizhzhia-region-two-employees-injured.html</link>
+<guid isPermaLink="false">4457f4d11f1f</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces struck a mobile Ukrposhta post office in the Zaporizhzhia region on December 16, injuring two employees. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Russian forces strike shopping center in Kharkiv region, three injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4196014-russian-forces-strike-shopping-center-in-kharkiv-region-three-injured.html</link>
+<guid isPermaLink="false">33d16c2642ce</guid>
+<pubDate>Wed, 16 Dec 2026 16:21:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Three women were injured in a Russian strike on a shopping center in the Kharkiv district on Wednesday. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Death toll from Russian strikes on Kharkiv rises to three, 25 injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4195991-death-toll-from-russian-strikes-on-kharkiv-rises-to-three-25-injured.html</link>
+<guid isPermaLink="false">640e247956e2</guid>
+<pubDate>Wed, 16 Dec 2026 15:38:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Three people were killed and 23 injured in Russian strikes on Kharkiv on December 16. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Zelensky says U.S. halting supplies of anti-ballistic missiles</title>
+<link>https://www.ukrinform.net/rubric-polytics/4195970-zelensky-says-us-halting-supplies-of-antiballistic-missiles.html</link>
+<guid isPermaLink="false">d149a6ae0965</guid>
+<pubDate>Wed, 16 Dec 2026 15:18:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · President of Ukraine Volodymyr Zelensky said that the United States was halting supplies of anti-ballistic missiles.</description>
+</item>
+
+<item>
+<title>[Media] Russia launches daytime missile, drone attacks on Kharkiv, killing at least 3, injuring over 20</title>
+<link>https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/</link>
+<guid isPermaLink="false">ef7ad687f657</guid>
+<pubDate>Wed, 16 Dec 2026 15:04:10 +0000</pubDate>
+<category>Civilian damage</category>
+<description>The Kyiv Independent · Russian daytime strikes hit five districts across Kharkiv on Dec. · Kharkiv</description>
+</item>
+
+<item>
+<title>[State claim] ❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам транспортной инфраструктуры и морским судам, задействованным в ин</title>
+<link>https://t.me/mod_russia/69944</link>
+<guid isPermaLink="false">a759e161091e</guid>
+<pubDate>Wed, 16 Dec 2026 14:34:45 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
+
+<item>
+<title>[Operational report] ⚡Уражено один із найбільших порохових заводів рф, постачальника компонентів для «Іскандерів», «Кинджалів» і «Цирконів» У ніч на 16 грудня Сили оборони України завдали удару по Пер</title>
+<link>https://t.me/GeneralStaffZSU/43201</link>
+<guid isPermaLink="false">96a34d32f340</guid>
+<pubDate>Wed, 16 Dec 2026 12:28:13 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>General Staff of the Armed Forces of Ukraine · Perm krai, Tver oblast, Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian drone attack on Kharkiv causes casualties</title>
+<link>https://www.ukrinform.net/rubric-ato/4195842-russian-drone-attack-on-kharkiv-causes-casualties.html</link>
+<guid isPermaLink="false">c95e10139a34</guid>
+<pubDate>Wed, 16 Dec 2026 12:27:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Two people were injured as a result of a Russian drone strike on the Kyivskyi district of Kharkiv. · Kharkiv, Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Russian forces strike gas production facility in Sumy region</title>
+<link>https://www.ukrinform.net/rubric-economy/4195838-russian-forces-strike-gas-production-facility-in-sumy-region.html</link>
+<guid isPermaLink="false">00ac752fdec1</guid>
+<pubDate>Wed, 16 Dec 2026 11:57:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Due to a Russian attack on the evening of 15 December, operations at a gas production facility in the Sumy region had to be suspended. · Sumy</description>
+</item>
+
+<item>
+<title>[Media] Car bombing in Odesa injures 1, SBU says</title>
+<link>https://kyivindependent.com/car-bombing-in-odesa-injures-1-sbu-says/</link>
+<guid isPermaLink="false">5402cbb387c0</guid>
+<pubDate>Wed, 16 Dec 2026 11:50:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>The Kyiv Independent · The incident came days after a car bombing in Kyiv on Dec. · Odesa, Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Zelensky says anti-ballistic missile deliveries have been delayed since September</title>
+<link>https://www.ukrinform.net/rubric-ato/4195853-zelensky-says-antiballistic-missile-deliveries-have-been-delayed-since-september.html</link>
+<guid isPermaLink="false">617439da4a00</guid>
+<pubDate>Wed, 16 Dec 2026 11:46:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · President Volodymyr Zelensky has stated that deliveries of anti-ballistic missiles have been delayed since September, and that Ukraine has not received the required number of interceptor missiles, which were funded by European partners through the PURL programme.</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks kill 15, injure 58 across Ukraine over past day as entire family killed in Kirovohrad Oblast strike</title>
+<link>https://kyivindependent.com/russian-attacks-kill-15-injure-58-across-ukraine-over-past-day-as-entire-family-killed-in-kirovohrad-oblast-strike/</link>
+<guid isPermaLink="false">e756d4211faa</guid>
+<pubDate>Wed, 16 Dec 2026 11:29:21 +0000</pubDate>
+<category>Civilian damage</category>
+<description>The Kyiv Independent · Russian forces launched 140 drones, including 75 jet-powered ones, at Ukraine overnight on Dec. · Kirovohrad oblast</description>
+</item>
+
+<item>
+<title>[Media] Death toll from Russian attack on Kropyvnytskyi rises to three, including child killed with family</title>
+<link>https://www.ukrinform.net/rubric-ato/4195823-death-toll-from-russian-attack-on-kropyvnytskyi-rises-to-three-including-child-killed-with-family.html</link>
+<guid isPermaLink="false">98917be0bcc2</guid>
+<pubDate>Wed, 16 Dec 2026 10:30:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · The death toll from the shelling of Kropyvnytskyi has risen to three – a child has become another victim of the attack. · Kirovohrad oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian missile strikes on Kharkiv kill one, injure eight</title>
+<link>https://www.ukrinform.net/rubric-ato/4195789-russian-missile-strikes-on-kharkiv-kill-one-injure-eight.html</link>
+<guid isPermaLink="false">9fc0a8b9af87</guid>
+<pubDate>Wed, 16 Dec 2026 09:37:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces have carried out a follow-up strike on the Kyivskyi district of Kharkiv. · Kharkiv, Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Lithuanian FM visits Zaporizhzhia, debunks Russian claims of advance toward city</title>
+<link>https://www.ukrinform.net/rubric-polytics/4195777-lithuanian-fm-visits-zaporizhzhia-debunks-russian-claims-of-advance-toward-city.html</link>
+<guid isPermaLink="false">af6e42a8b3f8</guid>
+<pubDate>Wed, 16 Dec 2026 08:59:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Lithuanian Foreign Minister Kestutis Budrys visited the city of Zaporizhzhia during his trip to Ukraine, personally debunking Russian disinformation about Russian troops advancing toward the city. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] General Staff: Russia has lost 1,689,747 troops in Ukraine since Feb. 24, 2022</title>
+<link>https://kyivindependent.com/general-staff-russia-has-lost-1-689-747-troops-in-ukraine-since-feb-24-2022/</link>
+<guid isPermaLink="false">52478b25bf6b</guid>
+<pubDate>Wed, 16 Dec 2026 07:52:15 +0000</pubDate>
+<category>Claimed losses</category>
+<description>The Kyiv Independent · The number includes 1,570 casualties that Russian forces suffered over the past day.</description>
+</item>
+
+<item>
+<title>[Media] War update: 190 clashes on front line over past day, heaviest fighting on Kostiantynivka axis</title>
+<link>https://www.ukrinform.net/rubric-ato/4195731-war-update-190-clashes-on-front-line-over-past-day-heaviest-fighting-on-kostiantynivka-axis.html</link>
+<guid isPermaLink="false">a3d6326760e8</guid>
+<pubDate>Wed, 16 Dec 2026 07:22:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · A total of 190 combat engagements between Ukraine&#39;s Defense Forces and Russian invading troops were recorded along the front line on December 15. · Kostiantynivka</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 190 combat clashes · 181 guided aerial bombs dropped · 4,137 kamikaze drones used · 1,488 shellings · 26 settlements shelled</title>
+<link>https://t.me/GeneralStaffZSU/43199</link>
+<guid isPermaLink="false">16d939e78eb5</guid>
+<pubDate>Wed, 16 Dec 2026 06:24:24 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Сінне, Вільшанка, Осоївка · Sumy oblast: Рожковичі, Бачівськ, Товстодубове, Суходіл, Сопич, Кореньок, Яструбщина, Бруски, Безсалівка, Отруба, Рижівка, Волфине, Малушине, Мала Корчаківка, Андріївка, Кіндратівка, Нова Січ, Писарівка, Кияниця, Юнаківка, Садки, Могриця, Лужки, Chernihiv oblast: Гута-Студенецька, Леонівка, Вишеньки</description>
 </item>
 
 <item>
@@ -81,12 +261,12 @@
 </item>
 
 <item>
-<title>[Media] 5 injured in attack on Russia&#39;s Perm, gunpowder factory reportedly on fire</title>
+<title>[Media] Ukraine strikes major gunpowder plant in Russia&#39;s Perm Krai, General Staff confirms</title>
 <link>https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/</link>
-<guid isPermaLink="false">f7ef3584a846</guid>
+<guid isPermaLink="false">b866206cddac</guid>
 <pubDate>Wed, 16 Dec 2026 03:59:42 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · Perm has previously been targeted by Ukrainian drones, with President Volodymyr Zelensky confirming an attack on an oil refinery in the city in August. · Perm krai</description>
+<category>Claimed losses</category>
+<description>The Kyiv Independent · One person was killed and seven others injured in a Ukrainian attack on an industrial facility in Perm Krai overnight on Dec. · Perm krai</description>
 </item>
 
 <item>
@@ -189,9 +369,9 @@
 </item>
 
 <item>
-<title>[Media] Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway</title>
+<title>[Media] Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway</title>
 <link>https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/</link>
-<guid isPermaLink="false">8eca7b1a27ac</guid>
+<guid isPermaLink="false">120bfcfdcc14</guid>
 <pubDate>Tue, 15 Dec 2026 19:32:56 +0000</pubDate>
 <category>Civilian damage</category>
 <description>The Kyiv Independent · President Volodymyr Zelensky condemned Russia&#39;s attack as U.S. · Kyiv, Moscow</description>
@@ -1176,186 +1356,6 @@
 <pubDate>Sat, 12 Dec 2026 20:02:12 +0000</pubDate>
 <category>Front activity</category>
 <description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Kherson CHP plant devastated by Russian strikes: Prokudin explains heating and electricity problems</title>
-<link>https://www.ukrinform.net/rubric-ato/4194643-kherson-chp-plant-devastated-by-russian-strikes-prokudin-explains-heating-and-electricity-problems.html</link>
-<guid isPermaLink="false">eb5aa95fca8e</guid>
-<pubDate>Sat, 12 Dec 2026 19:55:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Head of the Kherson Regional Military Administration Oleksandr Prokudin has explained the causes of heating and electricity supply problems in the region. · Kherson</description>
-</item>
-
-<item>
-<title>[Unconfirmed] 12 человек пострадали при атаке ВСУ на город Валуйки в Белгородской области, — губернатор Александр Шуваев В городе Валуйки после атаки на коммерческий объект одной женщине оказали помощ</title>
-<link>https://t.me/astrapress/133793</link>
-<guid isPermaLink="false">8259082ba568</guid>
-<pubDate>Sat, 12 Dec 2026 19:35:01 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Belgorod oblast</description>
-</item>
-
-<item>
-<title>[Media] Serbia declares three-day mourning after factory blast leaves 11 dead, 1,772 seeking medical aid</title>
-<link>https://www.ukrinform.net/rubric-emergencies/4194640-serbia-declares-threeday-mourning-after-factory-blast-leaves-11-dead-1772-seeking-medical-aid.html</link>
-<guid isPermaLink="false">4f11ebfffdd2</guid>
-<pubDate>Sat, 12 Dec 2026 19:28:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Serbian authorities have declared three days of mourning from December 13 to 15 for those killed in an explosion at the Prva Iskra explosives factory.</description>
-</item>
-
-<item>
-<title>[Media] Russian drone hits car in Kharkiv region, killing 78-year-old man</title>
-<link>https://www.ukrinform.net/rubric-ato/4194638-russian-drone-hits-car-in-kharkiv-region-killing-78yearold-man.html</link>
-<guid isPermaLink="false">e6e6ae20fbaf</guid>
-<pubDate>Sat, 12 Dec 2026 19:00:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · A local resident was killed when a Russian FPV drone struck his car in the village of Starovirivka, Kharkiv region. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks on Dnipropetrovsk region leave one person killed, four injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4194634-russian-attacks-on-dnipropetrovsk-region-leave-one-person-killed-four-injured.html</link>
-<guid isPermaLink="false">007c28937eb6</guid>
-<pubDate>Sat, 12 Dec 2026 18:34:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces attacked the city of Dnipro and three districts of the region throughout the day, killing one man and injuring four other people. · Dnipropetrovsk oblast, Dnipro</description>
-</item>
-
-<item>
-<title>[Media] Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says</title>
-<link>https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/</link>
-<guid isPermaLink="false">83fb6e30ae25</guid>
-<pubDate>Sat, 12 Dec 2026 18:09:26 +0000</pubDate>
-<category>Claimed losses</category>
-<description>The Kyiv Independent · Over the past week, Moscow launched 1,738 unmanned aerial vehicles (UAVs) targeting residential buildings, businesses, energy infrastructure, and kindergartens, the General Staff said. · Moscow</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian air defenses neutralize over 8,000 Shahed and Molniya drones over past week</title>
-<link>https://www.ukrinform.net/rubric-ato/4194627-ukrainian-air-defenses-neutralize-over-8000-shahed-and-molniya-drones-over-past-week.html</link>
-<guid isPermaLink="false">ae6a4cd7790e</guid>
-<pubDate>Sat, 12 Dec 2026 17:22:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine’s air defense forces destroyed or suppressed more than 8,000 Shahed and Molniya-type drones over the past week.</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 19 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/69833</link>
-<guid isPermaLink="false">e3e296bc628a</guid>
-<pubDate>Sat, 12 Dec 2026 17:15:42 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Belgorod oblast, Kursk oblast, Oryol oblast, Black Sea</description>
-</item>
-
-<item>
-<title>[Media] Casualties from explosion at Serbian defence factory rise to more than 1,600</title>
-<link>https://www.ukrinform.net/rubric-emergencies/4194605-casualties-from-explosion-at-serbian-defence-factory-rise-to-more-than-1600.html</link>
-<guid isPermaLink="false">8fcb44f12881</guid>
-<pubDate>Sat, 12 Dec 2026 16:29:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Following an explosion at the Prva Iskra defence plant in the Serbian town of Barić, more than 1,600 casualties were treated at medical facilities.</description>
-</item>
-
-<item>
-<title>[Media] Land Forces step up development of drone-based ground and air evacuation</title>
-<link>https://www.ukrinform.net/rubric-ato/4194594-land-forces-steps-up-development-of-dronebased-ground-and-air-evacuation.html</link>
-<guid isPermaLink="false">717b4330038b</guid>
-<pubDate>Sat, 12 Dec 2026 14:58:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · This year, more than 600 successful evacuations have been carried out using drones.</description>
-</item>
-
-<item>
-<title>[State claim] ❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары высокоточным оружием воздушного базирования и беспилотными летательными аппаратами по объектам энергетики Украины,</title>
-<link>https://t.me/mod_russia/69830</link>
-<guid isPermaLink="false">5efdb97c46fa</guid>
-<pubDate>Sat, 12 Dec 2026 14:41:34 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] «Я уже выдохнула, мол — все, приехала».</title>
-<link>https://t.me/astrapress/133776</link>
-<guid isPermaLink="false">748eed6db84c</guid>
-<pubDate>Sat, 12 Dec 2026 14:40:14 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Russian attack damages 36 private homes in Kropyvnytskyi</title>
-<link>https://www.ukrinform.net/rubric-ato/4194574-russian-attack-damages-36-private-homes-in-kropyvnytskyi.html</link>
-<guid isPermaLink="false">d22201de728f</guid>
-<pubDate>Sat, 12 Dec 2026 13:58:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · In Kropyvnytskyi, municipal services are continuing to deal with the aftermath of the Russian attack – 36 private homes have been damaged. · Kirovohrad oblast</description>
-</item>
-
-<item>
-<title>[Media] Azovstal defenders&#39; families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia</title>
-<link>https://kyivindependent.com/azovstal-defenders-families-suspend-promoting-rallies-across-ukraine-after-russian-attack-in-zaporizhzhia/</link>
-<guid isPermaLink="false">28e09c068a56</guid>
-<pubDate>Sat, 12 Dec 2026 13:51:54 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>The Kyiv Independent · A Russian drone struck a crowd gathered near a Christmas tree in central Zaporizhzhia on Dec. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Russian forces strike Zaporizhzhia again, causing casualties</title>
-<link>https://www.ukrinform.net/rubric-ato/4194572-russian-forces-strike-zaporizhzhia-again-causing-casualties.html</link>
-<guid isPermaLink="false">cdc6e1ebf55f</guid>
-<pubDate>Sat, 12 Dec 2026 13:30:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · In Zaporizhzhia, a 19-year-old woman and a 53-year-old man were injured as a result of a Russian attack. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Ukraine strikes Russian plant supplying electronics for Iskander and Kinzhal missiles</title>
-<link>https://www.ukrinform.net/rubric-ato/4194559-ukraine-strikes-russian-plant-supplying-electronics-for-iskander-and-kinzhal-missiles.html</link>
-<guid isPermaLink="false">c9fcb047496c</guid>
-<pubDate>Sat, 12 Dec 2026 12:58:00 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ukrinform · Ukraine’s Defense Forces struck the OKB-Planeta plant in Veliky Novgorod, Russia, which manufactures microwave circuit boards for Iskander missiles and is part of the production chain for Kinzhal missiles.</description>
-</item>
-
-<item>
-<title>[Operational report] 💥 Сили оборони уразили виробництво компонентів ракет, якими росія атакує наші міста: уражено «ОКБ-Планета», постачальника електроніки для «Іскандерів» У ніч на 12 грудня Сили обор</title>
-<link>https://t.me/GeneralStaffZSU/43154</link>
-<guid isPermaLink="false">2f88aabe6ad5</guid>
-<pubDate>Sat, 12 Dec 2026 12:43:14 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Amid record battlefield losses in Ukraine, Russia is spending more money to recruit fewer soldiers</title>
-<link>https://kyivindependent.com/amid-record-battlefield-losses-in-ukraine-russia-is-spending-more-money-to-recruit-fewer-soldier/</link>
-<guid isPermaLink="false">276c0bba9fe3</guid>
-<pubDate>Sat, 12 Dec 2026 11:25:37 +0000</pubDate>
-<category>Claimed losses</category>
-<description>The Kyiv Independent · Russia&#39;s military recruitment is becoming more costly and less effective as the Kremlin struggles to attract new soldiers for its war against Ukraine amid record battlefield losses.</description>
-</item>
-
-<item>
-<title>[Media] Russian drone strike damages five houses in Uman</title>
-<link>https://www.ukrinform.net/rubric-ato/4194536-russian-drone-strike-damages-five-hhouses-in-uman.html</link>
-<guid isPermaLink="false">5f96206b6fe9</guid>
-<pubDate>Sat, 12 Dec 2026 10:40:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Russian forces attacked Uman with a drone in the morning, damaging five houses.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] 20-летний водитель погиб, 16-летний подросток пострадал в результате украинских атак в оккупированной Луганской области, — «власти» «На участке дороги Селезневка – Малоивановка в Перевал</title>
-<link>https://t.me/astrapress/133764</link>
-<guid isPermaLink="false">c82e6cae64e4</guid>
-<pubDate>Sat, 12 Dec 2026 09:56:27 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Luhansk oblast</description>
 </item>
 
 </channel>

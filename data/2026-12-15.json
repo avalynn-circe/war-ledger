@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-16T05:59:14+00:00",
+ "generated_at": "2026-12-16T17:20:11+00:00",
  "events": [
   {
    "date": "2026-12-15",
@@ -493,7 +493,7 @@
    "source_name": "The Kyiv Independent",
    "source_side": "media",
    "source_url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
-   "quote": "Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway",
+   "quote": "Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway",
    "time": "21:32",
    "actor": "Russia",
    "target": "Ukraine",
@@ -515,7 +515,7 @@
    "quote_en": null,
    "detail_en": null,
    "locations_en": null,
-   "id": "8eca7b1a27ac"
+   "id": "120bfcfdcc14"
   },
   {
    "date": "2026-12-15",
