@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T05:59:14+00:00",
+ "events": [
+  {
+   "date": "2026-12-16",
+   "category": "air_attack",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/69929",
+   "quote": "Огненный шквал 🔥 Экипаж ТОС-1А «Солнцепек» группировки «Запад» нанес удар по скоплению живой силы врага на Краснолиманском направлении.",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "strike, as claimed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T02:03:01+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "3f9c2252efc2"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "air_attack",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/69931",
+   "quote": "❗️ Сегодня ночью Вооруженными Силами Российской Федерации нанесен массированный удар высокоточным оружием наземного, воздушного базирования и ударными беспилотными летательными аппаратами большой дальности, в результате которого поражены объекты военно-промышленного комплекса и энергетики, используемые в интересах ВСУ…",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "strike, as claimed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T05:14:24+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "f477c573e86f"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "air_attack",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4195426-ssu-charges-six-russian-military-officers-over-2024-ballistic-missile-strike-on-sumy.html",
+   "quote": "SSU charges six Russian military officers over 2024 ballistic missile strike on Sumy",
+   "time": "02:35",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "The Security Service of Ukraine (SSU) has charged in absentia six Russian military officers who planned and carried out a missile strike on Sumy on November 17, 2024.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Sumy"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T00:35:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "5eab76ca8472"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "air_attack",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-polytics/4195704-zelensky-says-he-is-ready-to-step-down-if-putin-ends-war.html",
+   "quote": "Zelensky says he is ready to step down if Putin ends war",
+   "time": "07:00",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "President of Ukraine Volodymyr Zelensky said would be willing to step down and not seek re-election if Russia agreed to end its war against Ukraine.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T05:00:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "75fff21f8eb8"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "air_attack",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4195705-industrial-facility-damaged-in-russian-attack-on-kropyvnytskyi.html",
+   "quote": "Industrial facility damaged in Russian attack on Kropyvnytskyi",
+   "time": "07:21",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "An industrial facility was damaged and a fire broke out in a residential building following a Russian attack on Kropyvnytskyi.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kirovohrad oblast"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T05:21:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "944b971615ba"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/134013",
+   "quote": "До 14 человек выросло число пострадавших от российского удара в Запорожье, — ОВА «Число раненых в результате вражеской атаки возросло до 14 человек», — сообщил исполняющий обязанности руководителя Запорожской областной военной администрации Михаил Семикин.…",
+   "time": "02:41",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Zaporizhzhia"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T00:41:51+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "452dd41da54f"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/134016",
+   "quote": "В Перми во время ракетной атаки повреждено предприятие и пострадали пять его работников, — губернатор «Сегодня в ходе отражения ракетной атаки повреждение получило административно-хозяйственное здание промышленного объекта.",
+   "time": "05:54",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Perm krai"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T03:54:59+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "edba7a9a6945"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "civilian_damage",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
+   "quote": "5 injured in attack on Russia's Perm, gunpowder factory reportedly on fire",
+   "time": "05:59",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": null,
+   "detail": "Perm has previously been targeted by Ukrainian drones, with President Volodymyr Zelensky confirming an attack on an oil refinery in the city in August.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Perm krai"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T03:59:42+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "f7ef3584a846"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "civilian_damage",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html",
+   "quote": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
+   "time": "06:20",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "Seven people were killed and 20 others injured in a missile attack on Kyiv, including four children among the casualties.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kyiv"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T04:20:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "654b27d5ab7d"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/134019",
+   "quote": "Три человека пострадали в результате российского удара по Запорожью, — ОВА «Три человека ранены в результате вражеской атаки на Александровский район [города Запорожья].",
+   "time": "07:36",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Zaporizhzhia",
+    "Tatarstan"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T05:36:00+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "c8fccf16c689"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/134020",
+   "quote": "Два человека погибли в результате российских атак в Днепропетровской области, — ОВА «Два человека погибли в результате российских ударов.",
+   "time": "07:43",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [
+    {
+     "name": "FPV drone"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Dnipro",
+    "Pavlohrad"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-16T05:43:00+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "c56b5ada5ce1"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "strikes_in_russia",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/69932",
+   "quote": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 224 украинских беспилотных летательных аппарата самолетного типа над территориями Брянской, Белгородской, Воронежской, Курской, Калужской, Липецкой, Орловской, Смоленской, Тульской областей и Республики Крым.",
+   "time": null,
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "UAVs intercepted, as claimed (overnight)",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "intercepted_claimed": 224
+   },
+   "breakdown": [],
+   "locations": [
+    "Bryansk oblast",
+    "Belgorod oblast",
+    "Voronezh oblast",
+    "Kursk oblast",
+    "Kaluga oblast",
+    "Lipetsk oblast",
+    "Oryol oblast",
+    "Smolensk oblast",
+    "Tula oblast",
+    "Crimea"
+   ],
+   "lang": "ru",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-16T05:51:46+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "36da515f7a16"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "losses_claimed",
+   "source_id": "oryx_ukraine",
+   "source_name": "Oryx (Ukrainian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+   "quote": "Ukraine - 12428, of which: destroyed: 9800, damaged: 732, abandoned: 695, captured: 1201",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Ukraine",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 12428,
+    "destroyed": 9800,
+    "damaged": 732,
+    "abandoned": 695,
+    "captured": 1201
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 1477
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 568
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 1628
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 1498
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 1022
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 2237
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 105
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 304
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 19
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 37
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 308
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1015
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 139
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 8
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 51
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 179
+    },
+    {
+     "label": "Radars And Communications Equipment",
+     "count": 152
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 12
+    },
+    {
+     "label": "Aircraft",
+     "count": 122
+    },
+    {
+     "label": "Helicopters",
+     "count": 59
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 29
+    },
+    {
+     "label": "Naval Ships",
+     "count": 44
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 1414
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-16T05:59:13.813957+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "8a10a14393c6"
+  }
+ ]
+}
