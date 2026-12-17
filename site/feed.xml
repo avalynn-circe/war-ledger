@@ -6,13 +6,13 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:16:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:04:27 +0000</lastBuildDate>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
 <link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
 <guid isPermaLink="false">8a10a14393c6</guid>
-<pubDate>Thu, 17 Dec 2026 13:16:35 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:04:25 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Ukrainian equipment losses)</description>
 </item>
@@ -21,9 +21,189 @@
 <title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
 <link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
 <guid isPermaLink="false">aeda5ccc11e1</guid>
-<pubDate>Thu, 17 Dec 2026 13:16:35 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:04:24 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Бывший депутат Госдумы и экс-ректор РХТУ им.</title>
+<link>https://t.me/astrapress/134210</link>
+<guid isPermaLink="false">9b1e516563b6</guid>
+<pubDate>Thu, 17 Dec 2026 18:51:06 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Moscow</description>
+</item>
+
+<item>
+<title>[Media] Kyiv opens first mobile shelter provided by international partners</title>
+<link>https://www.ukrinform.net/rubric-ato/4196477-kyiv-opens-first-mobile-shelter-provided-by-international-partners.html</link>
+<guid isPermaLink="false">4bad602a396b</guid>
+<pubDate>Thu, 17 Dec 2026 18:45:00 +0000</pubDate>
+<category>Field adaptations</category>
+<description>Ukrinform · Kyiv has opened its first mobile shelter supplied by the Civil Protection Shelter Coalition for Ukraine. · Kyiv</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 26 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/70039</link>
+<guid isPermaLink="false">310131135405</guid>
+<pubDate>Thu, 17 Dec 2026 18:41:35 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Crimea, Black Sea</description>
+</item>
+
+<item>
+<title>[Media] Ukraine could develop Patriot alternative with Europe, but cost of interceptors must be reduced – expert</title>
+<link>https://www.ukrinform.net/rubric-ato/4196466-ukraine-could-develop-patriot-alternative-with-europe-but-cost-of-interceptors-must-be-reduced-expert.html</link>
+<guid isPermaLink="false">988f1116c5ec</guid>
+<pubDate>Thu, 17 Dec 2026 18:22:00 +0000</pubDate>
+<category>Air defence</category>
+<description>Ukrinform · Ukraine has combat experience in countering sophisticated ballistic threats, while European countries have technologies that could be combined to create a new air defense system.</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says</title>
+<link>https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/</link>
+<guid isPermaLink="false">6b191e1d96ae</guid>
+<pubDate>Thu, 17 Dec 2026 18:21:42 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>The Kyiv Independent · The strike is part of Ukraine&#39;s broader effort to disrupt Russia&#39;s ability to launch ballistic missile attacks amid shortages of U.S.-made Patriot interceptors.</description>
+</item>
+
+<item>
+<title>[Media] Kyiv responds to Peskov: Three proposals on the table to de-escalate tensions in Black Sea</title>
+<link>https://www.ukrinform.net/rubric-polytics/4196462-kyiv-responds-to-peskov-three-proposals-on-the-table-to-deescalate-tensions-in-black-sea.html</link>
+<guid isPermaLink="false">154856b69255</guid>
+<pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+<category>Naval</category>
+<description>Ukrinform · Russia must move from words to concrete action and respond positively to proposals from Turkey, Egypt and India on de-escalating tensions in the Black Sea and restoring freedom of navigation. · Kyiv, Black Sea</description>
+</item>
+
+<item>
+<title>[Unconfirmed] ВС РФ атаковали FPV-дроном маршрутку в Вознесеновском районе Запорожья.</title>
+<link>https://t.me/astrapress/134207</link>
+<guid isPermaLink="false">9e252eb79c45</guid>
+<pubDate>Thu, 17 Dec 2026 17:55:08 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] EU passes new Russia sanctions package, but the system is showing signs of fatigue</title>
+<link>https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/</link>
+<guid isPermaLink="false">3d69a739d94d</guid>
+<pubDate>Thu, 17 Dec 2026 17:47:55 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>The Kyiv Independent · BRUSSELS, Belgium — The EU&#39;s 22nd package of sanctions against Russia came into force on Dec. · Moscow</description>
+</item>
+
+<item>
+<title>[Unconfirmed] «Билет в один конец».</title>
+<link>https://t.me/astrapress/134195</link>
+<guid isPermaLink="false">88505ede4c53</guid>
+<pubDate>Thu, 17 Dec 2026 17:05:15 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Tatarstan, Rostov oblast, Donetsk oblast</description>
+</item>
+
+<item>
+<title>[Media] Estonia restricts property purchases by Russians, Belarusians to counter hybrid operations</title>
+<link>https://kyivindependent.com/estonia-restricts-property-purchases-by-russians-belarusians-to-counter-hybrid-operations/</link>
+<guid isPermaLink="false">3188ebe5d76f</guid>
+<pubDate>Thu, 17 Dec 2026 16:43:42 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>The Kyiv Independent · The ban, applying to Russians and Belarusians without long-term residence permits, &#34;will help prevent the establishment of potential bases for Russian intelligence and sabotage operations,&#34; Estonian Foreign Minister Margus Tsahkna said.</description>
+</item>
+
+<item>
+<title>[Media] Kremlin says holiday ceasefire will cover Black Sea only if Ukraine refrains from strikes</title>
+<link>https://www.ukrinform.net/rubric-ato/4196426-kremlin-says-holiday-ceasefire-will-cover-black-sea-only-if-ukraine-refrains-from-strikes.html</link>
+<guid isPermaLink="false">233694d13cfe</guid>
+<pubDate>Thu, 17 Dec 2026 16:20:00 +0000</pubDate>
+<category>Naval</category>
+<description>Ukrinform · Russia’s Defense Ministry statement on a ceasefire over the New Year holidays made no mention of the Black Sea. · Black Sea</description>
+</item>
+
+<item>
+<title>[Media] Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked</title>
+<link>https://kyivindependent.com/ukraine-eu-trucking-agreement-renewed-for-two-years-as-black-sea-remains-blocked/</link>
+<guid isPermaLink="false">01f151d75188</guid>
+<pubDate>Thu, 17 Dec 2026 16:02:16 +0000</pubDate>
+<category>Naval</category>
+<description>The Kyiv Independent · &#34;This is particularly important now, as Russia systematically attacks our transport infrastructure. · Black Sea</description>
+</item>
+
+<item>
+<title>[Media] Russian plant producing warheads for Iskander missiles completely halts operations – General Staff</title>
+<link>https://www.ukrinform.net/rubric-ato/4196419-russian-plant-producing-warheads-for-iskander-missiles-completely-halts-operations-general-staff.html</link>
+<guid isPermaLink="false">fb08dd3faba4</guid>
+<pubDate>Thu, 17 Dec 2026 15:59:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · The Morozov Plant in Russia’s Leningrad region, which manufactures components for Iskander ballistic missiles and was targeted by Ukraine’s Defense Forces on December 1, has completely suspended operations for four months. · Leningrad oblast</description>
+</item>
+
+<item>
+<title>[State claim] Сегодня вручал государственные и областные награды заслуженным жителям Дона – учёным, педагогам, работникам культуры, промышленникам, аграриям, многодетным родителям.</title>
+<link>https://t.me/Yuri_Slusar/8263</link>
+<guid isPermaLink="false">d384dbc9df62</guid>
+<pubDate>Thu, 17 Dec 2026 15:31:03 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Zelensky, Rutte discuss air defense, additional contributions to PURL</title>
+<link>https://www.ukrinform.net/rubric-polytics/4196393-zelensky-rutte-discuss-air-defense-additional-contributions-to-purl.html</link>
+<guid isPermaLink="false">f5e71b765017</guid>
+<pubDate>Thu, 17 Dec 2026 15:10:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · President of Ukraine Volodymyr Zelensky discussed air defense and additional contributions to the PURL program during a meeting with NATO Secretary General Mark Rutte.</description>
+</item>
+
+<item>
+<title>[Operational report] Сили оборони зірвали виконання держзамовлення на «Іскандери» та «Ярси» В результати ураження 1 грудня заводу імені Морозова в Ленінградській області рф пошкоджено виробничі будівл</title>
+<link>https://t.me/GeneralStaffZSU/43222</link>
+<guid isPermaLink="false">8d0b47ba50e1</guid>
+<pubDate>Thu, 17 Dec 2026 15:01:08 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>General Staff of the Armed Forces of Ukraine · Tver oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian strike forces Naftogaz to suspend operations at gas production facility in Kharkiv Oblast</title>
+<link>https://kyivindependent.com/russian-strike-forces-naftogaz-to-suspend-operations-at-gas-production-facility-in-kharkiv-oblast/</link>
+<guid isPermaLink="false">ae4a6dfd1fd4</guid>
+<pubDate>Thu, 17 Dec 2026 14:54:56 +0000</pubDate>
+<category>Infrastructure</category>
+<description>The Kyiv Independent · The strike sparked a fire at the plant, which emergency responders worked to extinguish throughout the night. · Kharkiv</description>
+</item>
+
+<item>
+<title>[Media] Russian forces drop FAB-250 aerial bomb on school in Sloviansk</title>
+<link>https://www.ukrinform.net/rubric-ato/4196389-russian-forces-drop-fab250-aerial-bomb-on-school-in-sloviansk.html</link>
+<guid isPermaLink="false">2499178c7814</guid>
+<pubDate>Thu, 17 Dec 2026 14:50:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces dropped a FAB-250 aerial bomb on an educational institution in the central part of Sloviansk, Donetsk region. · Sloviansk, Donetsk oblast</description>
+</item>
+
+<item>
+<title>[Media] Kremlin says holiday ceasefire does not cover Black Sea</title>
+<link>https://www.ukrinform.net/rubric-ato/4196351-kremlin-says-holiday-ceasefire-does-not-cover-black-sea.html</link>
+<guid isPermaLink="false">77a52310935a</guid>
+<pubDate>Thu, 17 Dec 2026 13:42:00 +0000</pubDate>
+<category>Naval</category>
+<description>Ukrinform · The Russian Defense Ministry’s statement on the ceasefire makes no mention of the Black Sea. · Black Sea</description>
+</item>
+
+<item>
+<title>[Media] Buildings damaged, six people injured as Russian forces strike central Zaporizhzhia</title>
+<link>https://www.ukrinform.net/rubric-ato/4196348-buildings-damaged-six-people-injured-as-russian-forces-strike-central-zaporizhzhia.html</link>
+<guid isPermaLink="false">6cd255b04013</guid>
+<pubDate>Thu, 17 Dec 2026 13:20:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces struck a residential area in Zaporizhzhia’s Voznesenivskyi district, injuring six people. · Zaporizhzhia</description>
 </item>
 
 <item>
@@ -249,6 +429,15 @@
 <pubDate>Thu, 17 Dec 2026 05:16:26 +0000</pubDate>
 <category>Civilian damage</category>
 <description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Ukraine strikes major oil refinery in Russia&#39;s Ryazan Oblast, damaging 2 processing units, General Staff confirms</title>
+<link>https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/</link>
+<guid isPermaLink="false">049892abbe6e</guid>
+<pubDate>Thu, 17 Dec 2026 05:10:55 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>The Kyiv Independent · Ukraine&#39;s General Staff reported damage to two primary crude distillation units, AVT-1 and AVT-4, as well as fires at the facility following the Dec. · Ryazan oblast</description>
 </item>
 
 <item>
@@ -1167,195 +1356,6 @@
 <pubDate>Mon, 14 Dec 2026 13:00:56 +0000</pubDate>
 <category>Air attacks on Ukraine</category>
 <description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[Media] Zelensky says U.S. delaying delivery of interceptors for NASAMS as well as Patriot systems</title>
-<link>https://www.ukrinform.net/rubric-ato/4195052-zelensky-says-us-delaying-delivery-of-interceptors-for-nasams-as-well-as-patriot-systems.html</link>
-<guid isPermaLink="false">c88725b1c43a</guid>
-<pubDate>Mon, 14 Dec 2026 12:59:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Ukrinform · President Volodymyr Zelensky said the United States was delaying the supply of interceptors to Ukraine not only for Patriot systems but also for NASAMS.</description>
-</item>
-
-<item>
-<title>[Media] First-ever drone evacuation brings former service member out of Russian-occupied Oleshky, video shows</title>
-<link>https://kyivindependent.com/first-ever-drone-evacuation-brings-former-service-member-out-of-russian-occupied-oleshky-video-shows/</link>
-<guid isPermaLink="false">aa45b5b93038</guid>
-<pubDate>Mon, 14 Dec 2026 12:52:44 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · A man was evacuated from territory under Russian occupation since winter 2022 to the city of Kherson, on the opposite bank of the Dnipro River. · Kherson, Dnipro</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks kill 3, injure 29 across Ukraine over past day as Russian forces strike hospital in Zaporizhzhia</title>
-<link>https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/</link>
-<guid isPermaLink="false">805fdb12a75e</guid>
-<pubDate>Mon, 14 Dec 2026 12:25:01 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · In addition to the strikes on Zaporizhzhia Oblast, Russian forces launched 123 drones at Ukraine overnight on Dec. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] EU sanctions Putin&#39;s deputy chief of staff in latest Russian hybrid operations crackdown</title>
-<link>https://kyivindependent.com/eu-sanctions-putins-deputy-chief-of-staff-in-latest-russian-hybrid-operations-crackdown/</link>
-<guid isPermaLink="false">0ad7b3bb8053</guid>
-<pubDate>Mon, 14 Dec 2026 12:22:03 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>The Kyiv Independent · Sergei Kiriyenko, Putin&#39;s first deputy chief of staff, was reportedly involved in disinformation operations ahead of key elections in Hungary, Moldova, and elsewhere.</description>
-</item>
-
-<item>
-<title>[Operational report] ⚡Переправа, склади, пункти управління: Сили оборони за ніч уразили логістику окупантів на трьох напрямках У ніч на 14 грудня Сили оборони України завдали ураження по переправі чер</title>
-<link>https://t.me/GeneralStaffZSU/43176</link>
-<guid isPermaLink="false">cf69e8b3d0e5</guid>
-<pubDate>Mon, 14 Dec 2026 12:03:08 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Land Forces deploying helicopters to counter Russian Shahed drones</title>
-<link>https://www.ukrinform.net/rubric-ato/4195031-land-forces-deploying-helicopters-to-counter-russian-shahed-drones.html</link>
-<guid isPermaLink="false">d18b17248cae</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · The Ukrainian Land Forces are deploying army aviation helicopters to counter Russian attack drones, including Shaheds.</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian Defense Forces strike Russian Iskander missile system</title>
-<link>https://www.ukrinform.net/rubric-ato/4195025-ukrainian-defense-forces-strike-russian-iskander-missile-system.html</link>
-<guid isPermaLink="false">4f89f75378f9</guid>
-<pubDate>Mon, 14 Dec 2026 11:40:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Fighters from the Omega Special Purpose Center of the National Guard of Ukraine, in coordination with other Defense Forces units, struck an Iskander operational-tactical missile system on Russian territory.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Россия может нанести удар по одной из стран НАТО уже в ближайшие дни или недели, считает американский политолог и публицист Роберт Каган, муж бывшего заместителя госсекретаря США Виктори</title>
-<link>https://t.me/astrapress/133904</link>
-<guid isPermaLink="false">024fa2991243</guid>
-<pubDate>Mon, 14 Dec 2026 11:18:15 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Moscow, Kyiv, Crimea</description>
-</item>
-
-<item>
-<title>[Media] EU ministers endorse 22nd package of Russia sanctions, but Denmark &#39;disappointed&#39; with shortcomings</title>
-<link>https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/</link>
-<guid isPermaLink="false">d3c26079616d</guid>
-<pubDate>Mon, 14 Dec 2026 11:04:22 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>The Kyiv Independent · Danish Foreign Minister Lars Loekke Rasmussen told journalists he is &#34;a bit disappointed&#34; at the watering down of plans to curtail Russian tourist visas.</description>
-</item>
-
-<item>
-<title>[Media] Russian forces keep trying to advance toward Zaporizhzhia via three settlements – military</title>
-<link>https://www.ukrinform.net/rubric-ato/4195004-russian-forces-keep-trying-to-advance-toward-zaporizhzhia-via-three-settlements-military.html</link>
-<guid isPermaLink="false">cc0f2ad3038b</guid>
-<pubDate>Mon, 14 Dec 2026 10:41:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · Russian forces continue their attempts to advance toward Zaporizhzhia via the settlements of Verkhnia Tersa, Hirke and Vozdvyzhivka on the Huliaipole front. · Zaporizhzhia, Huliaipole</description>
-</item>
-
-<item>
-<title>[Media] Russian attack on industrial facility in Dnipro leaves one killed, seven injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4194993-russian-attack-on-industrial-facility-in-dnipro-leaves-one-killed-seven-injured.html</link>
-<guid isPermaLink="false">b3f94744cc1c</guid>
-<pubDate>Mon, 14 Dec 2026 10:20:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces continue to attack Dnipro. · Dnipro</description>
-</item>
-
-<item>
-<title>[Media] UK accuses Russia of cyberattack on its energy sector, sanctions FSB cyber unit</title>
-<link>https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector/</link>
-<guid isPermaLink="false">0f0a6cbcb1c5</guid>
-<pubDate>Mon, 14 Dec 2026 10:04:21 +0000</pubDate>
-<category>Infrastructure</category>
-<description>The Kyiv Independent · &#34;In June, we experienced a cyberattack on the energy sector in the U.K., and we are almost certain that it was carried out by the FSB,&#34; U.K.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] До четырех увеличилось число пострадавших в результате российских ударов по электровозу в пригороде Днепра, — власти Две женщины находятся в тяжелом состоянии.</title>
-<link>https://t.me/astrapress/133899</link>
-<guid isPermaLink="false">b2441341945c</guid>
-<pubDate>Mon, 14 Dec 2026 09:39:21 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Dnipro</description>
-</item>
-
-<item>
-<title>[Media] Russian strikes injure two people in Kharkiv region over 24 hours</title>
-<link>https://www.ukrinform.net/rubric-ato/4194932-russian-strikes-injure-two-people-in-kharkiv-region-over-24-hours.html</link>
-<guid isPermaLink="false">42669ea47686</guid>
-<pubDate>Mon, 14 Dec 2026 09:26:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Over the past 24 hours, Kharkiv and four other towns and villages in the Kharkiv region came under Russian attack, leaving two people injured. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Таганроге от обломков сбитых БПЛА загорелись завод и склады, — губернатор «В Таганроге в результате падения обломков БПЛА возникло несколько возгораний (ангар с зерном, складские помещ</title>
-<link>https://t.me/astrapress/133895</link>
-<guid isPermaLink="false">273dbd6a9f65</guid>
-<pubDate>Mon, 14 Dec 2026 09:25:15 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Taganrog</description>
-</item>
-
-<item>
-<title>[Media] 2 police officers killed in Dnipropetrovsk Oblast, suspect still at large</title>
-<link>https://kyivindependent.com/2-police-officers-killed-in-dnipropetrovsk-oblast-suspect-still-at-large/</link>
-<guid isPermaLink="false">de9a488ad113</guid>
-<pubDate>Mon, 14 Dec 2026 08:54:14 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · The suspect has been identified, and a manhunt is underway. · Dnipropetrovsk oblast</description>
-</item>
-
-<item>
-<title>[Media] Air defences shoot down 93 Russian drones targeting Ukraine since evening</title>
-<link>https://www.ukrinform.net/rubric-ato/4194919-air-defences-shoot-down-93-russian-drones-targeting-ukraine-since-evening.html</link>
-<guid isPermaLink="false">02c4697da2a9</guid>
-<pubDate>Mon, 14 Dec 2026 07:35:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Air defence forces have shot down 93 drones used by Russian invaders to attack Ukraine since the evening of 13 December.</description>
-</item>
-
-<item>
-<title>[Media] Russian forces attack transport infrastructure in Dnipro, one killed</title>
-<link>https://www.ukrinform.net/rubric-ato/4194907-russian-forces-attack-transport-infrastructure-in-dnipro-one-killed.html</link>
-<guid isPermaLink="false">99ce58a36500</guid>
-<pubDate>Mon, 14 Dec 2026 06:42:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces have attacked transport infrastructure in the city of Dnipro, with one person reportedly killed, according to preliminary information. · Dnipro</description>
-</item>
-
-<item>
-<title>[Media] Russian attack damages over ten houses, power line in Uman, two people injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4194905-russian-attack-damages-over-ten-houses-power-line-in-uman-two-people-injured.html</link>
-<guid isPermaLink="false">7abedc809dea</guid>
-<pubDate>Mon, 14 Dec 2026 06:28:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Two elderly people were injured in a Russian attack on the city of Uman in the Cherkasy region. · Cherkasy</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 157 combat clashes · 141 guided aerial bombs dropped · 6,387 kamikaze drones used · 1,660 shellings · 10 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43173</link>
-<guid isPermaLink="false">35c79c453679</guid>
-<pubDate>Mon, 14 Dec 2026 06:27:00 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Sumy oblast: Бачівськ, Кореньок, Юнаківка, Мала Корчаківка, Миропілля, Sumy oblast: населені пункти Бачівськ, Кореньок, Юнаківка, Мала Корчаківка, Миропілля</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 248 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/69875</link>
-<guid isPermaLink="false">17eebaa4dc90</guid>
-<pubDate>Mon, 14 Dec 2026 05:36:08 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Bryansk oblast, Kursk oblast, Belgorod oblast, Tula oblast, Kaluga oblast, Oryol oblast, Lipetsk oblast, Tambov oblast, Nizhny Novgorod oblast, Ryazan oblast, Voronezh oblast, Rostov oblast, Krasnodar krai, Moscow oblast, Crimea, Black Sea</description>
 </item>
 
 </channel>
