@@ -6,7 +6,142 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 18:58:50 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:44:51 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">8a10a14393c6</guid>
+<pubDate>Fri, 18 Dec 2026 23:44:47 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">aeda5ccc11e1</guid>
+<pubDate>Fri, 18 Dec 2026 23:44:47 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Очевидцы опубликовали видео с взрывом в жилом доме в Ростове-на-Дону — Мэр сообщил о наличии «последствий на земле» в результате украинской ночной атаки БЛПА.</title>
+<link>https://t.me/astrapress/134312</link>
+<guid isPermaLink="false">cc74eeff7dad</guid>
+<pubDate>Fri, 18 Dec 2026 23:34:33 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Rostov oblast</description>
+</item>
+
+<item>
+<title>[State claim] ‼️ Прямо сейчас идет отражение воздушной атаки в Ростове-на-Дону.</title>
+<link>https://t.me/Yuri_Slusar/8279</link>
+<guid isPermaLink="false">5cfb28ced95d</guid>
+<pubDate>Fri, 18 Dec 2026 22:50:29 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Ростов-на-Дону под масштабной атакой.</title>
+<link>https://t.me/astrapress/134306</link>
+<guid isPermaLink="false">0c8c5646f0c6</guid>
+<pubDate>Fri, 18 Dec 2026 22:10:44 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Ukraine reportedly strikes Russia&#39;s Ilsky oil refinery</title>
+<link>https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/</link>
+<guid isPermaLink="false">ad1668ea8270</guid>
+<pubDate>Fri, 18 Dec 2026 21:05:14 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>The Kyiv Independent · Ukrainian forces struck southern Russia&#39;s Ilsky oil refinery late on Dec.</description>
+</item>
+
+<item>
+<title>[Media] Russian strike on Zhytomyr residential buildings injures four, including child</title>
+<link>https://www.ukrinform.net/rubric-ato/4196882-russian-strike-on-zhytomyr-residential-buildings-injures-four-including-child.html</link>
+<guid isPermaLink="false">e477bbf7fa84</guid>
+<pubDate>Fri, 18 Dec 2026 21:02:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces attacked residential buildings in Zhytomyr, injuring four people, including a child. · Zhytomyr</description>
+</item>
+
+<item>
+<title>[Media] The French Navy Forms Its First Squadron of Ship-Based Drones</title>
+<link>https://militarnyi.com/en/news/the-french-navy-forms-its-first-squadron-of-ship-based-drones/</link>
+<guid isPermaLink="false">66b22a5b1d32</guid>
+<pubDate>Fri, 18 Dec 2026 20:55:17 +0000</pubDate>
+<category>Naval</category>
+<description>Militarnyi · The French Navy has formed Squadron 41F, a squadron of ship-based drones.</description>
+</item>
+
+<item>
+<title>[Media] Russian attack on Dnipro damages college building, leaves one person injured</title>
+<link>https://www.ukrinform.net/rubric-ato/4196878-russian-attack-on-dnipro-damages-college-building-leaves-one-person-injured.html</link>
+<guid isPermaLink="false">bec1feda1da4</guid>
+<pubDate>Fri, 18 Dec 2026 20:40:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces attacked Dnipro, damaging a building of the Dnipropetrovsk Professional College of Arts and Culture. · Dnipro, Dnipropetrovsk oblast</description>
+</item>
+
+<item>
+<title>[Media] Moldova To Receive Saab’s Air Defense Systems Funded by EU</title>
+<link>https://militarnyi.com/en/news/moldova-to-receive-saabs-air-defense-systems-funded-by-eu/</link>
+<guid isPermaLink="false">90a2fb0e7aa2</guid>
+<pubDate>Fri, 18 Dec 2026 20:11:17 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Militarnyi · Saab will supply Moldova with short-range air defense systems worth €26.5 million, funded by the European Union.</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 100 combat clashes · 158 guided aerial bombs dropped · 3,781 kamikaze drones used · 1,235 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43230</link>
+<guid isPermaLink="false">6b13e8281c8b</guid>
+<pubDate>Fri, 18 Dec 2026 20:05:10 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Power outage schedules to be in effect in most Ukrainian regions on Saturday</title>
+<link>https://www.ukrinform.net/rubric-economy/4196866-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-saturday.html</link>
+<guid isPermaLink="false">14d8b9395450</guid>
+<pubDate>Fri, 18 Dec 2026 19:54:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Scheduled power outages will be in effect around the clock in most regions of Ukraine on Saturday, December 19.</description>
+</item>
+
+<item>
+<title>[Media] Brazil to Increase Gripen E Fleet to 52 Aircraft by 2036; Already Placed Order for 16 Additional Units</title>
+<link>https://militarnyi.com/en/news/brazil-to-increase-gripen-e-fleet-to-52-aircraft-by-2036-already-placed-order-for-16-additional-units/</link>
+<guid isPermaLink="false">59c638d27cb8</guid>
+<pubDate>Fri, 18 Dec 2026 19:40:08 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Militarnyi · Brazil has ordered 16 Gripen E fighter jets for $2.15 billion.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Краснодаре отражают атаку украинских БПЛА, сообщают местные каналы 📸 Прислать фото/видео/информацию: @helloastrabot Мы заботимся о вашей конфиденциальности и безопасности, и никогда не</title>
+<link>https://t.me/astrapress/134303</link>
+<guid isPermaLink="false">a843f98fedee</guid>
+<pubDate>Fri, 18 Dec 2026 19:34:50 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Krasnodar krai</description>
+</item>
+
+<item>
+<title>[Media] Five civilians injured as Russian forces strike Zaporizhzhia</title>
+<link>https://www.ukrinform.net/rubric-ato/4196859-five-civilians-injured-as-russian-forces-strike-zaporizhzhia.html</link>
+<guid isPermaLink="false">f51d8d082b35</guid>
+<pubDate>Fri, 18 Dec 2026 19:05:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces struck the Voznesenivskyi district of Zaporizhzhia, injuring five people. · Zaporizhzhia</description>
+</item>
 
 <item>
 <title>[Media] PrSM for M270: United Kingdom Approves Purchase of U.S. Ballistic Missiles</title>
@@ -1221,141 +1356,6 @@
 <pubDate>Thu, 17 Dec 2026 07:17:00 +0000</pubDate>
 <category>Air attacks on Ukraine</category>
 <description>Ukrinform · Ukraine’s air defense forces neutralized 105 of the 152 drones which Russian forces used to attack Ukraine starting in the evening of December 16.</description>
-</item>
-
-<item>
-<title>[Media] Russia’s Ryazan attacked by drones, railway traction substation reportedly hit</title>
-<link>https://www.ukrinform.net/rubric-ato/4196150-russias-ryazan-attacked-by-drones-railway-traction-substation-reportedly-hit.html</link>
-<guid isPermaLink="false">8fd4a48a71a5</guid>
-<pubDate>Thu, 17 Dec 2026 06:56:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · The Russian city of Ryazan was attacked by drones overnight on December 17. · Ryazan oblast</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 105 combat clashes · 32 guided aerial bombs dropped · 7,891 kamikaze drones used · 1,732 shellings</title>
-<link>https://t.me/GeneralStaffZSU/43219</link>
-<guid isPermaLink="false">435810d91311</guid>
-<pubDate>Thu, 17 Dec 2026 06:33:21 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 408 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/69965</link>
-<guid isPermaLink="false">d92bed18f497</guid>
-<pubDate>Thu, 17 Dec 2026 05:48:30 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Архангельской, Belgorod oblast, Bryansk oblast, Voronezh oblast, Kaluga oblast, Kursk oblast, Lipetsk oblast, Rostov oblast, Ryazan oblast, Tambov oblast, Tula oblast, Krasnodar krai, Stavropol krai, Crimea, Sea of Azov, Черного морей</description>
-</item>
-
-<item>
-<title>[Media] Injury toll in Russian attack on Zaporizhzhia rises to 23, including children</title>
-<link>https://www.ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html</link>
-<guid isPermaLink="false">9166c706eef0</guid>
-<pubDate>Thu, 17 Dec 2026 05:18:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · The number of people injured in a Russian attack on two districts of Zaporizhzhia has risen to 23, including women and children. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Запорожье до 17 возросло количество пострадавших от российских атак, — ОВА И.о.</title>
-<link>https://t.me/astrapress/134128</link>
-<guid isPermaLink="false">7392b4ba16ce</guid>
-<pubDate>Thu, 17 Dec 2026 05:16:26 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Ukraine strikes major oil refinery in Russia&#39;s Ryazan Oblast, damaging 2 processing units, General Staff confirms</title>
-<link>https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/</link>
-<guid isPermaLink="false">049892abbe6e</guid>
-<pubDate>Thu, 17 Dec 2026 05:10:55 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>The Kyiv Independent · Ukraine&#39;s General Staff reported damage to two primary crude distillation units, AVT-1 and AVT-4, as well as fires at the facility following the Dec. · Ryazan oblast</description>
-</item>
-
-<item>
-<title>[State claim] ❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по объектам транспортной инфраструктуры, а также морским судам, за</title>
-<link>https://t.me/mod_russia/69964</link>
-<guid isPermaLink="false">f14fa9497010</guid>
-<pubDate>Thu, 17 Dec 2026 05:07:45 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Рязани на фоне атаки БПЛА сообщают о попадании в жилой дом, начался пожар, — OSINT-анализ ASTRA OSINT-аналитик ASTRA по фото, присланным читателями, определил, что возгорание произошло</title>
-<link>https://t.me/astrapress/134127</link>
-<guid isPermaLink="false">87e88a5f2b00</guid>
-<pubDate>Thu, 17 Dec 2026 04:47:12 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Ryazan oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Песков на предложение Зеленского провести переговоры онлайн опять предложил ему прилететь в Москву.</title>
-<link>https://t.me/astrapress/134126</link>
-<guid isPermaLink="false">c4f8ede60d56</guid>
-<pubDate>Thu, 17 Dec 2026 04:38:30 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Moscow, Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Харькове из-под завалов спасли мужчину, который пробыл там почти 12 часов на глубине пять метров, — ОВА Под завалами в Киевском районе может быть еще один человек, сообщил глава Харько</title>
-<link>https://t.me/astrapress/134125</link>
-<guid isPermaLink="false">5a2c38d70696</guid>
-<pubDate>Thu, 17 Dec 2026 04:17:53 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kharkiv, Kyiv</description>
-</item>
-
-<item>
-<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 40 БПЛА уничтожены в городе Каменске-Шахтинском и 3 районах области: Мясниковском, Верхнедонском, Чертковском.</title>
-<link>https://t.me/Yuri_Slusar/8256</link>
-<guid isPermaLink="false">6b3311fec852</guid>
-<pubDate>Thu, 17 Dec 2026 03:50:05 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Рязань под атакой БПЛА, вероятно, поражен объект железнодорожной инфраструктуры: тяговая подстанция «Лесок», — OSINT-анализ ASTRA OSINT-аналитик ASTRA, изучив видео, присланное подписчик</title>
-<link>https://t.me/astrapress/134119</link>
-<guid isPermaLink="false">807a77d31144</guid>
-<pubDate>Thu, 17 Dec 2026 02:35:07 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Ryazan oblast</description>
-</item>
-
-<item>
-<title>[Media] Russian attack on two Zaporizhzhia districts injures two, woman trapped under rubble</title>
-<link>https://www.ukrinform.net/rubric-ato/4196102-russian-attack-on-two-zaporizhzhia-districts-injures-two-woman-trapped-under-rubble.html</link>
-<guid isPermaLink="false">e9782bfa5c88</guid>
-<pubDate>Wed, 16 Dec 2026 21:58:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · The enemy has attacked the Kosmichny district of Zaporizhzhia; a woman has been injured and is trapped under the rubble of a residential building, whilst a man has been injured as a result of an attack on the Dniprovskyi district. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Харькове в результате российской ракетной атаки есть погибший, еще 10 человек пострадали, — МВД Спасатели спасли из-под завалов женщину и деблокировали тело погибшего мужчины.</title>
-<link>https://t.me/astrapress/134112</link>
-<guid isPermaLink="false">03add5c6104d</guid>
-<pubDate>Wed, 16 Dec 2026 21:43:01 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kharkiv, Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russian attack sparks two fires in Kharkiv, killing one and injuring four</title>
-<link>https://www.ukrinform.net/rubric-ato/4196090-russian-attack-sparks-two-fires-in-kharkiv-killing-one-and-injuring-four.html</link>
-<guid isPermaLink="false">0b9e78b30fe5</guid>
-<pubDate>Wed, 16 Dec 2026 20:58:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · In the Kyiv district of Kharkiv, emergency services extinguished two fires caused by a Russian attack on 16 December; one person was killed and four were injured. · Kharkiv, Kyiv</description>
 </item>
 
 </channel>

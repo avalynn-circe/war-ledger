@@ -1,6 +1,362 @@
 {
- "generated_at": "2026-12-18 18:58",
+ "generated_at": "2026-12-18 23:44",
  "days": [
+  {
+   "date": "2026-12-19",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "category": "civilian_damage",
+     "source_id": "gov_rostov",
+     "source_name": "Governor of Rostov oblast",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/Yuri_Slusar/8279",
+     "quote": "‼️ Прямо сейчас идет отражение воздушной атаки в Ростове-на-Дону.",
+     "time": "00:50",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "attack on the region, as reported by the governor",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "injured": 1
+     },
+     "breakdown": [],
+     "locations": [
+      "Rostov oblast"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T22:50:29+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "5cfb28ced95d"
+    },
+    {
+     "date": "2026-12-19",
+     "category": "strikes_in_russia",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134306",
+     "quote": "Ростов-на-Дону под масштабной атакой.",
+     "time": "00:10",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Rostov oblast"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [
+      {
+       "name": "ASTRA",
+       "url": "https://t.me/astrapress/134309"
+      }
+     ],
+     "published": "2026-12-18T22:10:44+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "0c8c5646f0c6"
+    },
+    {
+     "date": "2026-12-19",
+     "category": "strikes_in_russia",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134312",
+     "quote": "Очевидцы опубликовали видео с взрывом в жилом доме в Ростове-на-Дону — Мэр сообщил о наличии «последствий на земле» в результате украинской ночной атаки БЛПА.",
+     "time": "01:34",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Rostov oblast"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T23:34:33+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "cc74eeff7dad"
+    },
+    {
+     "date": "2026-12-19",
+     "category": "losses_claimed",
+     "source_id": "oryx_russia",
+     "source_name": "Oryx (Russian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+     "quote": "Russia - 24365, of which: destroyed: 19317, damaged: 1013, abandoned: 1193, captured: 2842",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Russia",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 24365,
+      "destroyed": 19317,
+      "damaged": 1013,
+      "abandoned": 1193,
+      "captured": 2842
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 4464
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 2436
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 6508
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 757
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 65
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 443
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 323
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 744
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 47
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 183
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 622
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1074
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 653
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 71
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 12
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 471
+      },
+      {
+       "label": "Radars",
+       "count": 144
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 108
+      },
+      {
+       "label": "Aircraft",
+       "count": 210
+      },
+      {
+       "label": "Helicopters",
+       "count": 188
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 26
+      },
+      {
+       "label": "Naval Ships and Submarines",
+       "count": 41
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 4775
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-18T23:44:47.211079+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "aeda5ccc11e1"
+    },
+    {
+     "date": "2026-12-19",
+     "category": "losses_claimed",
+     "source_id": "oryx_ukraine",
+     "source_name": "Oryx (Ukrainian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+     "quote": "Ukraine - 12428, of which: destroyed: 9800, damaged: 732, abandoned: 695, captured: 1201",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Ukraine",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 12428,
+      "destroyed": 9800,
+      "damaged": 732,
+      "abandoned": 695,
+      "captured": 1201
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 1477
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 568
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 1628
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 1498
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 1022
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 2237
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 105
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 304
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 19
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 37
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 308
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1015
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 139
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 8
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 51
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 179
+      },
+      {
+       "label": "Radars And Communications Equipment",
+       "count": 152
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 12
+      },
+      {
+       "label": "Aircraft",
+       "count": 122
+      },
+      {
+       "label": "Helicopters",
+       "count": 59
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 29
+      },
+      {
+       "label": "Naval Ships",
+       "count": 44
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 1414
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-18T23:44:47.866591+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "8a10a14393c6"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "events": [
@@ -641,6 +997,97 @@
     },
     {
      "date": "2026-12-18",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4196859-five-civilians-injured-as-russian-forces-strike-zaporizhzhia.html",
+     "quote": "Five civilians injured as Russian forces strike Zaporizhzhia",
+     "time": "21:05",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Russian forces struck the Voznesenivskyi district of Zaporizhzhia, injuring five people.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T19:05:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "f51d8d082b35"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4196878-russian-attack-on-dnipro-damages-college-building-leaves-one-person-injured.html",
+     "quote": "Russian attack on Dnipro damages college building, leaves one person injured",
+     "time": "22:40",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Russian forces attacked Dnipro, damaging a building of the Dnipropetrovsk Professional College of Arts and Culture.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Dnipro",
+      "Dnipropetrovsk oblast"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T20:40:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "bec1feda1da4"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4196882-russian-strike-on-zhytomyr-residential-buildings-injures-four-including-child.html",
+     "quote": "Russian strike on Zhytomyr residential buildings injures four, including child",
+     "time": "23:02",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Russian forces attacked residential buildings in Zhytomyr, injuring four people, including a child.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zhytomyr"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T21:02:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "e477bbf7fa84"
+    },
+    {
+     "date": "2026-12-18",
      "category": "strikes_in_russia",
      "source_id": "mod_russia",
      "source_name": "Ministry of Defence of Russia",
@@ -1038,6 +1485,64 @@
     },
     {
      "date": "2026-12-18",
+     "category": "strikes_in_russia",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134303",
+     "quote": "В Краснодаре отражают атаку украинских БПЛА, сообщают местные каналы 📸 Прислать фото/видео/информацию: @helloastrabot Мы заботимся о вашей конфиденциальности и безопасности, и никогда не публикуем видео и фото, которые могут вам навредить.",
+     "time": "21:34",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Krasnodar krai"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T19:34:50+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "a843f98fedee"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "strikes_in_russia",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
+     "quote": "Ukraine reportedly strikes Russia's Ilsky oil refinery",
+     "time": "23:05",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": null,
+     "detail": "Ukrainian forces struck southern Russia's Ilsky oil refinery late on Dec.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T21:05:14+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "ad1668ea8270"
+    },
+    {
+     "date": "2026-12-18",
      "category": "front_line",
      "source_id": "deepstate",
      "source_name": "DeepState",
@@ -1348,6 +1853,40 @@
       "Chernihiv oblast: Гута-Студенецька"
      ],
      "id": "57f8bebeb9ca"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "front_activity",
+     "source_id": "generalstaff",
+     "source_name": "General Staff of the Armed Forces of Ukraine",
+     "source_side": "ua_official",
+     "source_url": "https://t.me/GeneralStaffZSU/43230",
+     "quote": "Оперативна інформація станом на 22:00 18.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 100 бойових зіткнень.",
+     "time": "22:00",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "since 00:00, as of 22:00",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "clashes": 100,
+      "guided_bombs": 158,
+      "air_strikes": 51,
+      "kamikaze_drones": 3781,
+      "shellings": 1235
+     },
+     "breakdown": [],
+     "locations": [],
+     "lang": "uk",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-18T20:05:10+00:00",
+     "source_tier": "operational",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "6b13e8281c8b"
     },
     {
      "date": "2026-12-18",
@@ -1991,6 +2530,66 @@
     },
     {
      "date": "2026-12-18",
+     "category": "weapons_deliveries",
+     "source_id": "militarnyi",
+     "source_name": "Militarnyi",
+     "source_side": "media",
+     "source_url": "https://militarnyi.com/en/news/brazil-to-increase-gripen-e-fleet-to-52-aircraft-by-2036-already-placed-order-for-16-additional-units/",
+     "quote": "Brazil to Increase Gripen E Fleet to 52 Aircraft by 2036; Already Placed Order for 16 Additional Units",
+     "time": "21:40",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Brazil has ordered 16 Gripen E fighter jets for $2.15 billion.",
+     "weapons": [
+      {
+       "name": "Gripen"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T19:40:08+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "59c638d27cb8"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "weapons_deliveries",
+     "source_id": "militarnyi",
+     "source_name": "Militarnyi",
+     "source_side": "media",
+     "source_url": "https://militarnyi.com/en/news/moldova-to-receive-saabs-air-defense-systems-funded-by-eu/",
+     "quote": "Moldova To Receive Saab’s Air Defense Systems Funded by EU",
+     "time": "22:11",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Saab will supply Moldova with short-range air defense systems worth €26.5 million, funded by the European Union.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T20:11:17+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "90a2fb0e7aa2"
+    },
+    {
+     "date": "2026-12-18",
      "category": "logistics",
      "source_id": "kyivindependent",
      "source_name": "The Kyiv Independent",
@@ -2076,6 +2675,34 @@
      "detail_en": null,
      "locations_en": null,
      "id": "da2ecb096d3f"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "naval",
+     "source_id": "militarnyi",
+     "source_name": "Militarnyi",
+     "source_side": "media",
+     "source_url": "https://militarnyi.com/en/news/the-french-navy-forms-its-first-squadron-of-ship-based-drones/",
+     "quote": "The French Navy Forms Its First Squadron of Ship-Based Drones",
+     "time": "22:55",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "The French Navy has formed Squadron 41F, a squadron of ship-based drones.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T20:55:17+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "66b22a5b1d32"
     },
     {
      "date": "2026-12-18",
@@ -2285,6 +2912,34 @@
      "detail_en": null,
      "locations_en": null,
      "id": "a902309e85a1"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "infrastructure",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-economy/4196866-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-saturday.html",
+     "quote": "Power outage schedules to be in effect in most Ukrainian regions on Saturday",
+     "time": "21:54",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Scheduled power outages will be in effect around the clock in most regions of Ukraine on Saturday, December 19.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T19:54:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "14d8b9395450"
     }
    ]
   },
