@@ -6,7 +6,61 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:40:14 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:30:08 +0000</lastBuildDate>
+
+<item>
+<title>[Media] Russia attacks Dnipro, at least three injured, administrative building, church daamaged</title>
+<link>https://www.ukrinform.net/rubric-ato/4196546-russia-attacks-dnipro-at-least-three-injured-administrative-building-church-daamaged.html</link>
+<guid isPermaLink="false">c9e2b2cdf019</guid>
+<pubDate>Fri, 18 Dec 2026 05:18:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Russian forces have attacked Dnipro, damaging an administrative building and a church and injuring at least three people. · Dnipro</description>
+</item>
+
+<item>
+<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городе Таганроге и 3 районах области: Матвеево-Курганском, Неклиновском, Мясниковском.</title>
+<link>https://t.me/Yuri_Slusar/8264</link>
+<guid isPermaLink="false">e5b1696d9e92</guid>
+<pubDate>Fri, 18 Dec 2026 03:52:07 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Railway traffic suspended on Crimean Bridge as Ukraine reportedly targets key crossing again</title>
+<link>https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/</link>
+<guid isPermaLink="false">b57f24f42f1a</guid>
+<pubDate>Fri, 18 Dec 2026 02:01:12 +0000</pubDate>
+<category>Logistics and supply</category>
+<description>The Kyiv Independent · Ukrainian forces reportedly targeted the Crimean Bridge in an attack overnight on Dec. · Crimea</description>
+</item>
+
+<item>
+<title>[Media] Seized cryptocurrency sold in Ukraine for first time</title>
+<link>https://www.ukrinform.net/rubric-economy/4196331-seized-cryptocurrency-sold-in-ukraine-for-first-time.html</link>
+<guid isPermaLink="false">9456aabcd469</guid>
+<pubDate>Fri, 18 Dec 2026 01:41:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Ukraine&#39;s Asset Recovery and Management Agency (ARMA) has, for the first time, arranged the sale of seized virtual assets in the country.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Аннексированный Крым несколько часов находится под атакой.</title>
+<link>https://t.me/astrapress/134228</link>
+<guid isPermaLink="false">70e1005fda09</guid>
+<pubDate>Fri, 18 Dec 2026 01:18:24 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea, Kherson, Krasnodar krai</description>
+</item>
+
+<item>
+<title>[Media] Partisans identify site of Russian mobile air defense fire group near Sevastopol</title>
+<link>https://www.ukrinform.net/rubric-ato/4196313-partisans-identify-site-of-russian-mobile-air-defense-fire-group-near-sevastopol.html</link>
+<guid isPermaLink="false">29271ae15dac</guid>
+<pubDate>Fri, 18 Dec 2026 00:34:00 +0000</pubDate>
+<category>Naval</category>
+<description>Ukrinform · Partisans have identified a site used by a Russian mobile air defense fire group near temporarily occupied Sevastopol. · Crimea</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1302,60 +1356,6 @@
 <pubDate>Tue, 15 Dec 2026 07:25:00 +0000</pubDate>
 <category>Front line changes</category>
 <description>Ukrinform · A total of 152 combat engagements between Ukraine&#39;s Defense Forces and Russian invaders were recorded along the front line on December 14. · Pokrovsk</description>
-</item>
-
-<item>
-<title>[Media] Air defences shoot down 113 Russian drones launched against Ukraine since evening</title>
-<link>https://www.ukrinform.net/rubric-ato/4195272-air-defences-shoot-down-113-russian-drones-launched-against-ukraine-since-evening.html</link>
-<guid isPermaLink="false">6c3a9f444b55</guid>
-<pubDate>Tue, 15 Dec 2026 06:57:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Air defence forces have shot down 113 drones used by Russian invaders to attack Ukraine since the evening of 14 December.</description>
-</item>
-
-<item>
-<title>[Media] Russia loses 1,355 more soldiers and 28 artillery systems in war against Ukraine</title>
-<link>https://www.ukrinform.net/rubric-ato/4195270-russia-loses-1355-more-soldiers-and-28-artillery-systems-in-war-against-ukraine.html</link>
-<guid isPermaLink="false">e21f677b2e05</guid>
-<pubDate>Tue, 15 Dec 2026 06:30:00 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Ukrinform · Total combat losses among Russian troops since the start of the full-scale invasion of Ukraine, from 24 February 2022 to 15 December 2026, amount to approximately 1,688,177 personnel, of whom 1,355 were lost over the past 24 hours.</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 152 combat clashes · 65 guided aerial bombs dropped · 6,210 kamikaze drones used · 1,612 shellings · 25 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43182</link>
-<guid isPermaLink="false">3e028bac3fa9</guid>
-<pubDate>Tue, 15 Dec 2026 06:26:03 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Sumy oblast: Потапівка, Товстодубове, Кореньок, Корчаківка, Нескучне, Бачівськ, Сопич, Гірки, Лужки, Тополя, Яструбщина, Хлібороб, Безсалівка, Фотовиж, Кіндратівка, Миколаївка, Волфине, Макіївка, Басівка, Рівне, Рожковичі, Юнаківка, Бруски, Гаврилова Слобода, Вишеньки</description>
-</item>
-
-<item>
-<title>[Media] Court sentences man to 15 years in prison for coordinating Russian strikes on energy infrastructure in Kyiv</title>
-<link>https://kyivindependent.com/court-sentences-man-to-15-years-in-prison-for-coordinating-russian-strikes-on-energy-infrastructure-in-kyiv/</link>
-<guid isPermaLink="false">ef8a715e3c6c</guid>
-<pubDate>Tue, 15 Dec 2026 05:45:36 +0000</pubDate>
-<category>Infrastructure</category>
-<description>The Kyiv Independent · The unnamed individual, which the SBU described as a Russian military intelligence agent, was found guilty of high treason under martial law for directing Russian missile and drone strikes against &#34;combined heat and power plants and other energy facilities&#34; in the capital, authorities said. · Kyiv</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 27 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/69895</link>
-<guid isPermaLink="false">23adb810eba4</guid>
-<pubDate>Tue, 15 Dec 2026 05:22:14 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Bryansk oblast, Crimea, Black Sea</description>
-</item>
-
-<item>
-<title>[Media] At least seven people, including child, injured in latest attack on Zaporizhzhia</title>
-<link>https://www.ukrinform.net/rubric-ato/4195246-at-least-seven-people-including-child-injured-in-latest-attack-on-zaporizhzhia.html</link>
-<guid isPermaLink="false">70434921c705</guid>
-<pubDate>Tue, 15 Dec 2026 04:33:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Zaporizhzhia has come under yet another enemy attack, leaving at least seven people injured, including a child and two women. · Zaporizhzhia</description>
 </item>
 
 </channel>

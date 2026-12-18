@@ -1,9 +1,69 @@
 {
- "generated_at": "2026-12-17 23:40",
+ "generated_at": "2026-12-18 05:30",
  "days": [
   {
    "date": "2026-12-18",
    "events": [
+    {
+     "date": "2026-12-18",
+     "category": "civilian_damage",
+     "source_id": "gov_rostov",
+     "source_name": "Governor of Rostov oblast",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/Yuri_Slusar/8264",
+     "quote": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городе Таганроге и 3 районах области: Матвеево-Курганском, Неклиновском, Мясниковском.",
+     "time": "05:52",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "attack on the region, as reported by the governor",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Rostov oblast"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T03:52:07+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "e5b1696d9e92"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4196546-russia-attacks-dnipro-at-least-three-injured-administrative-building-church-daamaged.html",
+     "quote": "Russia attacks Dnipro, at least three injured, administrative building, church daamaged",
+     "time": "07:18",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Russian forces have attacked Dnipro, damaging an administrative building and a church and injuring at least three people.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Dnipro"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T05:18:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "c9e2b2cdf019"
+    },
     {
      "date": "2026-12-18",
      "category": "strikes_in_russia",
@@ -35,6 +95,78 @@
      "detail_en": null,
      "locations_en": null,
      "id": "24a22e079584"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "strikes_in_russia",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134228",
+     "quote": "Аннексированный Крым несколько часов находится под атакой.",
+     "time": "03:18",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [
+      {
+       "name": "S-300/S-400 missile"
+      },
+      {
+       "name": "Neptune cruise missile"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Crimea",
+      "Kherson",
+      "Krasnodar krai"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [
+      {
+       "name": "ASTRA",
+       "url": "https://t.me/astrapress/134230"
+      }
+     ],
+     "published": "2026-12-18T01:18:24+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "70e1005fda09"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "front_line",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-economy/4196331-seized-cryptocurrency-sold-in-ukraine-for-first-time.html",
+     "quote": "Seized cryptocurrency sold in Ukraine for first time",
+     "time": "03:41",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Ukraine's Asset Recovery and Management Agency (ARMA) has, for the first time, arranged the sale of seized virtual assets in the country.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T01:41:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "9456aabcd469"
     },
     {
      "date": "2026-12-18",
@@ -154,7 +286,12 @@
      "locations": [],
      "lang": "en",
      "extraction": "structured",
-     "also_reported_by": [],
+     "also_reported_by": [
+      {
+       "name": "Oryx (Russian equipment losses)",
+       "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html"
+      }
+     ],
      "published": "2026-12-17T23:40:11.612048+00:00",
      "source_tier": "osint",
      "corrected": null,
@@ -281,7 +418,12 @@
      "locations": [],
      "lang": "en",
      "extraction": "structured",
-     "also_reported_by": [],
+     "also_reported_by": [
+      {
+       "name": "Oryx (Ukrainian equipment losses)",
+       "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html"
+      }
+     ],
      "published": "2026-12-17T23:40:12.533857+00:00",
      "source_tier": "osint",
      "corrected": null,
@@ -289,6 +431,66 @@
      "detail_en": null,
      "locations_en": null,
      "id": "8a10a14393c6"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "logistics",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+     "quote": "Railway traffic suspended on Crimean Bridge as Ukraine reportedly targets key crossing again",
+     "time": "04:01",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": null,
+     "detail": "Ukrainian forces reportedly targeted the Crimean Bridge in an attack overnight on Dec.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Crimea"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T02:01:12+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b57f24f42f1a"
+    },
+    {
+     "date": "2026-12-18",
+     "category": "naval",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4196313-partisans-identify-site-of-russian-mobile-air-defense-fire-group-near-sevastopol.html",
+     "quote": "Partisans identify site of Russian mobile air defense fire group near Sevastopol",
+     "time": "02:34",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Partisans have identified a site used by a Russian mobile air defense fire group near temporarily occupied Sevastopol.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Crimea"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-18T00:34:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "29271ae15dac"
     }
    ]
   },
