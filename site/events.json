@@ -1,6 +1,226 @@
 {
- "generated_at": "2026-12-19 18:29",
+ "generated_at": "2026-12-19 23:07",
  "days": [
+  {
+   "date": "2026-12-20",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134404",
+     "quote": "3 человека пострадали в результате удара по многоквартирному дому в Запорожье, — ОВА Удар был нанесен днем, сообщили в областной военной администрации.",
+     "time": "00:36",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-19T22:36:29+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b75af7103fa9"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "strikes_in_russia",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134402",
+     "quote": "Крымский мост, предположительно, снова под атакой.",
+     "time": "00:13",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Crimea"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-19T22:13:44+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b1a42cafc04f"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "losses_claimed",
+     "source_id": "oryx_ukraine",
+     "source_name": "Oryx (Ukrainian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+     "quote": "Ukraine - 12428, of which: destroyed: 9800, damaged: 732, abandoned: 695, captured: 1201",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Ukraine",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 12428,
+      "destroyed": 9800,
+      "damaged": 732,
+      "abandoned": 695,
+      "captured": 1201
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 1477
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 568
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 1628
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 1498
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 1022
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 2237
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 105
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 304
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 19
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 37
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 308
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1015
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 139
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 8
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 51
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 179
+      },
+      {
+       "label": "Radars And Communications Equipment",
+       "count": 152
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 12
+      },
+      {
+       "label": "Aircraft",
+       "count": 122
+      },
+      {
+       "label": "Helicopters",
+       "count": 59
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 29
+      },
+      {
+       "label": "Naval Ships",
+       "count": 44
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 1414
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-19T23:07:14.255015+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "8a10a14393c6"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "infrastructure",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-economy/4197040-russia-attacks-naftogaz-facilities-eight-times-in-one-week.html",
+     "quote": "Russia attacks Naftogaz facilities eight times in one week",
+     "time": "00:24",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Russian forces attacked Naftogaz Group facilities every day over the past week, with eight strikes reported over five days.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-19T22:24:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "47a25c13264f"
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "events": [
@@ -1228,7 +1448,12 @@
      ],
      "lang": "ru",
      "extraction": "rules",
-     "also_reported_by": [],
+     "also_reported_by": [
+      {
+       "name": "ASTRA",
+       "url": "https://t.me/astrapress/134398"
+      }
+     ],
      "published": "2026-12-19T17:25:41+00:00",
      "source_tier": "unconfirmed",
      "corrected": null,
@@ -1326,6 +1551,66 @@
      "detail_en": null,
      "locations_en": null,
      "id": "4960940d3f7e"
+    },
+    {
+     "date": "2026-12-19",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4197115-russian-attack-on-zaporizhzhia-kills-one-injures-four.html",
+     "quote": "Russian attacks on Zaporizhzhia kill two, injure eight",
+     "time": "21:15",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Two people were killed and eight injured in Russian attacks on Zaporizhzhia, local authorities said.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-19T19:15:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "fea59db5b74a"
+    },
+    {
+     "date": "2026-12-19",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4197122-russian-attack-injures-one-damages-infrastructure-in-vinnytsia-region.html",
+     "quote": "Russian attack injures one, damages infrastructure in Vinnytsia region",
+     "time": "22:17",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "A Russian attack on the Vinnytsia region on December 19 injured a 44-year-old man and damaged civilian infrastructure",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Vinnytsia"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-19T20:17:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "fad3867b03c2"
     },
     {
      "date": "2026-12-19",
@@ -1799,6 +2084,38 @@
     {
      "date": "2026-12-19",
      "category": "front_line",
+     "source_id": "deepstate",
+     "source_name": "DeepState",
+     "source_side": "osint",
+     "source_url": "https://t.me/DeepStateUA/24277",
+     "quote": "🔄 Мапу оновлено ⚔️ Ворог просунувся поблизу Добропілля.",
+     "time": null,
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "advanced near",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Добропілля"
+     ],
+     "lang": "uk",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-19T20:23:35+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": [
+      "Добропілля"
+     ],
+     "id": "e876a7d83287"
+    },
+    {
+     "date": "2026-12-19",
+     "category": "front_line",
      "source_id": "kyivindependent",
      "source_name": "The Kyiv Independent",
      "source_side": "media",
@@ -1856,6 +2173,37 @@
     },
     {
      "date": "2026-12-19",
+     "category": "front_line",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4197126-war-update-85-clashes-along-front-line-with-heaviest-fighting-on-pokrovsk-kostiantynivka-axes.html",
+     "quote": "War update: 85 clashes along front line, with heaviest fighting on Pokrovsk, Kostiantynivka axes",
+     "time": "22:39",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Ukrainian and Russian forces engaged in 85 combat clashes along the front line on December 19, with the heaviest fighting reported on the Pokrovsk and Kostiantynivka axes, each recording seven engagements.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Pokrovsk",
+      "Kostiantynivka"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-19T20:39:56+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "6afac961ee7b"
+    },
+    {
+     "date": "2026-12-19",
      "category": "front_activity",
      "source_id": "generalstaff",
      "source_name": "General Staff of the Armed Forces of Ukraine",
@@ -1888,6 +2236,40 @@
      "detail_en": null,
      "locations_en": null,
      "id": "fffa0fdf427b"
+    },
+    {
+     "date": "2026-12-19",
+     "category": "front_activity",
+     "source_id": "generalstaff",
+     "source_name": "General Staff of the Armed Forces of Ukraine",
+     "source_side": "ua_official",
+     "source_url": "https://t.me/GeneralStaffZSU/43237",
+     "quote": "Оперативна інформація станом на 22:00 19.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 85 бойових зіткнень.",
+     "time": "22:00",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "since 00:00, as of 22:00",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "clashes": 85,
+      "guided_bombs": 138,
+      "air_strikes": 45,
+      "kamikaze_drones": 5391,
+      "shellings": 1533
+     },
+     "breakdown": [],
+     "locations": [],
+     "lang": "uk",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-19T20:01:30+00:00",
+     "source_tier": "operational",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "2d0384cd511f"
     },
     {
      "date": "2026-12-19",

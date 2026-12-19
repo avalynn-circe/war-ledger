@@ -6,7 +6,88 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:29:41 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 23:07:17 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">8a10a14393c6</guid>
+<pubDate>Sat, 19 Dec 2026 23:07:14 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] 3 человека пострадали в результате удара по многоквартирному дому в Запорожье, — ОВА Удар был нанесен днем, сообщили в областной военной администрации.</title>
+<link>https://t.me/astrapress/134404</link>
+<guid isPermaLink="false">b75af7103fa9</guid>
+<pubDate>Sat, 19 Dec 2026 22:36:29 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Russia attacks Naftogaz facilities eight times in one week</title>
+<link>https://www.ukrinform.net/rubric-economy/4197040-russia-attacks-naftogaz-facilities-eight-times-in-one-week.html</link>
+<guid isPermaLink="false">47a25c13264f</guid>
+<pubDate>Sat, 19 Dec 2026 22:24:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Russian forces attacked Naftogaz Group facilities every day over the past week, with eight strikes reported over five days.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Крымский мост, предположительно, снова под атакой.</title>
+<link>https://t.me/astrapress/134402</link>
+<guid isPermaLink="false">b1a42cafc04f</guid>
+<pubDate>Sat, 19 Dec 2026 22:13:44 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea</description>
+</item>
+
+<item>
+<title>[Media] War update: 85 clashes along front line, with heaviest fighting on Pokrovsk, Kostiantynivka axes</title>
+<link>https://www.ukrinform.net/rubric-ato/4197126-war-update-85-clashes-along-front-line-with-heaviest-fighting-on-pokrovsk-kostiantynivka-axes.html</link>
+<guid isPermaLink="false">6afac961ee7b</guid>
+<pubDate>Sat, 19 Dec 2026 20:39:56 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Ukrainian and Russian forces engaged in 85 combat clashes along the front line on December 19, with the heaviest fighting reported on the Pokrovsk and Kostiantynivka axes, each recording seven engagements. · Pokrovsk, Kostiantynivka</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
+<link>https://t.me/DeepStateUA/24277</link>
+<guid isPermaLink="false">e876a7d83287</guid>
+<pubDate>Sat, 19 Dec 2026 20:23:35 +0000</pubDate>
+<category>Front line changes</category>
+<description>DeepState · Добропілля</description>
+</item>
+
+<item>
+<title>[Media] Russian attack injures one, damages infrastructure in Vinnytsia region</title>
+<link>https://www.ukrinform.net/rubric-ato/4197122-russian-attack-injures-one-damages-infrastructure-in-vinnytsia-region.html</link>
+<guid isPermaLink="false">fad3867b03c2</guid>
+<pubDate>Sat, 19 Dec 2026 20:17:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A Russian attack on the Vinnytsia region on December 19 injured a 44-year-old man and damaged civilian infrastructure · Vinnytsia</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 85 combat clashes · 138 guided aerial bombs dropped · 5,391 kamikaze drones used · 1,533 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43237</link>
+<guid isPermaLink="false">2d0384cd511f</guid>
+<pubDate>Sat, 19 Dec 2026 20:01:30 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks on Zaporizhzhia kill two, injure eight</title>
+<link>https://www.ukrinform.net/rubric-ato/4197115-russian-attack-on-zaporizhzhia-kills-one-injures-four.html</link>
+<guid isPermaLink="false">fea59db5b74a</guid>
+<pubDate>Sat, 19 Dec 2026 19:15:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Two people were killed and eight injured in Russian attacks on Zaporizhzhia, local authorities said. · Zaporizhzhia</description>
+</item>
 
 <item>
 <title>[Media] Russia launches more than 40 attacks on Dnipropetrovsk region on Saturday</title>
@@ -1275,87 +1356,6 @@
 <pubDate>Fri, 18 Dec 2026 06:05:00 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Ukrinform · Russian forces suffered approximately 1,693,039 casualties in Ukraine from February 24, 2022, to December 18, 2026, including 1,526 troops killed or wounded in action over the past 24 hours.</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 341 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/70045</link>
-<guid isPermaLink="false">07256c5fef93</guid>
-<pubDate>Fri, 18 Dec 2026 05:40:26 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Kursk oblast, Lipetsk oblast, Rostov oblast, Krasnodar krai, Crimea, над акваториями Черного, Sea of Azov</description>
-</item>
-
-<item>
-<title>[Media] Explosions reported in Crimea as missiles and drones again target Kerch Bridge</title>
-<link>https://www.ukrinform.net/rubric-ato/4196547-explosions-reported-in-crimea-as-missiles-and-drones-again-target-kerch-bridge.html</link>
-<guid isPermaLink="false">e759cdbb084c</guid>
-<pubDate>Fri, 18 Dec 2026 05:39:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Drones and missiles attacked temporarily occupied Crimea overnight on December 18. · Crimea</description>
-</item>
-
-<item>
-<title>[Media] Russia attacks Dnipro, at least three injured, administrative building, church damaged</title>
-<link>https://www.ukrinform.net/rubric-ato/4196546-russia-attacks-dnipro-at-least-three-injured-administrative-building-church-daamaged.html</link>
-<guid isPermaLink="false">a8acfca5512b</guid>
-<pubDate>Fri, 18 Dec 2026 05:18:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces have attacked Dnipro, damaging an administrative building and a church and injuring at least three people. · Dnipro</description>
-</item>
-
-<item>
-<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городе Таганроге и 3 районах области: Матвеево-Курганском, Неклиновском, Мясниковском.</title>
-<link>https://t.me/Yuri_Slusar/8264</link>
-<guid isPermaLink="false">e5b1696d9e92</guid>
-<pubDate>Fri, 18 Dec 2026 03:52:07 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Media] Ukraine targets Crimean Bridge, halting railway traffic for several hours</title>
-<link>https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/</link>
-<guid isPermaLink="false">515d01d60a8e</guid>
-<pubDate>Fri, 18 Dec 2026 02:01:12 +0000</pubDate>
-<category>Logistics and supply</category>
-<description>The Kyiv Independent · At least five hours passed between the local authorities&#39; initial announcement of the traffic suspension and the announcement that it had resumed. · Crimea</description>
-</item>
-
-<item>
-<title>[Media] Seized cryptocurrency sold in Ukraine for first time</title>
-<link>https://www.ukrinform.net/rubric-economy/4196331-seized-cryptocurrency-sold-in-ukraine-for-first-time.html</link>
-<guid isPermaLink="false">9456aabcd469</guid>
-<pubDate>Fri, 18 Dec 2026 01:41:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · Ukraine&#39;s Asset Recovery and Management Agency (ARMA) has, for the first time, arranged the sale of seized virtual assets in the country.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Аннексированный Крым несколько часов находится под атакой.</title>
-<link>https://t.me/astrapress/134228</link>
-<guid isPermaLink="false">70e1005fda09</guid>
-<pubDate>Fri, 18 Dec 2026 01:18:24 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea, Kherson, Krasnodar krai</description>
-</item>
-
-<item>
-<title>[Media] Partisans identify site of Russian mobile air defense fire group near Sevastopol</title>
-<link>https://www.ukrinform.net/rubric-ato/4196313-partisans-identify-site-of-russian-mobile-air-defense-fire-group-near-sevastopol.html</link>
-<guid isPermaLink="false">29271ae15dac</guid>
-<pubDate>Fri, 18 Dec 2026 00:34:00 +0000</pubDate>
-<category>Naval</category>
-<description>Ukrinform · Partisans have identified a site used by a Russian mobile air defense fire group near temporarily occupied Sevastopol. · Crimea</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
-<guid isPermaLink="false">8a10a14393c6</guid>
-<pubDate>Thu, 17 Dec 2026 23:40:12 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Ukrainian equipment losses)</description>
 </item>
 
 </channel>
