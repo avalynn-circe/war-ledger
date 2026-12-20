@@ -6,15 +6,141 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 18:30:34 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 23:38:36 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">8a10a14393c6</guid>
+<pubDate>Sun, 20 Dec 2026 23:38:33 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">aeda5ccc11e1</guid>
+<pubDate>Sun, 20 Dec 2026 23:38:33 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Partisans destroy transformer supplying electricity to Russian airborne forces base in Novorossiysk</title>
+<link>https://www.ukrinform.net/rubric-ato/4197165-partisans-destroy-transformer-supplying-electricity-to-russian-airborne-forces-base-in-novorossiysk.html</link>
+<guid isPermaLink="false">638c6dd027af</guid>
+<pubDate>Sun, 20 Dec 2026 22:23:00 +0000</pubDate>
+<category>Naval</category>
+<description>Ukrinform · Agents of the “ATESH” partisan movement carried out a sabotage operation in Novorossiysk, in the Krasnodar Krai of the Russian Federation, putting a distribution transformer out of action. · Novorossiysk, Krasnodar krai</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В результате российской атаки серьезно повреждено бывшее здание почетного консульства Болгарии в Запорожье.</title>
+<link>https://t.me/astrapress/134488</link>
+<guid isPermaLink="false">a7ff660778f5</guid>
+<pubDate>Sun, 20 Dec 2026 22:15:12 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] War update: 76 combat engagements along front line, with heaviest fighting on Kostiantynivka, Pokrovsk axes – General Staff</title>
+<link>https://www.ukrinform.net/rubric-ato/4197320-war-update-76-combat-engagements-along-front-line-with-heaviest-fighting-on-kostiantynivka-pokrovsk-axes-general-staff.html</link>
+<guid isPermaLink="false">be52cd7f4966</guid>
+<pubDate>Sun, 20 Dec 2026 20:51:57 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · A total of 76 combat engagements have been recorded along the front line, with the heaviest fighting on the Pokrovsk axis, where Russian forces have suffered 34 personnel losses, the General Staff of the Ukrainian Armed Forces reported in a Facebook post. · Kostiantynivka, Pokrovsk</description>
+</item>
+
+<item>
+<title>[Media] U.S. Congress Fails to Pass Defense Bill Providing Military Aid to Ukraine</title>
+<link>https://militarnyi.com/en/news/us-congress-fails-to-pass-defense-bill-providing-military-aid-to-ukraine/</link>
+<guid isPermaLink="false">292eb4446c7d</guid>
+<pubDate>Sun, 20 Dec 2026 20:29:36 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Militarnyi · After votes failed in both chambers of the U.S.</description>
+</item>
+
+<item>
+<title>[Media] Macron seeks to bolster military aid to Ukraine before leaving office – media</title>
+<link>https://www.ukrinform.net/rubric-polytics/4197317-macron-seeks-to-bolster-military-aid-to-ukraine-before-leaving-office-media.html</link>
+<guid isPermaLink="false">633e26e93be0</guid>
+<pubDate>Sun, 20 Dec 2026 20:25:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · French President Emmanuel Macron plans to boost military aid to Ukraine in the final months of his presidency, amid concerns within the French Foreign Ministry that his successor may take a different approach to supporting Kyiv. · Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Injury toll from Russian attacks on Zaporizhzhia rises by four</title>
+<link>https://www.ukrinform.net/rubric-ato/4197316-injury-toll-from-russian-attacks-on-zaporizhzhia-rises-by-four.html</link>
+<guid isPermaLink="false">a9d47472fb04</guid>
+<pubDate>Sun, 20 Dec 2026 20:06:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Four more people have been injured in Russian attacks on Zaporizhzhia, local authorities reported. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 76 combat clashes · 139 guided aerial bombs dropped · 5,572 kamikaze drones used · 1,449 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43243</link>
+<guid isPermaLink="false">109fb309eb42</guid>
+<pubDate>Sun, 20 Dec 2026 20:04:57 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Romania Accuses Russia of Attacking Three Merchant Vessels in the Black Sea</title>
+<link>https://militarnyi.com/en/news/romania-accuses-russia-of-attacking-three-merchant-vessels-in-the-black-sea/</link>
+<guid isPermaLink="false">8a4ebc2e6a0f</guid>
+<pubDate>Sun, 20 Dec 2026 19:28:39 +0000</pubDate>
+<category>Naval</category>
+<description>Militarnyi · Romanian specialists identified the origin of the drones that attacked the merchant vessels by analyzing their flight paths. · Black Sea</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian air defenses neutralize nearly 8,500 Russian attack drones in a week – General Staff</title>
+<link>https://www.ukrinform.net/rubric-ato/4197311-ukrainian-air-defenses-neutralize-nearly-8500-russian-attack-drones-in-a-week-general-staff.html</link>
+<guid isPermaLink="false">05e19f9a13b4</guid>
+<pubDate>Sun, 20 Dec 2026 19:25:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Ukraine’s air defense forces neutralized nearly 8,500 Russian attack drones over the past week, the General Staff of the Ukrainian Armed Forces reported.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Некоторые европейские спецслужбы начали ограничивать передачу данных США об ударах ВСУ по России, — WSJ По данным источников The Wall Street Journal в разведке стран-союзниц США, западны</title>
+<link>https://t.me/astrapress/134486</link>
+<guid isPermaLink="false">3f232f8113be</guid>
+<pubDate>Sun, 20 Dec 2026 19:11:26 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Moscow</description>
+</item>
+
+<item>
+<title>[Media] 20 Defense Forces strike railway section of Kerch Bridge, disrupt rail traffic – General Staff</title>
+<link>https://www.ukrinform.net/rubric-ato/4197310-20-defense-forces-strike-railway-section-of-kerch-bridge-disrupt-rail-traffic-general-staff.html</link>
+<guid isPermaLink="false">1a8979517050</guid>
+<pubDate>Sun, 20 Dec 2026 19:08:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Ukraine’s Defense Forces have struck the railway section of the bridge across the Kerch Strait, rendering it unfit for rail traffic, the General Staff of the Ukrainian Armed Forces has reported.</description>
+</item>
 
 <item>
 <title>[Unconfirmed] ВСУ ударили по Валуйкам Белгородской области, есть пострадавшие, — власти По словам губернатора Белгородской области Александра Шуваева, в результате атаки беспилотников ВСУ на территори</title>
 <link>https://t.me/astrapress/134485</link>
-<guid isPermaLink="false">fa20c16ffdc1</guid>
+<guid isPermaLink="false">2ebf49492a1e</guid>
 <pubDate>Sun, 20 Dec 2026 18:29:58 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
+<category>Civilian damage</category>
 <description>ASTRA · Belgorod oblast</description>
+</item>
+
+<item>
+<title>[Media] Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula</title>
+<link>https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/</link>
+<guid isPermaLink="false">bd2749adf4f0</guid>
+<pubDate>Sun, 20 Dec 2026 18:29:13 +0000</pubDate>
+<category>Infrastructure</category>
+<description>The Kyiv Independent · Key developments on Dec. · Crimea, Kyiv</description>
 </item>
 
 <item>
@@ -1230,132 +1356,6 @@
 <pubDate>Fri, 18 Dec 2026 23:44:47 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Ukrainian equipment losses)</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
-<guid isPermaLink="false">aeda5ccc11e1</guid>
-<pubDate>Fri, 18 Dec 2026 23:44:47 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Russian equipment losses)</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Очевидцы опубликовали видео с взрывом в жилом доме в Ростове-на-Дону — Мэр сообщил о наличии «последствий на земле» в результате украинской ночной атаки БЛПА.</title>
-<link>https://t.me/astrapress/134312</link>
-<guid isPermaLink="false">cc74eeff7dad</guid>
-<pubDate>Fri, 18 Dec 2026 23:34:33 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Rostov oblast</description>
-</item>
-
-<item>
-<title>[State claim] ‼️ Прямо сейчас идет отражение воздушной атаки в Ростове-на-Дону.</title>
-<link>https://t.me/Yuri_Slusar/8279</link>
-<guid isPermaLink="false">5cfb28ced95d</guid>
-<pubDate>Fri, 18 Dec 2026 22:50:29 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Ростов-на-Дону под масштабной атакой.</title>
-<link>https://t.me/astrapress/134306</link>
-<guid isPermaLink="false">0c8c5646f0c6</guid>
-<pubDate>Fri, 18 Dec 2026 22:10:44 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Media] Ukraine reportedly strikes Russia&#39;s Ilsky oil refinery</title>
-<link>https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/</link>
-<guid isPermaLink="false">ad1668ea8270</guid>
-<pubDate>Fri, 18 Dec 2026 21:05:14 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>The Kyiv Independent · Ukrainian forces struck southern Russia&#39;s Ilsky oil refinery late on Dec.</description>
-</item>
-
-<item>
-<title>[Media] Russian strike on Zhytomyr residential buildings injures four, including child</title>
-<link>https://www.ukrinform.net/rubric-ato/4196882-russian-strike-on-zhytomyr-residential-buildings-injures-four-including-child.html</link>
-<guid isPermaLink="false">e477bbf7fa84</guid>
-<pubDate>Fri, 18 Dec 2026 21:02:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces attacked residential buildings in Zhytomyr, injuring four people, including a child. · Zhytomyr</description>
-</item>
-
-<item>
-<title>[Media] The French Navy Forms Its First Squadron of Ship-Based Drones</title>
-<link>https://militarnyi.com/en/news/the-french-navy-forms-its-first-squadron-of-ship-based-drones/</link>
-<guid isPermaLink="false">66b22a5b1d32</guid>
-<pubDate>Fri, 18 Dec 2026 20:55:17 +0000</pubDate>
-<category>Naval</category>
-<description>Militarnyi · The French Navy has formed Squadron 41F, a squadron of ship-based drones.</description>
-</item>
-
-<item>
-<title>[Media] Russian attack on Dnipro damages college building, leaves one person injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4196878-russian-attack-on-dnipro-damages-college-building-leaves-one-person-injured.html</link>
-<guid isPermaLink="false">bec1feda1da4</guid>
-<pubDate>Fri, 18 Dec 2026 20:40:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces attacked Dnipro, damaging a building of the Dnipropetrovsk Professional College of Arts and Culture. · Dnipro, Dnipropetrovsk oblast</description>
-</item>
-
-<item>
-<title>[Media] Moldova To Receive Saab’s Air Defense Systems Funded by EU</title>
-<link>https://militarnyi.com/en/news/moldova-to-receive-saabs-air-defense-systems-funded-by-eu/</link>
-<guid isPermaLink="false">90a2fb0e7aa2</guid>
-<pubDate>Fri, 18 Dec 2026 20:11:17 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · Saab will supply Moldova with short-range air defense systems worth €26.5 million, funded by the European Union.</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 100 combat clashes · 158 guided aerial bombs dropped · 3,781 kamikaze drones used · 1,235 shellings</title>
-<link>https://t.me/GeneralStaffZSU/43230</link>
-<guid isPermaLink="false">6b13e8281c8b</guid>
-<pubDate>Fri, 18 Dec 2026 20:05:10 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Power outage schedules to be in effect in most Ukrainian regions on Saturday</title>
-<link>https://www.ukrinform.net/rubric-economy/4196866-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-saturday.html</link>
-<guid isPermaLink="false">14d8b9395450</guid>
-<pubDate>Fri, 18 Dec 2026 19:54:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Scheduled power outages will be in effect around the clock in most regions of Ukraine on Saturday, December 19.</description>
-</item>
-
-<item>
-<title>[Media] Brazil to Increase Gripen E Fleet to 52 Aircraft by 2036; Already Placed Order for 16 Additional Units</title>
-<link>https://militarnyi.com/en/news/brazil-to-increase-gripen-e-fleet-to-52-aircraft-by-2036-already-placed-order-for-16-additional-units/</link>
-<guid isPermaLink="false">59c638d27cb8</guid>
-<pubDate>Fri, 18 Dec 2026 19:40:08 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · Brazil has ordered 16 Gripen E fighter jets for $2.15 billion.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Краснодаре отражают атаку украинских БПЛА, сообщают местные каналы 📸 Прислать фото/видео/информацию: @helloastrabot Мы заботимся о вашей конфиденциальности и безопасности, и никогда не</title>
-<link>https://t.me/astrapress/134303</link>
-<guid isPermaLink="false">a843f98fedee</guid>
-<pubDate>Fri, 18 Dec 2026 19:34:50 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Krasnodar krai</description>
-</item>
-
-<item>
-<title>[Media] Five civilians injured as Russian forces strike Zaporizhzhia</title>
-<link>https://www.ukrinform.net/rubric-ato/4196859-five-civilians-injured-as-russian-forces-strike-zaporizhzhia.html</link>
-<guid isPermaLink="false">f51d8d082b35</guid>
-<pubDate>Fri, 18 Dec 2026 19:05:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces struck the Voznesenivskyi district of Zaporizhzhia, injuring five people. · Zaporizhzhia</description>
 </item>
 
 </channel>
