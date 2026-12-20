@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-20T05:10:53+00:00",
+ "generated_at": "2026-12-20T12:27:49+00:00",
  "events": [
   {
    "date": "2026-12-19",
@@ -1372,7 +1372,7 @@
    "actor": "Russia",
    "target": "Ukraine",
    "action": null,
-   "detail": "A Russian attack on the Vinnytsia region on December 19 injured a 44-year-old man and damaged civilian infrastructure",
+   "detail": "A Russian attack on the Vinnytsia region on December 19 injured a 44-year-old man and damaged civilian infrastructure.",
    "weapons": [],
    "counts": {},
    "breakdown": [],

@@ -6,7 +6,250 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 05:10:54 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:27:49 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">aeda5ccc11e1</guid>
+<pubDate>Sun, 20 Dec 2026 12:27:47 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Один человек погиб, четверо пострадали, 40 тысяч остаются без света в «ЛНР» в результате украинских атак, — «власти» «В Троицком муниципальном округе вражеский БПЛА атаковал легковой авт</title>
+<link>https://t.me/astrapress/134463</link>
+<guid isPermaLink="false">0075223bacfc</guid>
+<pubDate>Sun, 20 Dec 2026 12:23:01 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Luhansk oblast</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Три человека получили ранения в результате российских ударов по частному сектору в Днепровском районе Запорожья, — ОВА Среди пострадавших — 20-летний мужчина, он госпитализирован, сообщи</title>
+<link>https://t.me/astrapress/134462</link>
+<guid isPermaLink="false">88693bb1c717</guid>
+<pubDate>Sun, 20 Dec 2026 12:13:01 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Russian attack on Zaporizhzhia injures two, damages homes</title>
+<link>https://www.ukrinform.net/rubric-ato/4197231-20yearold-man-injured-in-fresh-russian-attack-on-zaporizhzhia.html</link>
+<guid isPermaLink="false">e053a40bfb05</guid>
+<pubDate>Sun, 20 Dec 2026 12:07:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A Russian attack on Zaporizhzhia injured two people, partially destroyed a private residence and damaged several neighboring buildings, local authorities said. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] C-390 Expands into East Asia: South Korea Receives Its First Transport Aircraft</title>
+<link>https://militarnyi.com/en/news/c-390-expands-into-east-asia-south-korea-receives-its-first-transport-aircraft/</link>
+<guid isPermaLink="false">491cde9e7b0b</guid>
+<pubDate>Sun, 20 Dec 2026 12:00:06 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Militarnyi · South Korea has received the first of three C-390 Millennium military transport aircraft it ordered, becoming the first East Asian country to operate this aircraft.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Появилось видео, как утверждается, удара ракетой FP-5 «Фламинго» производства украинской компании FirePoint по Крымскому мосту Кадры опубликовал украинский канал-миллионник «Николаевский</title>
+<link>https://t.me/astrapress/134459</link>
+<guid isPermaLink="false">88aa8347bbfc</guid>
+<pubDate>Sun, 20 Dec 2026 11:58:44 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea, Mykolaiv</description>
+</item>
+
+<item>
+<title>[Media] Crimean Resistance Movement Knocks Out Power to Military Infrastructure in Novorossiysk</title>
+<link>https://militarnyi.com/en/news/crimean-resistance-movement-knocks-out-power-to-military-infrastructure-in-novorossiysk/</link>
+<guid isPermaLink="false">69e99964bdfa</guid>
+<pubDate>Sun, 20 Dec 2026 11:38:18 +0000</pubDate>
+<category>Naval</category>
+<description>Militarnyi · The ATESH resistance movement carried out a sabotage operation in Novorossiysk, cutting power to a base used by Russian paratroopers fighting in the Zaporizhzhia region. · Crimea, Novorossiysk, Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Russian drone strike kills two in Zaporizhzhia</title>
+<link>https://www.ukrinform.net/rubric-ato/4197225-russian-drone-strike-kills-two-in-zaporizhzhia.html</link>
+<guid isPermaLink="false">1921186adb6e</guid>
+<pubDate>Sun, 20 Dec 2026 11:15:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A Russian drone attack on Zaporizhzhia killed two people and injured four others, local authorities reported. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks kill seven, injure at least 88 across Ukraine, with 65 wounded in Zaporizhzhia Oblast alone</title>
+<link>https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/</link>
+<guid isPermaLink="false">89dc15dfe1b7</guid>
+<pubDate>Sun, 20 Dec 2026 10:13:04 +0000</pubDate>
+<category>Civilian damage</category>
+<description>The Kyiv Independent · Ahead of the expected Christmas and New Year ceasefire, Russian attacks kill seven and injure at least 88 across Ukraine. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Russia launches 2,200 drones, 1,000 aerial bombs and 25 missiles in a week -- Zelensky</title>
+<link>https://www.ukrinform.net/rubric-ato/4197205-russia-launches-2200-drones-1000-aerial-bombs-and-25-missiles-in-a-week-zelensky.html</link>
+<guid isPermaLink="false">4c469fe564eb</guid>
+<pubDate>Sun, 20 Dec 2026 10:10:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Russian forces launched nearly 2,200 attack drones, more than 1,000 aerial bombs and 25 missiles at Ukrainian cities and communities over the past week, President Volodymyr Zelensky has said.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Средства ПВО сбили 45 украинских ракет и 1289 беспилотников за сутки, — Минобороны РФ «Средствами ПВО за сутки сбиты 45 управляемых ракет большой дальности, реактивный снаряд HIMARS и 12</title>
+<link>https://t.me/astrapress/134452</link>
+<guid isPermaLink="false">e4b67c0bdef4</guid>
+<pubDate>Sun, 20 Dec 2026 09:50:01 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea</description>
+</item>
+
+<item>
+<title>[Media] 200+ drones and missiles target Kerch bridge, rail traffic halted</title>
+<link>https://www.ukrinform.net/rubric-ato/4197195-200-drones-and-missiles-target-kerch-bridge-rail-traffic-halted.html</link>
+<guid isPermaLink="false">720b8aaf3d06</guid>
+<pubDate>Sun, 20 Dec 2026 09:41:00 +0000</pubDate>
+<category>Logistics and supply</category>
+<description>Ukrinform · Rail traffic across the Kerch Bridge has been suspended following an attack involving more than 200 drones and missiles, according to Russian-installed authorities in occupied Crimea. · Crimea</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks on ships in Romanian waters threaten European security – von der Leyen</title>
+<link>https://www.ukrinform.net/rubric-polytics/4197192-russian-attacks-on-ships-in-romanian-waters-threaten-european-security-von-der-leyen.html</link>
+<guid isPermaLink="false">e240f5dabb0a</guid>
+<pubDate>Sun, 20 Dec 2026 09:26:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · European Commission President Ursula von der Leyen has condemned Russian attacks on three merchant vessels in Romanian waters, warning that the threat to Black Sea security extends to the entire European Union. · Black Sea</description>
+</item>
+
+<item>
+<title>[Media] General Motors to Produce Tomahawk Missile Components, Enabling Annual Output of Over 1,000 Missiles</title>
+<link>https://militarnyi.com/en/news/general-motors-to-produce-tomahawk-missile-components-enabling-annual-output-of-over-1000-missiles/</link>
+<guid isPermaLink="false">3483ffc42a8f</guid>
+<pubDate>Sun, 20 Dec 2026 09:24:58 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Militarnyi · GM Defense’s subcontract is part of Raytheon’s seven-year, $22.9 billion deal with the Pentagon to increase Tomahawk production to over 1,000 missiles annually.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Два человека погибли, еще четверо пострадали, более 40 тыс.</title>
+<link>https://t.me/astrapress/134450</link>
+<guid isPermaLink="false">ca5a1b21510e</guid>
+<pubDate>Sun, 20 Dec 2026 09:04:01 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian Defense Forces Strike Crimean (Kerch) Bridge, Traffic Halted</title>
+<link>https://militarnyi.com/en/news/ukrainian-defense-forces-strike-crimean-kerch-bridge-traffic-halted/</link>
+<guid isPermaLink="false">3c493d177cb5</guid>
+<pubDate>Sun, 20 Dec 2026 09:04:01 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Militarnyi · Footage shared by monitoring channel Exilenova+ shows a fire near the Port of Kerch. · Crimea</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Специалисты Минтранса обследуют конструкции Крымского моста после атаки, движение остановлено, четыре пассажирских поезда «по направлению в Крым» задержаны «Движение поездов по Крымскому</title>
+<link>https://t.me/astrapress/134449</link>
+<guid isPermaLink="false">14d1a28ad88a</guid>
+<pubDate>Sun, 20 Dec 2026 08:54:45 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea</description>
+</item>
+
+<item>
+<title>[Media] Over 400 Russian Soldiers Killed or Missing After Returning from Captivity</title>
+<link>https://militarnyi.com/en/news/over-400-russian-soldiers-killed-or-missing-after-returning-from-captivity/</link>
+<guid isPermaLink="false">6708950ea22e</guid>
+<pubDate>Sun, 20 Dec 2026 08:47:07 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Militarnyi · Russian law does not allow soldiers released from captivity to leave the military.</description>
+</item>
+
+<item>
+<title>[Media] 89 clashes reported on front line over 24 hours, with heaviest fighting in Pokrovsk sector</title>
+<link>https://www.ukrinform.net/rubric-ato/4197162-89-clashes-reported-on-front-line-over-24-hours-with-heaviest-fighting-in-pokrovsk-sector.html</link>
+<guid isPermaLink="false">606468b33a0b</guid>
+<pubDate>Sun, 20 Dec 2026 08:28:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Over the past 24 hours, on 19 December, 89 combat engagements between the Ukrainian Defence Forces and the Russian invaders were recorded on the front line. · Pokrovsk</description>
+</item>
+
+<item>
+<title>[Media] Air defences shoot down 230 Russian drones launched against Ukraine since evening</title>
+<link>https://www.ukrinform.net/rubric-ato/4197158-air-defences-shoot-down-230-russian-drones-launched-against-ukraine-since-evening.html</link>
+<guid isPermaLink="false">55331c1ed7af</guid>
+<pubDate>Sun, 20 Dec 2026 07:58:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Air defence forces have shot down 230 drones used by Russian invaders to attack Ukraine since the evening of 19 December.</description>
+</item>
+
+<item>
+<title>[Media] Russian drone attack on Kharkiv injures 12 people</title>
+<link>https://www.ukrinform.net/rubric-ato/4197156-russian-drone-attack-on-kharkiv-injures-12-people.html</link>
+<guid isPermaLink="false">65ac24ea574e</guid>
+<pubDate>Sun, 20 Dec 2026 07:26:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · On the night of 20 December, a Russian drone struck the Osnovyanskyi district of Kharkiv – 12 people were injured, including five children. · Kharkiv</description>
+</item>
+
+<item>
+<title>[State claim] Ваша служба — надёжный щит Родины!</title>
+<link>https://t.me/avbogomaz/20011</link>
+<guid isPermaLink="false">e6f48ee3206a</guid>
+<pubDate>Sun, 20 Dec 2026 06:29:03 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Governor of Bryansk oblast · Bryansk oblast</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 488 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/70115</link>
+<guid isPermaLink="false">aba4138585ab</guid>
+<pubDate>Sun, 20 Dec 2026 06:14:48 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Архангельской, Belgorod oblast, Bryansk oblast, Voronezh oblast, Rostov oblast, Krasnodar krai, Crimea, Sea of Azov, Черного морей перехвачены, уничтожены 488 украинских беспилотных летательных аппаратов самолетного типа</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks on Zaporizhzhia kill three and injure 21</title>
+<link>https://www.ukrinform.net/rubric-ato/4197135-russian-attacks-on-zaporizhzhia-kill-three-and-injure-21.html</link>
+<guid isPermaLink="false">468ed03d4a26</guid>
+<pubDate>Sun, 20 Dec 2026 06:05:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · In the Voznesenivskyi district of Zaporizhzhia, two people were killed and the number of injured has risen to 17 as a result of a Russian attack. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 89 combat clashes · 182 guided aerial bombs dropped · 7,873 kamikaze drones used · 1,922 shellings · 20 settlements shelled</title>
+<link>https://t.me/GeneralStaffZSU/43239</link>
+<guid isPermaLink="false">03de2d0f8469</guid>
+<pubDate>Sun, 20 Dec 2026 06:03:06 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Гнилиця, Писарівка, Сінне · Sumy oblast: Нова Січ, Яструбщина, Кореньок, Юнаківка, Лужки, Пустогород, Олексіївка, Мала Корчаківка, Сопич, Тополі, Sumy oblast: населені пункти Нова Січ, Яструбщина, Кореньок, Юнаківка, Лужки, Пустогород, Олексіївка, Мала Корчаківка, Сопич, Тополі</description>
+</item>
+
+<item>
+<title>[Media] Russian strike damages fire and rescue station in Zaporizhzhia</title>
+<link>https://www.ukrinform.net/rubric-ato/4197134-russian-strike-damages-fire-and-rescue-station-in-zaporizhzhia.html</link>
+<guid isPermaLink="false">fc9c38645fdf</guid>
+<pubDate>Sun, 20 Dec 2026 05:29:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · A fire and rescue station in Zaporizhzhia has been damaged as a result of an enemy attack. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[State claim] ❗️ Сегодня ночью Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам транспортной и портовой инфраструктуры, а также морским судам, з</title>
+<link>https://t.me/mod_russia/70114</link>
+<guid isPermaLink="false">6960dfe06069</guid>
+<pubDate>Sun, 20 Dec 2026 05:12:12 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
 
 <item>
 <title>[Unconfirmed] Харьков атакован беспилотниками ВС РФ, 12 людей пострадали, — власти По сообщению мэра Харькова Игоря Терехова, среди пострадавших пятеро детей.</title>
@@ -45,9 +288,9 @@
 </item>
 
 <item>
-<title>[Media] Explosions reported near Crimean Bridge amid suspected renewed attack</title>
+<title>[Media] Rail traffic suspended on Crimean Bridge amid reports of renewed attack</title>
 <link>https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/</link>
-<guid isPermaLink="false">aceab145d466</guid>
+<guid isPermaLink="false">037e5146bf48</guid>
 <pubDate>Sun, 20 Dec 2026 00:14:35 +0000</pubDate>
 <category>Infrastructure</category>
 <description>The Kyiv Independent · Russia may be preparing to repurpose part of the bridge&#39;s railway section as a bypass for road traffic following damage sustained in November, ASTRA reported, citing satellite imagery published by an open-source intelligence channel. · Crimea</description>
@@ -122,7 +365,7 @@
 <guid isPermaLink="false">fad3867b03c2</guid>
 <pubDate>Sat, 19 Dec 2026 20:17:00 +0000</pubDate>
 <category>Civilian damage</category>
-<description>Ukrinform · A Russian attack on the Vinnytsia region on December 19 injured a 44-year-old man and damaged civilian infrastructure · Vinnytsia</description>
+<description>Ukrinform · A Russian attack on the Vinnytsia region on December 19 injured a 44-year-old man and damaged civilian infrastructure. · Vinnytsia</description>
 </item>
 
 <item>
@@ -1113,249 +1356,6 @@
 <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · Twenty-five residential buildings in Mykolaiv were damaged in a Russian attack last night, while another 24 have been left without heating. · Mykolaiv</description>
-</item>
-
-<item>
-<title>[Media] Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says</title>
-<link>https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/</link>
-<guid isPermaLink="false">c86a48508485</guid>
-<pubDate>Fri, 18 Dec 2026 12:48:52 +0000</pubDate>
-<category>Front line changes</category>
-<description>The Kyiv Independent · National Guard Commander Oleksandr Pivnenko confirmed that, as of mid-December, no Russian troops remained in the city following a clearing operation. · Dobropillia, Donetsk oblast</description>
-</item>
-
-<item>
-<title>[Media] Russian forces strike Zaporizhzhia, injuring two civilians</title>
-<link>https://www.ukrinform.net/rubric-ato/4196707-russian-forces-strike-zaporizhzhia-injuring-two-civilians.html</link>
-<guid isPermaLink="false">3ed11e88acad</guid>
-<pubDate>Fri, 18 Dec 2026 12:23:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Two civilians were injured in another Russian attack on the Dniprovskyi district of Zaporizhzhia. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Прилетевшую из Израиля в Москву психолога и фемактивистку Анну Кумец арестовали на семь суток, — «Новая-Европа» Суд назначил семь суток административного ареста Анне Кумец, гражданке Рос</title>
-<link>https://t.me/astrapress/134263</link>
-<guid isPermaLink="false">96828eb2a306</guid>
-<pubDate>Fri, 18 Dec 2026 12:15:01 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Moscow</description>
-</item>
-
-<item>
-<title>[Media] Sweden to Fund Ammunition for Ukrainian Gripen Fighter Jets</title>
-<link>https://militarnyi.com/en/news/sweden-to-fund-ammunition-for-ukrainian-gripen-fighter-jets/</link>
-<guid isPermaLink="false">f7c3a7aa4aa5</guid>
-<pubDate>Fri, 18 Dec 2026 12:03:06 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · Sweden will fund ammunition for Ukraine’s Gripen C/D fighter jets as part of a new military aid package worth approximately $70 million.</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian Strike Damages Arch of Crimean Bridge’s Railway Section</title>
-<link>https://militarnyi.com/en/news/ukrainian-strike-damages-arch-of-crimean-bridges-railway-section/</link>
-<guid isPermaLink="false">bdc14048cff6</guid>
-<pubDate>Fri, 18 Dec 2026 11:58:40 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Militarnyi · Satellite imagery shows damage to the arch of the Crimean Bridge’s railway section following the strike on December 18. · Crimea</description>
-</item>
-
-<item>
-<title>[Media] Khartiia Clears Russian Forces From Hoptivka in Kharkiv Region and Captures POWs</title>
-<link>https://militarnyi.com/en/news/khartiia-clears-russian-forces-from-hoptivka-in-kharkiv-region-and-captures-pows/</link>
-<guid isPermaLink="false">6ebd2b5239db</guid>
-<pubDate>Fri, 18 Dec 2026 11:53:30 +0000</pubDate>
-<category>Front line changes</category>
-<description>Militarnyi · The Khartiia Corps has driven Russian troops out of the border village of Hoptivka. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] U.S. Plans to Order Hundreds of Ukrainian Vampire K2 Drones After Manufacturer Wins Drone Dominance</title>
-<link>https://militarnyi.com/en/news/us-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones-after-manufacturer-wins-drone-dominance/</link>
-<guid isPermaLink="false">019b42430e47</guid>
-<pubDate>Fri, 18 Dec 2026 11:45:29 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · The Vampire K2 drone developed by Ukraine’s SkyFall has won the U.S.</description>
-</item>
-
-<item>
-<title>[Media] Countering jet-powered Shahed drones is only a matter of time, NGU Commander says</title>
-<link>https://www.ukrinform.net/rubric-ato/4196689-countering-jetpowered-shahed-drones-is-only-a-matter-of-time-ngu-commander-says.html</link>
-<guid isPermaLink="false">7fb551af438d</guid>
-<pubDate>Fri, 18 Dec 2026 11:45:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Commander of the National Guard of Ukraine, Major General Oleksandr Pivnenko, said he was not concerned about the situation at the front, but was more worried about the security of Ukrainian cities.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Два человека ранены, еще один пострадал в результате ударов ВС РФ по Запорожью, — ОВА «Два человека — мужчина и 75-летняя женщина — ранены в результате очередной атаки врага на Днепровск</title>
-<link>https://t.me/astrapress/134259</link>
-<guid isPermaLink="false">e10107d266d3</guid>
-<pubDate>Fri, 18 Dec 2026 11:32:23 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Russian occupation authorities confirm overnight attack on Kerch Bridge</title>
-<link>https://www.ukrinform.net/rubric-ato/4196678-russian-occupation-authorities-confirm-overnight-attack-on-kerch-bridge.html</link>
-<guid isPermaLink="false">dfad1094858e</guid>
-<pubDate>Fri, 18 Dec 2026 11:25:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Russian occupation authorities have confirmed an attack on the Kerch Bridge overnight on December 18, with traffic on the bridge suspended.</description>
-</item>
-
-<item>
-<title>[Media] Operation Whale: Ukrainian paratroopers explain how they liberated Krasnohirске in Zaporizhzhia region</title>
-<link>https://www.ukrinform.net/rubric-ato/4196664-operation-whale-ukrainian-paratroopers-explain-how-they-liberated-krasnohirske-in-zaporizhzhia-region.html</link>
-<guid isPermaLink="false">8954aabc8052</guid>
-<pubDate>Fri, 18 Dec 2026 10:48:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · Soldiers of the 82nd Bukovyna Separate Air Assault Brigade of the Armed Forces of Ukraine have released details of the first stage of Operation Whale in the Oleksandrivka sector and the battles to liberate the village of Krasnohirске in the Zaporizhzhia region. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Опубликованы спутниковые снимки после атаки на Крымский мост, повреждена железнодорожная арка Тг-канал «Абсолютно надійне джерело» опубликовал спутниковые снимки Крымского моста, как утв</title>
-<link>https://t.me/astrapress/134256</link>
-<guid isPermaLink="false">c13cbc8e8b07</guid>
-<pubDate>Fri, 18 Dec 2026 10:44:22 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Пострадавших в результате атаки на Крымский мост нет, движение планируется восстановить в ближайшие часы, — Минтранс «В результате ночной атаки украинских БПЛА временно приостановлено дв</title>
-<link>https://t.me/astrapress/134254</link>
-<guid isPermaLink="false">932519ff08cc</guid>
-<pubDate>Fri, 18 Dec 2026 10:39:57 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children</title>
-<link>https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/</link>
-<guid isPermaLink="false">b2df02c961f0</guid>
-<pubDate>Fri, 18 Dec 2026 10:38:54 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · The attacks in Zaporizhzhia Oblast were part of a wider overnight drone assault, with Russian forces launching 192 drones, including 131 jet-powered ones, at Ukraine overnight on Dec. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Russian Aviation Receives New Batch of Su-30SM2 Fighter Jets</title>
-<link>https://militarnyi.com/en/news/russian-aviation-receives-new-batch-of-su-30sm2-fighter-jets/</link>
-<guid isPermaLink="false">00f6c876c930</guid>
-<pubDate>Fri, 18 Dec 2026 10:35:14 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · Russian aviation has received a new batch of Su-30SM2 fighter jets to replenish their fleet following losses in the war against Ukraine.</description>
-</item>
-
-<item>
-<title>[Media] Sweden allocates nearly $68 mln in additional military aid to Ukraine</title>
-<link>https://www.ukrinform.net/rubric-polytics/4196657-sweden-allocates-nearly-68-mln-in-additional-military-aid-to-ukraine.html</link>
-<guid isPermaLink="false">94d0c7f71487</guid>
-<pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Ukrinform · The Swedish government has decided to provide Ukraine with an additional SEK 715 million (nearly $68 million) in military assistance.</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian Antonov An-124 Ruslan Delivers First Two Black Hawk Helicopters to Argentina</title>
-<link>https://militarnyi.com/en/news/ukrainian-antonov-an-124-ruslan-delivers-first-two-black-hawk-helicopters-to-argentina/</link>
-<guid isPermaLink="false">b3d5b7f8044d</guid>
-<pubDate>Fri, 18 Dec 2026 10:26:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · A Ukrainian Antonov An-124 Ruslan transport aircraft delivered the first two Sikorsky UH-60L Black Hawk helicopters to Argentina for the country’s army.</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian forces destroy rare Tor-M2DT air defense system in Russia</title>
-<link>https://www.ukrinform.net/rubric-ato/4196639-ukrainian-forces-destroy-rare-torm2dt-air-defense-system-in-russia.html</link>
-<guid isPermaLink="false">e7c5d59fb74f</guid>
-<pubDate>Fri, 18 Dec 2026 09:50:00 +0000</pubDate>
-<category>Air defence</category>
-<description>Ukrinform · Special forces of Ukraine’s Omega Special Purpose Centre, together with other Defense Forces units, have destroyed a rare Tor-M2DT “Arctic” surface-to-air missile system on Russian territory.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Губернатор Кубани уточнил количество поездов, задержанных в Тамани после атаки на Крымский мост и приостановки железнодорожного соообщения «Из-за приостановки движения поездов по Крымско</title>
-<link>https://t.me/astrapress/134248</link>
-<guid isPermaLink="false">cf1b064f84f5</guid>
-<pubDate>Fri, 18 Dec 2026 09:19:24 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks leave consumers without power in seven regions – Ukrenergo</title>
-<link>https://www.ukrinform.net/rubric-economy/4196618-russian-attacks-leave-consumers-without-power-in-seven-regions-ukrenergo.html</link>
-<guid isPermaLink="false">97361630d2b4</guid>
-<pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · As of the morning of December 18, new Russian attacks have left consumers without electricity in seven regions.</description>
-</item>
-
-<item>
-<title>[Media] Missiles and Drones Strike Railway Section of Crimean Bridge, Train Traffic Suspended</title>
-<link>https://militarnyi.com/en/news/missiles-and-drones-strike-railway-section-of-crimean-bridge-train-traffic-suspended/</link>
-<guid isPermaLink="false">adbb9d45ac9d</guid>
-<pubDate>Fri, 18 Dec 2026 08:53:22 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Militarnyi · On the night of December 17–18, drones and missiles attacked the railway section of the Crimean Bridge. · Crimea, Dnipro</description>
-</item>
-
-<item>
-<title>[Media] Russian invaders attack Mykolaiv with drones, leaving residential buildings without heating</title>
-<link>https://www.ukrinform.net/rubric-ato/4196608-russian-invaders-attack-mykolaiv-with-drones-leaving-residential-buildings-without-heating.html</link>
-<guid isPermaLink="false">833ef446ac64</guid>
-<pubDate>Fri, 18 Dec 2026 08:41:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Russian invaders attacked Mykolaiv with drones yesterday evening and overnight, leaving a number of residential buildings without heating. · Mykolaiv</description>
-</item>
-
-<item>
-<title>[Media] Drones Attack Air Base in Lipetsk: Explosions Heard 5 km Away</title>
-<link>https://militarnyi.com/en/news/drones-attack-air-base-in-lipetsk-explosions-heard-5-km-away/</link>
-<guid isPermaLink="false">eeed24509c4b</guid>
-<pubDate>Fri, 18 Dec 2026 08:39:48 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Militarnyi · Ukrainian strike drones attacked a Russian military air base in Lipetsk. · Lipetsk oblast</description>
-</item>
-
-<item>
-<title>[Media] One killed, two injured in Russian attacks on Kharkiv region over past day</title>
-<link>https://www.ukrinform.net/rubric-ato/4196599-one-killed-two-injured-in-russian-attacks-on-kharkiv-region-over-past-day.html</link>
-<guid isPermaLink="false">c4234db0818f</guid>
-<pubDate>Fri, 18 Dec 2026 08:25:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Kharkiv and eight other settlements in the Kharkiv region came under Russian attack over the past 24 hours, leaving one person dead and two injured. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] «Власти» аннексированного Крыма подтвердили атаку на Крымский мост и остановку движения транспорта «Противник вновь атаковал Крымский мост.</title>
-<link>https://t.me/astrapress/134245</link>
-<guid isPermaLink="false">52759925c967</guid>
-<pubDate>Fri, 18 Dec 2026 08:17:55 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea</description>
-</item>
-
-<item>
-<title>[Media] Russian attack damages industrial facility, buildings in Zhytomyr region</title>
-<link>https://www.ukrinform.net/rubric-ato/4196591-russian-attack-damages-industrial-facility-buildings-in-zhytomyr-region.html</link>
-<guid isPermaLink="false">cfc691e8fc54</guid>
-<pubDate>Fri, 18 Dec 2026 08:04:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Russian forces have attacked civilian infrastructure in the Zhytomyr district, damaging an industrial facility and residential buildings. · Zhytomyr</description>
-</item>
-
-<item>
-<title>[Media] Russian forces attack civilian infrastructure in Sumy overnight, fire breaks out</title>
-<link>https://www.ukrinform.net/rubric-ato/4196584-russian-forces-attack-civilian-infrastructure-in-sumy-overnight-fire-breaks-out.html</link>
-<guid isPermaLink="false">6e11209a37b5</guid>
-<pubDate>Fri, 18 Dec 2026 07:45:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · A Russian drone struck civilian infrastructure in Sumy overnight on December 18, causing a fire. · Sumy</description>
 </item>
 
 </channel>
