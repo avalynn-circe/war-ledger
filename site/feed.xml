@@ -6,7 +6,61 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 23:07:17 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:10:54 +0000</lastBuildDate>
+
+<item>
+<title>[Unconfirmed] Харьков атакован беспилотниками ВС РФ, 12 людей пострадали, — власти По сообщению мэра Харькова Игоря Терехова, среди пострадавших пятеро детей.</title>
+<link>https://t.me/astrapress/134429</link>
+<guid isPermaLink="false">c736a761c54f</guid>
+<pubDate>Sun, 20 Dec 2026 04:55:09 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Kharkiv</description>
+</item>
+
+<item>
+<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 20 БПЛА уничтожены в городе Донецке Ростовской области и 3 районах области: Чертковском, Шолоховском, Миллеров</title>
+<link>https://t.me/Yuri_Slusar/8286</link>
+<guid isPermaLink="false">5b6801876276</guid>
+<pubDate>Sun, 20 Dec 2026 04:19:54 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Costa condemns Russian attacks on vessels in Romanian waters</title>
+<link>https://www.ukrinform.net/rubric-polytics/4197090-costa-condemns-russian-attacks-on-vessels-in-romanian-waters.html</link>
+<guid isPermaLink="false">ea02f5c28de0</guid>
+<pubDate>Sun, 20 Dec 2026 02:31:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · The President of the European Council, António Costa, has strongly condemned the attacks by Russian drones on commercial vessels in Romanian territorial waters.</description>
+</item>
+
+<item>
+<title>[Media] Russian airstrikes kill 3, injure 20 in Zaporizhzhia</title>
+<link>https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/</link>
+<guid isPermaLink="false">b4b1d9b02fa3</guid>
+<pubDate>Sun, 20 Dec 2026 01:53:14 +0000</pubDate>
+<category>Civilian damage</category>
+<description>The Kyiv Independent · Blast waves and debris damaged residential buildings while eight cars caught fire at two separate locations, the State Emergency Service said. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Explosions reported near Crimean Bridge amid suspected renewed attack</title>
+<link>https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/</link>
+<guid isPermaLink="false">aceab145d466</guid>
+<pubDate>Sun, 20 Dec 2026 00:14:35 +0000</pubDate>
+<category>Infrastructure</category>
+<description>The Kyiv Independent · Russia may be preparing to repurpose part of the bridge&#39;s railway section as a bypass for road traffic following damage sustained in November, ASTRA reported, citing satellite imagery published by an open-source intelligence channel. · Crimea</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Железнодорожную часть Крымского моста могут пустить для движения авто в объезд разрушенного в ноябре пролета Согласно спутниковым снимкам, которые публикует OSINT-канал «Совершенно надеж</title>
+<link>https://t.me/astrapress/134414</link>
+<guid isPermaLink="false">80ef87be099d</guid>
+<pubDate>Sat, 19 Dec 2026 23:10:01 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1302,60 +1356,6 @@
 <pubDate>Fri, 18 Dec 2026 07:45:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · A Russian drone struck civilian infrastructure in Sumy overnight on December 18, causing a fire. · Sumy</description>
-</item>
-
-<item>
-<title>[Media] War update: 113 clashes on front lines over past day, Pokrovsk sector hottest</title>
-<link>https://www.ukrinform.net/rubric-ato/4196579-war-update-113-clashes-on-front-lines-over-past-day-pokrovsk-sector-hottest.html</link>
-<guid isPermaLink="false">a4a9da3f8fce</guid>
-<pubDate>Fri, 18 Dec 2026 07:27:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · A total of 113 combat engagements took place between Ukraine&#39;s Defense Forces and Russian troops over the past 24 hours, with the enemy most active in the Pokrovsk sector. · Pokrovsk</description>
-</item>
-
-<item>
-<title>[Media] General Staff: Russia has lost 1,693,039 troops in Ukraine since Feb. 24, 2022</title>
-<link>https://kyivindependent.com/general-staff-russia-has-lost-1-693-039-troops-in-ukraine-since-feb-24-2022/</link>
-<guid isPermaLink="false">6c62d84d34d3</guid>
-<pubDate>Fri, 18 Dec 2026 07:15:39 +0000</pubDate>
-<category>Claimed losses</category>
-<description>The Kyiv Independent · The number includes 1,526 casualties that Russian forces suffered over the past day.</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 113 combat clashes · 196 guided aerial bombs dropped · 7,499 kamikaze drones used · 1,704 shellings · 28 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43225</link>
-<guid isPermaLink="false">57f8bebeb9ca</guid>
-<pubDate>Fri, 18 Dec 2026 06:43:17 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Вільшанка, Хотінь · Sumy oblast: Кореньок, Товстодубове, Олексіївка, Бачівськ, Сопич, Яструбщина, Макіївка, Кіндратівка, Юнаківка, Нескучне, Дорошівка, Кучерівка, Гірки, Уланове, Потапівка, Нова Січ, Рожковичі, Мар’їне, Гаврилова Слобода, Отруба, Храпівщина, Писарівка, Ходине, Вовківка, Малушине, Хотінь, Волфине, Chernihiv oblast: Гута-Студенецька</description>
-</item>
-
-<item>
-<title>[Media] Air defenses down 153 of 192 Russian drones launched against Ukraine  overnight</title>
-<link>https://www.ukrinform.net/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html</link>
-<guid isPermaLink="false">7ce0a042fb5a</guid>
-<pubDate>Fri, 18 Dec 2026 06:40:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine&#39;s air defense forces neutralized 153 drones launched by Russian forces against Ukraine overnight on December 18.</description>
-</item>
-
-<item>
-<title>[State claim] ❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по объектам транспортной и энергетической инфраструктуры Украины, </title>
-<link>https://t.me/mod_russia/70047</link>
-<guid isPermaLink="false">dd627631e24c</guid>
-<pubDate>Fri, 18 Dec 2026 06:06:49 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[Media] Russia loses 1,526 troops in war against Ukraine over past day</title>
-<link>https://www.ukrinform.net/rubric-ato/4196552-russia-loses-1526-troops-in-war-against-ukraine-over-past-day.html</link>
-<guid isPermaLink="false">7dc0f6b9f557</guid>
-<pubDate>Fri, 18 Dec 2026 06:05:00 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Ukrinform · Russian forces suffered approximately 1,693,039 casualties in Ukraine from February 24, 2022, to December 18, 2026, including 1,526 troops killed or wounded in action over the past 24 hours.</description>
 </item>
 
 </channel>

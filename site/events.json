@@ -1,9 +1,37 @@
 {
- "generated_at": "2026-12-19 23:07",
+ "generated_at": "2026-12-20 05:10",
  "days": [
   {
    "date": "2026-12-20",
    "events": [
+    {
+     "date": "2026-12-20",
+     "category": "air_attack",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-polytics/4197090-costa-condemns-russian-attacks-on-vessels-in-romanian-waters.html",
+     "quote": "Costa condemns Russian attacks on vessels in Romanian waters",
+     "time": "04:31",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "The President of the European Council, António Costa, has strongly condemned the attacks by Russian drones on commercial vessels in Romanian territorial waters.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-20T02:31:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "ea02f5c28de0"
+    },
     {
      "date": "2026-12-20",
      "category": "civilian_damage",
@@ -36,6 +64,98 @@
     },
     {
      "date": "2026-12-20",
+     "category": "civilian_damage",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/",
+     "quote": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
+     "time": "03:53",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Blast waves and debris damaged residential buildings while eight cars caught fire at two separate locations, the State Emergency Service said.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-20T01:53:14+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b4b1d9b02fa3"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "civilian_damage",
+     "source_id": "gov_rostov",
+     "source_name": "Governor of Rostov oblast",
+     "source_side": "ru_official",
+     "source_url": "https://t.me/Yuri_Slusar/8286",
+     "quote": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 20 БПЛА уничтожены в городе Донецке Ростовской области и 3 районах области: Чертковском, Шолоховском, Миллеровском.",
+     "time": "06:19",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "attack on the region, as reported by the governor",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "uav_shot_down": 20
+     },
+     "breakdown": [],
+     "locations": [
+      "Rostov oblast"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-20T04:19:54+00:00",
+     "source_tier": "state",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "5b6801876276"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134429",
+     "quote": "Харьков атакован беспилотниками ВС РФ, 12 людей пострадали, — власти По сообщению мэра Харькова Игоря Терехова, среди пострадавших пятеро детей.",
+     "time": "06:55",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kharkiv"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-20T04:55:09+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "c736a761c54f"
+    },
+    {
+     "date": "2026-12-20",
      "category": "strikes_in_russia",
      "source_id": "astra",
      "source_name": "ASTRA",
@@ -55,7 +175,12 @@
      ],
      "lang": "ru",
      "extraction": "rules",
-     "also_reported_by": [],
+     "also_reported_by": [
+      {
+       "name": "ASTRA",
+       "url": "https://t.me/astrapress/134425"
+      }
+     ],
      "published": "2026-12-19T22:13:44+00:00",
      "source_tier": "unconfirmed",
      "corrected": null,
@@ -63,6 +188,36 @@
      "detail_en": null,
      "locations_en": null,
      "id": "b1a42cafc04f"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "strikes_in_russia",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134414",
+     "quote": "Железнодорожную часть Крымского моста могут пустить для движения авто в объезд разрушенного в ноябре пролета Согласно спутниковым снимкам, которые публикует OSINT-канал «Совершенно надежный источник», на фото видны повреждения от атак 17 ноября и 18 декабря.",
+     "time": "01:10",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Crimea"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-19T23:10:01+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "80ef87be099d"
     },
     {
      "date": "2026-12-20",
@@ -182,7 +337,12 @@
      "locations": [],
      "lang": "en",
      "extraction": "structured",
-     "also_reported_by": [],
+     "also_reported_by": [
+      {
+       "name": "Oryx (Ukrainian equipment losses)",
+       "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html"
+      }
+     ],
      "published": "2026-12-19T23:07:14.255015+00:00",
      "source_tier": "osint",
      "corrected": null,
@@ -218,6 +378,36 @@
      "detail_en": null,
      "locations_en": null,
      "id": "47a25c13264f"
+    },
+    {
+     "date": "2026-12-20",
+     "category": "infrastructure",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+     "quote": "Explosions reported near Crimean Bridge amid suspected renewed attack",
+     "time": "02:14",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": null,
+     "detail": "Russia may be preparing to repurpose part of the bridge's railway section as a bypass for road traffic following damage sustained in November, ASTRA reported, citing satellite imagery published by an open-source intelligence channel.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Crimea"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-20T00:14:35+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "aceab145d466"
     }
    ]
   },
