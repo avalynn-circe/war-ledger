@@ -6,7 +6,88 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 23:38:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 05:48:14 +0000</lastBuildDate>
+
+<item>
+<title>[Media] Russia’s war casualty toll in Ukraine up by 1,950 over past day</title>
+<link>https://www.ukrinform.net/rubric-ato/4197338-russias-war-casualty-toll-in-ukraine-up-by-1950-over-past-day.html</link>
+<guid isPermaLink="false">24771445dd23</guid>
+<pubDate>Mon, 21 Dec 2026 05:42:00 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Ukrinform · Russian forces have suffered total combat losses of approximately 1,698,574 personnel in Ukraine since the start of the full-scale invasion on February 24, 2022, including 1,950 over the past day, from February 24, 2022, to December 21, 2026.</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 126 launched · 101 intercepted · 10 impact locations</title>
+<link>https://t.me/kpszsu/106752</link>
+<guid isPermaLink="false">7c05d18c1be6</guid>
+<pubDate>Mon, 21 Dec 2026 05:30:41 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Air Force of Ukraine · Oryol, Millerovo, Hvardiiske (Crimea)</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 164 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/70143</link>
+<guid isPermaLink="false">29977db71d95</guid>
+<pubDate>Mon, 21 Dec 2026 05:24:41 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Voronezh oblast, Rostov oblast, Krasnodar krai, Adygea, Республики Северная Осетия-Алания, Crimea, Stavropol krai, Sea of Azov</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Краснодаре власти разрешили детям не идти в школу из-за угрозы БПЛА Администрация Краснодара в связи с сохранением угрозы применения беспилотников рекомендовала родителям оставить дете</title>
+<link>https://t.me/astrapress/134497</link>
+<guid isPermaLink="false">dad55e139a50</guid>
+<pubDate>Mon, 21 Dec 2026 05:23:42 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Krasnodar krai</description>
+</item>
+
+<item>
+<title>[State claim] ❗️ Сегодня ночью Вооруженными Силами Российской Федерации продолжено нанесение ударов беспилотными летательными аппаратами по объектам транспортной и портовой инфраструктуры, а также мор</title>
+<link>https://t.me/mod_russia/70142</link>
+<guid isPermaLink="false">e82b51dbe82a</guid>
+<pubDate>Mon, 21 Dec 2026 05:17:03 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
+
+<item>
+<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городах Ростове-на-Дону и Батайске, а также в Мясниковском и Зерноградском районах области.</title>
+<link>https://t.me/Yuri_Slusar/8293</link>
+<guid isPermaLink="false">9cfe6d5f9f17</guid>
+<pubDate>Mon, 21 Dec 2026 04:10:39 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Промзона Невинномысска в Ставропольском крае под атакой БПЛА, — губернатор «В окрестностях Невинномысска работает ПВО — отражают налет вражеских БПЛА, направленный в сторону промзоны гор</title>
+<link>https://t.me/astrapress/134494</link>
+<guid isPermaLink="false">c0a974dfa070</guid>
+<pubDate>Mon, 21 Dec 2026 02:31:52 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Stavropol krai</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Россия пожаловалась на Румынию в ООН, заявив, что Бухарест «больше не может ссылаться на нейтралитет» из-за поддержки Украины Румыния и президент Никушор Дан упоминаются в документе, нап</title>
+<link>https://t.me/astrapress/134493</link>
+<guid isPermaLink="false">f3712081ddd9</guid>
+<pubDate>Mon, 21 Dec 2026 01:44:32 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Moscow, Black Sea, Crimea</description>
+</item>
+
+<item>
+<title>[Media] Latvia returns to Ukraine historical documents seized by Nazis during World War II</title>
+<link>https://www.ukrinform.net/rubric-society/4197227-latvia-returns-to-ukraine-historical-documents-seized-by-nazis-during-world-war-ii.html</link>
+<guid isPermaLink="false">c8515b2727b4</guid>
+<pubDate>Mon, 21 Dec 2026 00:29:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Historical documents taken from Ukraine by the Nazis during World War II have been returned to the country after being discovered in the collections of the National Archives of Latvia.</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1275,87 +1356,6 @@
 <pubDate>Sat, 19 Dec 2026 04:59:46 +0000</pubDate>
 <category>Civilian damage</category>
 <description>ASTRA · Rostov oblast, Donetsk oblast, Tatarstan</description>
-</item>
-
-<item>
-<title>[State claim] В дополнение к ранее опубликованной информации.</title>
-<link>https://t.me/Yuri_Slusar/8280</link>
-<guid isPermaLink="false">2b3d7b9b158f</guid>
-<pubDate>Sat, 19 Dec 2026 04:29:51 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Харькове 2 человека пострадали в результате российских ночных ударов БПЛА, среди пострадавших 12-летний ребенок, — ОВА «Враг атаковал Харьков четырьмя БПЛА.</title>
-<link>https://t.me/astrapress/134323</link>
-<guid isPermaLink="false">3f526e4f8f2d</guid>
-<pubDate>Sat, 19 Dec 2026 02:46:02 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kharkiv, Kyiv</description>
-</item>
-
-<item>
-<title>[Media] UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say</title>
-<link>https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/</link>
-<guid isPermaLink="false">7c4898d0f0b5</guid>
-<pubDate>Sat, 19 Dec 2026 02:21:24 +0000</pubDate>
-<category>Front line changes</category>
-<description>The Kyiv Independent · Three diplomats, speaking on the condition of anonymity, told reporters in New York that Catherine Pollard, who currently serves as undersecretary-general for management strategy, policy and compliance, will be considered for appointment as caretaker at a Security Council meeting on Monday.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Запорожье один человек погиб и четыре пострадали от российской ночной атаки.</title>
-<link>https://t.me/astrapress/134320</link>
-<guid isPermaLink="false">d68ee338c851</guid>
-<pubDate>Sat, 19 Dec 2026 01:14:49 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child</title>
-<link>https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/</link>
-<guid isPermaLink="false">b19583e3b39a</guid>
-<pubDate>Sat, 19 Dec 2026 01:00:38 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · A 44-year-old man was killed, Zaporizhzhia Oblast Governor Mykhailo Semikin said, adding that a 5-year-old girl, a 58-year-old man, and a 60-year-old woman were injured in the Russian attack. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] 1 человек ранен в Ростове-на-Дону в результате падения обломков БПЛА, 350 жильцов поврежденного дома эвакуированы.</title>
-<link>https://t.me/astrapress/134316</link>
-<guid isPermaLink="false">901393e6cd0d</guid>
-<pubDate>Sat, 19 Dec 2026 00:54:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Многоквартирный дом поврежден в Ростове-на-Дону в результате украинской ночной атаки, — OSINT-анализ ASTRA В ночь на 19 декабря очевидцы из Ростова-на-Дону сообщали о масштабной атаке, п</title>
-<link>https://t.me/astrapress/134315</link>
-<guid isPermaLink="false">abce54d3421b</guid>
-<pubDate>Sat, 19 Dec 2026 00:29:20 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Media] Drones strike 3 ships off Romania&#39;s Black Sea coast</title>
-<link>https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/</link>
-<guid isPermaLink="false">25686776d0ad</guid>
-<pubDate>Sat, 19 Dec 2026 00:18:07 +0000</pubDate>
-<category>Naval</category>
-<description>The Kyiv Independent · &#34;This is yet another irresponsible escalation. · Black Sea</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
-<guid isPermaLink="false">8a10a14393c6</guid>
-<pubDate>Fri, 18 Dec 2026 23:44:47 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Ukrainian equipment losses)</description>
 </item>
 
 </channel>
