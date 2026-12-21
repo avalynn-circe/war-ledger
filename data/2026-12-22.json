@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-21T23:05:02+00:00",
+ "events": [
+  {
+   "date": "2026-12-22",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/134564",
+   "quote": "Власти Запорожья не исключают сценарий, при котором город будет функционировать в режиме двух отдельных берегов из-за постоянных атак на мосты «Мы можем оказаться тогда, когда мосты будут работать в режиме только пешеходного сообщения.",
+   "time": "00:09",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [
+    {
+     "name": "Shahed/Geran-2 strike UAV"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Zaporizhzhia"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-21T22:09:46+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "3c8fa5c5886e"
+  }
+ ]
+}
