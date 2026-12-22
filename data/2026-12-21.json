@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-22T06:48:57+00:00",
+ "generated_at": "2026-12-22T15:55:51+00:00",
  "events": [
   {
    "date": "2026-12-21",
@@ -661,12 +661,12 @@
    "source_name": "The Kyiv Independent",
    "source_side": "media",
    "source_url": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
-   "quote": "Russian daytime strike in Vinnytsia Oblast kills 16-year-old boy, injures 18",
+   "quote": "Russian daytime strike in Vinnytsia Oblast kills 15-year-old boy, injures 19",
    "time": "17:54",
    "actor": "Russia",
    "target": "Ukraine",
    "action": null,
-   "detail": "The 18 injured victims include three children, who have all been hospitalized following a Russian strike on the center of Zhmerynka.",
+   "detail": "The 19 injured victims include three children, who have all been hospitalized following a Russian strike on the center of Zhmerynka.",
    "weapons": [],
    "counts": {},
    "breakdown": [],
@@ -682,7 +682,7 @@
    "quote_en": null,
    "detail_en": null,
    "locations_en": null,
-   "id": "d7b2b00e4f26"
+   "id": "92f6133fbd08"
   },
   {
    "date": "2026-12-21",
