@@ -6,7 +6,97 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 23:05:03 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:48:58 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">84dd8bef7310</guid>
+<pubDate>Tue, 22 Dec 2026 06:48:47 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Russian mass attack on Zaporizhzhia injures 25 people</title>
+<link>https://www.ukrinform.net/rubric-ato/4197679-russian-mass-attack-on-zaporizhzhia-injures-25-people.html</link>
+<guid isPermaLink="false">b7d27e6e7110</guid>
+<pubDate>Tue, 22 Dec 2026 06:35:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · In Zaporizhzhia, 25 people were injured as a result of a massive Russian attack; fires broke out in the city, and buildings and cars were damaged. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В оккупированном Геническе ВСУ ударили по мосту, обеспечивающему альтернативный выход с материка в Крым, — Сальдо Назначенный Россией «глава» оккупированной части Херсонской области Влад</title>
+<link>https://t.me/astrapress/134570</link>
+<guid isPermaLink="false">0ac463586b4c</guid>
+<pubDate>Tue, 22 Dec 2026 06:32:38 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea, Kherson, Krasnodar krai</description>
+</item>
+
+<item>
+<title>[Media] General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022</title>
+<link>https://kyivindependent.com/general-staff-russia-has-lost-1-700-473-troops-in-ukraine-since-feb-24-2022/</link>
+<guid isPermaLink="false">2599c2575d30</guid>
+<pubDate>Tue, 22 Dec 2026 06:13:44 +0000</pubDate>
+<category>Claimed losses</category>
+<description>The Kyiv Independent · The number includes 1,899 casualties that Russian forces suffered over the past day.</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 154 launched · 114 intercepted · 19 impact locations</title>
+<link>https://t.me/kpszsu/106931</link>
+<guid isPermaLink="false">5b2af240db29</guid>
+<pubDate>Tue, 22 Dec 2026 05:59:44 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Air Force of Ukraine · Oryol, Millerovo, Shatalovo, Bryansk, Hvardiiske (Crimea)</description>
+</item>
+
+<item>
+<title>[Media] Zelensky says Russian strikes have damaged more than half of high-rise buildings in Zaporizhzhia</title>
+<link>https://www.ukrinform.net/rubric-ato/4197678-zelensky-says-russian-strikes-have-damaged-more-than-half-of-highrise-buildings-in-zaporizhzhia.html</link>
+<guid isPermaLink="false">cda89e1e98c4</guid>
+<pubDate>Tue, 22 Dec 2026 05:36:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · In Zaporizhzhia, more than half of the blocks of flats have been damaged by Russian strikes. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 73 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/70182</link>
+<guid isPermaLink="false">4876f055782e</guid>
+<pubDate>Tue, 22 Dec 2026 05:27:25 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Bryansk oblast, Kursk oblast, Smolensk oblast, Krasnodar krai, Crimea, Sea of Azov</description>
+</item>
+
+<item>
+<title>[State claim] ❗️ Сегодня ночью Вооруженными Силами Российской Федерации продолжено нанесение ударов беспилотными летательными аппаратами по объектам энергетики, транспортной и портовой инфраструктуры,</title>
+<link>https://t.me/mod_russia/70181</link>
+<guid isPermaLink="false">2ed8b60cc97d</guid>
+<pubDate>Tue, 22 Dec 2026 05:00:26 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
+
+<item>
+<title>[Media] Fire Point reveals preparations behind strike on Kerch Bridge</title>
+<link>https://www.ukrinform.net/rubric-ato/4197588-fire-point-reveals-preparations-behind-strike-on-kerch-bridge.html</link>
+<guid isPermaLink="false">6ac8eb5bdcca</guid>
+<pubDate>Tue, 22 Dec 2026 02:40:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Fire Point has released a documentary shedding light on the research and engineering efforts behind the Ukrainian Defense Forces’ operation targeting the Kerch Bridge.</description>
+</item>
+
+<item>
+<title>[Media] Germany to acquire 50% stake in Leopard tank maker KNDS</title>
+<link>https://www.ukrinform.net/rubric-economy/4197368-germany-to-acquire-50-stake-in-leopard-tank-maker-knds.html</link>
+<guid isPermaLink="false">b3562564394d</guid>
+<pubDate>Mon, 21 Dec 2026 23:32:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · The German federal government has signed a purchase agreement to acquire a 50% stake in KNDS, the German-French defense group known for manufacturing Leopard 2 main battle tanks and other military equipment.</description>
+</item>
 
 <item>
 <title>[Unconfirmed] Власти Запорожья не исключают сценарий, при котором город будет функционировать в режиме двух отдельных берегов из-за постоянных атак на мосты «Мы можем оказаться тогда, когда мосты буду</title>
@@ -1266,96 +1356,6 @@
 <pubDate>Sun, 20 Dec 2026 00:14:35 +0000</pubDate>
 <category>Infrastructure</category>
 <description>The Kyiv Independent · Ukraine says Flamingo missiles struck the Crimean Bridge&#39;s railway arch, putting the rail link to occupied Crimea out of action. · Crimea</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Железнодорожную часть Крымского моста могут пустить для движения авто в объезд разрушенного в ноябре пролета Согласно спутниковым снимкам, которые публикует OSINT-канал «Совершенно надеж</title>
-<link>https://t.me/astrapress/134414</link>
-<guid isPermaLink="false">80ef87be099d</guid>
-<pubDate>Sat, 19 Dec 2026 23:10:01 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
-<guid isPermaLink="false">8a10a14393c6</guid>
-<pubDate>Sat, 19 Dec 2026 23:07:14 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Ukrainian equipment losses)</description>
-</item>
-
-<item>
-<title>[Unconfirmed] 3 человека пострадали в результате удара по многоквартирному дому в Запорожье, — ОВА Удар был нанесен днем, сообщили в областной военной администрации.</title>
-<link>https://t.me/astrapress/134404</link>
-<guid isPermaLink="false">b75af7103fa9</guid>
-<pubDate>Sat, 19 Dec 2026 22:36:29 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Russia attacks Naftogaz facilities eight times in one week</title>
-<link>https://www.ukrinform.net/rubric-economy/4197040-russia-attacks-naftogaz-facilities-eight-times-in-one-week.html</link>
-<guid isPermaLink="false">47a25c13264f</guid>
-<pubDate>Sat, 19 Dec 2026 22:24:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Russian forces attacked Naftogaz Group facilities every day over the past week, with eight strikes reported over five days.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Крымский мост, предположительно, снова под атакой.</title>
-<link>https://t.me/astrapress/134402</link>
-<guid isPermaLink="false">b1a42cafc04f</guid>
-<pubDate>Sat, 19 Dec 2026 22:13:44 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea</description>
-</item>
-
-<item>
-<title>[Media] War update: 85 clashes along front line, with heaviest fighting on Pokrovsk, Kostiantynivka axes</title>
-<link>https://www.ukrinform.net/rubric-ato/4197126-war-update-85-clashes-along-front-line-with-heaviest-fighting-on-pokrovsk-kostiantynivka-axes.html</link>
-<guid isPermaLink="false">6afac961ee7b</guid>
-<pubDate>Sat, 19 Dec 2026 20:39:56 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · Ukrainian and Russian forces engaged in 85 combat clashes along the front line on December 19, with the heaviest fighting reported on the Pokrovsk and Kostiantynivka axes, each recording seven engagements. · Pokrovsk, Kostiantynivka</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
-<link>https://t.me/DeepStateUA/24277</link>
-<guid isPermaLink="false">e876a7d83287</guid>
-<pubDate>Sat, 19 Dec 2026 20:23:35 +0000</pubDate>
-<category>Front line changes</category>
-<description>DeepState · Добропілля</description>
-</item>
-
-<item>
-<title>[Media] Russian attack injures one, damages infrastructure in Vinnytsia region</title>
-<link>https://www.ukrinform.net/rubric-ato/4197122-russian-attack-injures-one-damages-infrastructure-in-vinnytsia-region.html</link>
-<guid isPermaLink="false">fad3867b03c2</guid>
-<pubDate>Sat, 19 Dec 2026 20:17:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · A Russian attack on the Vinnytsia region on December 19 injured a 44-year-old man and damaged civilian infrastructure. · Vinnytsia</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 85 combat clashes · 138 guided aerial bombs dropped · 5,391 kamikaze drones used · 1,533 shellings</title>
-<link>https://t.me/GeneralStaffZSU/43237</link>
-<guid isPermaLink="false">2d0384cd511f</guid>
-<pubDate>Sat, 19 Dec 2026 20:01:30 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks on Zaporizhzhia kill two, injure eight</title>
-<link>https://www.ukrinform.net/rubric-ato/4197115-russian-attack-on-zaporizhzhia-kills-one-injures-four.html</link>
-<guid isPermaLink="false">fea59db5b74a</guid>
-<pubDate>Sat, 19 Dec 2026 19:15:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Two people were killed and eight injured in Russian attacks on Zaporizhzhia, local authorities said. · Zaporizhzhia</description>
 </item>
 
 </channel>

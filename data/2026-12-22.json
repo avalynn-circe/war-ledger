@@ -1,7 +1,111 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-21T23:05:02+00:00",
+ "generated_at": "2026-12-22T06:48:57+00:00",
  "events": [
+  {
+   "date": "2026-12-22",
+   "category": "air_attack",
+   "source_id": "kpszsu",
+   "source_name": "Air Force of Ukraine",
+   "source_side": "ua_official",
+   "source_url": "https://t.me/kpszsu/106931",
+   "quote": "⚡️ ЗБИТО/ПОДАВЛЕНО 114 ВОРОЖИХ БпЛА ➖➖➖➖➖➖➖➖➖➖ У ніч на 22 грудня (з 18:00 21 грудня) противник атакував 154 ударними БпЛА типу Shahed (112 із них — реактивні), «Гербера» та дронами-імітаторами типу «Пародія» з напрямків: Орел, Міллерово, Шаталово, Брянськ — рф, Гвардійське — ТОТ АР Крим.",
+   "time": "8:00",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "air attack",
+   "detail": null,
+   "weapons": [
+    {
+     "name": "Shahed/Gerbera-type UAVs (incl. decoys)",
+     "launched": 154,
+     "intercepted": 114
+    }
+   ],
+   "counts": {
+    "jet_powered_shahed": 112,
+    "launched": 154,
+    "intercepted": 114,
+    "impact_locations": 19,
+    "debris_locations": 6
+   },
+   "breakdown": [],
+   "locations": [
+    "Oryol",
+    "Millerovo",
+    "Shatalovo",
+    "Bryansk",
+    "Hvardiiske (Crimea)"
+   ],
+   "lang": "uk",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-22T05:59:44+00:00",
+   "source_tier": "operational",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "5b2af240db29"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "air_attack",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/70181",
+   "quote": "❗️ Сегодня ночью Вооруженными Силами Российской Федерации продолжено нанесение ударов беспилотными летательными аппаратами по объектам энергетики, транспортной и портовой инфраструктуры, а также морским судам, задействованным в интересах ВСУ.",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "strike, as claimed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-22T05:00:26+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "2ed8b60cc97d"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "air_attack",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4197679-russian-mass-attack-on-zaporizhzhia-injures-25-people.html",
+   "quote": "Russian mass attack on Zaporizhzhia injures 25 people",
+   "time": "08:35",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "In Zaporizhzhia, 25 people were injured as a result of a massive Russian attack; fires broke out in the city, and buildings and cars were damaged.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Zaporizhzhia"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-22T06:35:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "b7d27e6e7110"
+  },
   {
    "date": "2026-12-22",
    "category": "civilian_damage",
@@ -35,6 +139,320 @@
    "detail_en": null,
    "locations_en": null,
    "id": "3c8fa5c5886e"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "civilian_damage",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4197678-zelensky-says-russian-strikes-have-damaged-more-than-half-of-highrise-buildings-in-zaporizhzhia.html",
+   "quote": "Zelensky says Russian strikes have damaged more than half of high-rise buildings in Zaporizhzhia",
+   "time": "07:36",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "In Zaporizhzhia, more than half of the blocks of flats have been damaged by Russian strikes.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Zaporizhzhia"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-22T05:36:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "cda89e1e98c4"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "strikes_in_russia",
+   "source_id": "mod_russia",
+   "source_name": "Ministry of Defence of Russia",
+   "source_side": "ru_official",
+   "source_url": "https://t.me/mod_russia/70182",
+   "quote": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 73 украинских беспилотных летательных аппарата самолетного типа над территориями Брянской, Курской, Смоленской областей, Краснодарского края, Республики Крым и над акваторией Азовского моря.",
+   "time": null,
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "UAVs intercepted, as claimed (overnight)",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "intercepted_claimed": 73
+   },
+   "breakdown": [],
+   "locations": [
+    "Bryansk oblast",
+    "Kursk oblast",
+    "Smolensk oblast",
+    "Krasnodar krai",
+    "Crimea",
+    "Sea of Azov"
+   ],
+   "lang": "ru",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-22T05:27:25+00:00",
+   "source_tier": "state",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "4876f055782e"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/134570",
+   "quote": "В оккупированном Геническе ВСУ ударили по мосту, обеспечивающему альтернативный выход с материка в Крым, — Сальдо Назначенный Россией «глава» оккупированной части Херсонской области Владимир Сальдо сообщил, что ВСУ атаковали беспилотниками мост на Арабатской стрелке в Геническе.",
+   "time": "08:32",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Crimea",
+    "Kherson",
+    "Krasnodar krai"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-22T06:32:38+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "0ac463586b4c"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "losses_claimed",
+   "source_id": "oryx_russia",
+   "source_name": "Oryx (Russian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+   "quote": "Russia - 24404, of which: destroyed: 19353, damaged: 1014, abandoned: 1195, captured: 2842",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Russia",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 24404,
+    "destroyed": 19353,
+    "damaged": 1014,
+    "abandoned": 1195,
+    "captured": 2842
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 4466
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 2443
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 6511
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 761
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 65
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 445
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 323
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 744
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 47
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 184
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 632
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1077
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 654
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 71
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 12
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 471
+    },
+    {
+     "label": "Radars",
+     "count": 144
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 108
+    },
+    {
+     "label": "Aircraft",
+     "count": 210
+    },
+    {
+     "label": "Helicopters",
+     "count": 189
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 26
+    },
+    {
+     "label": "Naval Ships and Submarines",
+     "count": 41
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 4780
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-22T06:48:47.667834+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "84dd8bef7310"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "losses_claimed",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/general-staff-russia-has-lost-1-700-473-troops-in-ukraine-since-feb-24-2022/",
+   "quote": "General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022",
+   "time": "08:13",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The number includes 1,899 casualties that Russian forces suffered over the past day.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-22T06:13:44+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "2599c2575d30"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "weapons_deliveries",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-economy/4197368-germany-to-acquire-50-stake-in-leopard-tank-maker-knds.html",
+   "quote": "Germany to acquire 50% stake in Leopard tank maker KNDS",
+   "time": "01:32",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The German federal government has signed a purchase agreement to acquire a 50% stake in KNDS, the German-French defense group known for manufacturing Leopard 2 main battle tanks and other military equipment.",
+   "weapons": [
+    {
+     "name": "Leopard"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-21T23:32:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "b3562564394d"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "infrastructure",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4197588-fire-point-reveals-preparations-behind-strike-on-kerch-bridge.html",
+   "quote": "Fire Point reveals preparations behind strike on Kerch Bridge",
+   "time": "04:40",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Fire Point has released a documentary shedding light on the research and engineering efforts behind the Ukrainian Defense Forces’ operation targeting the Kerch Bridge.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-22T02:40:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "6ac8eb5bdcca"
   }
  ]
 }
