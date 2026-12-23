@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-23T02:29:01+00:00",
+ "generated_at": "2026-12-23T11:33:32+00:00",
  "events": [
   {
    "date": "2026-12-22",
@@ -1029,7 +1029,7 @@
    "source_name": "The Kyiv Independent",
    "source_side": "media",
    "source_url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
-   "quote": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
+   "quote": "'Utterly senseless evil' — Russian attack on Kyiv kills 2, injures 21, triggers blackouts ahead of Christmas truce",
    "time": "23:20",
    "actor": "Russia",
    "target": "Ukraine",
@@ -1050,7 +1050,7 @@
    "quote_en": null,
    "detail_en": null,
    "locations_en": null,
-   "id": "7fbac39a4401"
+   "id": "44d0a2bdab7f"
   },
   {
    "date": "2026-12-22",
