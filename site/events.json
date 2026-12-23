@@ -1,6 +1,448 @@
 {
- "generated_at": "2026-12-22 21:30",
+ "generated_at": "2026-12-23 02:29",
  "days": [
+  {
+   "date": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "category": "air_attack",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134655",
+     "quote": "ВС РФ атаковали Киев и Киевскую область баллистическими ракетами: в украинской столице начались пожары и пропал свет, — мэр Предварительно, за 10 минут по Киеву было запущено не менее 14 баллистических ракет.",
+     "time": "00:01",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kyiv"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-22T22:01:01+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "35acb9271cc2"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "air_attack",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134657",
+     "quote": "В результате российской атаки на Киев горят многоквартирные и частные дома, в квартирах заблокированы люди, — мэр По словам Виталия Кличко, в Соломенском районе начался пожар в девятиэтажном доме, предварительно, в одной из квартир заблокированы люди; есть…",
+     "time": "01:59",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kyiv"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-22T23:59:22+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "66db6e6c91f2"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "civilian_damage",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+     "quote": "6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks",
+     "time": "03:59",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Six people were killed and nine other injured in Russian attacks on Zaporizhzhia late on Dec.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-23T01:59:11+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "1c7548fea6cd"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "front_line",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4198042-war-update-88-clashes-along-front-line-35-russian-troops-killed-in-pokrovsk-sector.html",
+     "quote": "War update: 88 clashes along front line, 35 Russian troops killed in Pokrovsk sector",
+     "time": "00:03",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "A total of 88 combat engagements were recorded between Ukrainian Defense Forces and Russian troops on December 22, with the heaviest fighting reported in the Pokrovsk sector, where 35 Russian troops were killed and six others wounded, according to preliminary estimates.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Pokrovsk"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-22T22:03:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "0bf043aee19c"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "losses_claimed",
+     "source_id": "oryx_russia",
+     "source_name": "Oryx (Russian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+     "quote": "Russia - 24404, of which: destroyed: 19353, damaged: 1014, abandoned: 1195, captured: 2842",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Russia",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 24404,
+      "destroyed": 19353,
+      "damaged": 1014,
+      "abandoned": 1195,
+      "captured": 2842
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 4466
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 2443
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 6511
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 761
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 65
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 445
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 323
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 744
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 47
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 184
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 632
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1077
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 654
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 71
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 12
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 471
+      },
+      {
+       "label": "Radars",
+       "count": 144
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 108
+      },
+      {
+       "label": "Aircraft",
+       "count": 210
+      },
+      {
+       "label": "Helicopters",
+       "count": 189
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 26
+      },
+      {
+       "label": "Naval Ships and Submarines",
+       "count": 41
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 4780
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-23T02:28:58.862789+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "84dd8bef7310"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "losses_claimed",
+     "source_id": "oryx_ukraine",
+     "source_name": "Oryx (Ukrainian equipment losses)",
+     "source_side": "osint",
+     "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+     "quote": "Ukraine - 12490, of which: destroyed: 9856, damaged: 735, abandoned: 695, captured: 1204",
+     "time": null,
+     "actor": "Oryx",
+     "target": "Ukraine",
+     "action": "visually confirmed equipment losses, cumulative",
+     "detail": null,
+     "weapons": [],
+     "counts": {
+      "total": 12490,
+      "destroyed": 9856,
+      "damaged": 735,
+      "abandoned": 695,
+      "captured": 1204
+     },
+     "breakdown": [
+      {
+       "label": "Tanks",
+       "count": 1480
+      },
+      {
+       "label": "Armoured Fighting Vehicles",
+       "count": 570
+      },
+      {
+       "label": "Infantry Fighting Vehicles",
+       "count": 1631
+      },
+      {
+       "label": "Armoured Personnel Carriers",
+       "count": 1503
+      },
+      {
+       "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+       "count": 1023
+      },
+      {
+       "label": "Infantry Mobility Vehicles",
+       "count": 2267
+      },
+      {
+       "label": "Command Posts And Communications Stations",
+       "count": 105
+      },
+      {
+       "label": "Engineering Vehicles And Equipment",
+       "count": 305
+      },
+      {
+       "label": "Self-Propelled Anti-Tank Missile Systems",
+       "count": 19
+      },
+      {
+       "label": "Artillery and Missile Support Vehicles And Equipment",
+       "count": 37
+      },
+      {
+       "label": "Towed Artillery",
+       "count": 310
+      },
+      {
+       "label": "Self-Propelled Artillery",
+       "count": 1023
+      },
+      {
+       "label": "Rocket and Missile Artillery",
+       "count": 140
+      },
+      {
+       "label": "Anti-Aircraft Guns",
+       "count": 8
+      },
+      {
+       "label": "Self-Propelled Anti-Aircraft Guns",
+       "count": 51
+      },
+      {
+       "label": "Surface-To-Air Missile Systems",
+       "count": 179
+      },
+      {
+       "label": "Radars And Communications Equipment",
+       "count": 152
+      },
+      {
+       "label": "Jammers And Deception Systems",
+       "count": 12
+      },
+      {
+       "label": "Aircraft",
+       "count": 122
+      },
+      {
+       "label": "Helicopters",
+       "count": 59
+      },
+      {
+       "label": "Unmanned Combat Aerial Vehicles",
+       "count": 29
+      },
+      {
+       "label": "Naval Ships",
+       "count": 44
+      },
+      {
+       "label": "Trucks and similar vehicles",
+       "count": 1421
+      }
+     ],
+     "locations": [],
+     "lang": "en",
+     "extraction": "structured",
+     "also_reported_by": [],
+     "published": "2026-12-23T02:28:59.315996+00:00",
+     "source_tier": "osint",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "f0b77276881d"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "weapons_deliveries",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-economy/4197858-bundeswehr-orders-75-leopard-2-a8-tanks-in-additional-2b-deal.html",
+     "quote": "Bundeswehr orders 75 Leopard 2 A8 tanks in additional €2B deal",
+     "time": "02:29",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Germany’s Federal Office of Bundeswehr Equipment, Information Technology and In-Service Support (BAAINBw) has placed an order with KNDS Deutschland for another 75 Leopard 2 A8 main battle tanks under an existing framework agreement.",
+     "weapons": [
+      {
+       "name": "Leopard"
+      }
+     ],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-23T00:29:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b35a6baa8161"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "infrastructure",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-ato/4197942-russian-occupation-forces-report-damage-to-another-bridge-leading-to-crimea.html",
+     "quote": "Russian occupation forces report damage to another bridge leading to Crimea",
+     "time": "03:26",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": null,
+     "detail": "Volodymyr Saldo, the governor appointed by Russia to the part of the Kherson region occupied by the Russian Federation, has claimed that the Ukrainian military struck a bridge in Henichesk, which connects the annexed Crimea with the part of the Kherson region occupied by Russia.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Crimea",
+      "Kherson"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-23T01:26:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "b328e157c885"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "events": [
@@ -1023,6 +1465,36 @@
      "detail_en": null,
      "locations_en": null,
      "id": "cf3f1bcc40f8"
+    },
+    {
+     "date": "2026-12-22",
+     "category": "civilian_damage",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+     "quote": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
+     "time": "23:20",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "A nine-story residential building caught fire in the Solomianskyi district, with people believed to be trapped inside one of the apartments.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kyiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-22T21:20:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "7fbac39a4401"
     },
     {
      "date": "2026-12-22",

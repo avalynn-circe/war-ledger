@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T21:30:52+00:00",
+ "generated_at": "2026-12-23T02:29:01+00:00",
  "events": [
   {
    "date": "2026-12-22",
@@ -1021,6 +1021,36 @@
    "detail_en": null,
    "locations_en": null,
    "id": "cf3f1bcc40f8"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "civilian_damage",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+   "quote": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
+   "time": "23:20",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "A nine-story residential building caught fire in the Solomianskyi district, with people believed to be trapped inside one of the apartments.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kyiv"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-22T21:20:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "7fbac39a4401"
   },
   {
    "date": "2026-12-22",
