@@ -6,7 +6,34 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 17:18:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:00:21 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">f0b77276881d</guid>
+<pubDate>Thu, 24 Dec 2026 23:00:18 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">84dd8bef7310</guid>
+<pubDate>Thu, 24 Dec 2026 23:00:18 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian marines destroy Tobol EW station in Crimea and deploy NRK kamikaze units on Dnipro left bank</title>
+<link>https://www.ukrinform.net/rubric-ato/4198699-ukrainian-marines-destroy-tobol-electronic-warfare-station-in-crimea-and-deploy-nrk-kamikaze-units-on-dnipro-left-bank.html</link>
+<guid isPermaLink="false">ee038ec3a2ff</guid>
+<pubDate>Thu, 24 Dec 2026 18:01:00 +0000</pubDate>
+<category>Electronic warfare</category>
+<description>Ukrinform · The 426th Separate Unmanned Systems Regiment of the 30th Marine Corps destroyed a Russian ‘Tobol’ electronic warfare station in occupied Crimea and carried out an operation to airdrop a ground-based robotic (NRK) kamikaze system onto the occupied left bank of the Dnipro. · Crimea, Dnipro</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -24,6 +51,15 @@
 <pubDate>Thu, 24 Dec 2026 17:18:41 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian companies to receive grants for turbojet engine production</title>
+<link>https://www.ukrinform.net/rubric-defense/4198673-ukrainian-companies-to-receive-grants-for-turbojet-engine-production.html</link>
+<guid isPermaLink="false">1fdecacd16cc</guid>
+<pubDate>Thu, 24 Dec 2026 17:00:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · The state will cover 70% of the costs of turbojet engine production.</description>
 </item>
 
 <item>
@@ -1320,42 +1356,6 @@
 <pubDate>Tue, 22 Dec 2026 13:28:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · In the Holosiivskyi district of Kyiv, debris from a Russian drone fell onto the grounds of an educational institution’s hall of residence. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] USA Authorizes Potential Sale of 16 Black Hawk Helicopters to Canadian Special Operations Forces</title>
-<link>https://militarnyi.com/en/news/usa-authorizes-potential-sale-of-16-black-hawk-helicopters-to-canadian-special-operations-forces/</link>
-<guid isPermaLink="false">c9cc148215c7</guid>
-<pubDate>Tue, 22 Dec 2026 13:18:27 +0000</pubDate>
-<category>Air defence</category>
-<description>Militarnyi · The purchase will allow for the replacement of the aging helicopters currently in use by Canadian Special Operations Forces.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Минобороны РФ отчиталось о захвате украинского села, которое находится в 20 км от линии боевого соприкосновения В Минобороны РФ заявили о захвате села Старокасьяновское в Днепропетровско</title>
-<link>https://t.me/astrapress/134621</link>
-<guid isPermaLink="false">0b01ff8e5188</guid>
-<pubDate>Tue, 22 Dec 2026 13:04:43 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>ASTRA · Kharkiv, Tatarstan</description>
-</item>
-
-<item>
-<title>[Operational report] Удар по тилу окупаційних військ: уражено склади, резерви та дронопорт противника Сили оборони України загалом у ніч на 22 грудня уразили вісім цілей противника на тимчасово окупов</title>
-<link>https://t.me/GeneralStaffZSU/43256</link>
-<guid isPermaLink="false">6bd411ad906c</guid>
-<pubDate>Tue, 22 Dec 2026 13:04:40 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Ukraine-Tested Skyranger 35: Switzerland Orders 32 Wheeled Anti-Aircraft Systems</title>
-<link>https://militarnyi.com/en/news/ukraine-tested-skyranger-35-switzerland-orders-32-wheeled-anti-aircraft-systems/</link>
-<guid isPermaLink="false">1bd69587991c</guid>
-<pubDate>Tue, 22 Dec 2026 12:57:31 +0000</pubDate>
-<category>Air defence</category>
-<description>Militarnyi · The new air defense systems will protect Switzerland’s key energy and military facilities against attack drones and cruise missiles.</description>
 </item>
 
 </channel>

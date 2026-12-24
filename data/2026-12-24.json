@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T17:18:43+00:00",
+ "generated_at": "2026-12-24T23:00:21+00:00",
  "events": [
   {
    "date": "2026-12-24",
@@ -1032,6 +1032,41 @@
   },
   {
    "date": "2026-12-24",
+   "category": "electronic_warfare",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4198699-ukrainian-marines-destroy-tobol-electronic-warfare-station-in-crimea-and-deploy-nrk-kamikaze-units-on-dnipro-left-bank.html",
+   "quote": "Ukrainian marines destroy Tobol EW station in Crimea and deploy NRK kamikaze units on Dnipro left bank",
+   "time": "20:01",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": null,
+   "detail": "The 426th Separate Unmanned Systems Regiment of the 30th Marine Corps destroyed a Russian ‘Tobol’ electronic warfare station in occupied Crimea and carried out an operation to airdrop a ground-based robotic (NRK) kamikaze system onto the occupied left bank of the Dnipro.",
+   "weapons": [
+    {
+     "name": "Electronic warfare"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Crimea",
+    "Dnipro"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-24T18:01:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "ee038ec3a2ff"
+  },
+  {
+   "date": "2026-12-24",
    "category": "weapons_deliveries",
    "source_id": "ukrinform",
    "source_name": "Ukrinform",
@@ -1209,6 +1244,34 @@
    "detail_en": null,
    "locations_en": null,
    "id": "4d0f03393da6"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "weapons_deliveries",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-defense/4198673-ukrainian-companies-to-receive-grants-for-turbojet-engine-production.html",
+   "quote": "Ukrainian companies to receive grants for turbojet engine production",
+   "time": "19:00",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The state will cover 70% of the costs of turbojet engine production.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-24T17:00:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "1fdecacd16cc"
   },
   {
    "date": "2026-12-24",
