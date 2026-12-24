@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-23T19:04:00+00:00",
+ "generated_at": "2026-12-24T00:26:53+00:00",
  "events": [
   {
    "date": "2026-12-22",
@@ -1029,12 +1029,12 @@
    "source_name": "The Kyiv Independent",
    "source_side": "media",
    "source_url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
-   "quote": "'Utterly senseless evil' — Russia pounds Kyiv in waves of attacks, killing 9, injuring 21 ahead of Christmas truce",
+   "quote": "'Utterly senseless evil' — Russia pounds Kyiv in waves of attacks, killing 7, injuring 30 ahead of Christmas truce",
    "time": "23:20",
    "actor": "Russia",
    "target": "Ukraine",
    "action": null,
-   "detail": "A nine-story residential building caught fire in the Solomianskyi district, with people believed to be trapped inside one of the apartments.",
+   "detail": "Russian forces struck the premises of the International Committee of the Red Cross (ICRC) delegation in central Kyiv, Ukrainian Foreign Minister Andrii Sybiha said on Dec.",
    "weapons": [],
    "counts": {},
    "breakdown": [],
@@ -1050,7 +1050,7 @@
    "quote_en": null,
    "detail_en": null,
    "locations_en": null,
-   "id": "ae168890a8b4"
+   "id": "43c0b1c405fd"
   },
   {
    "date": "2026-12-22",
