@@ -6,15 +6,159 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 08:56:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:18:44 +0000</lastBuildDate>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
 <link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
 <guid isPermaLink="false">f0b77276881d</guid>
-<pubDate>Thu, 24 Dec 2026 08:56:14 +0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 17:18:41 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">84dd8bef7310</guid>
+<pubDate>Thu, 24 Dec 2026 17:18:41 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Share of jet-powered drones in Russian attacks rises to two-thirds, military spox says</title>
+<link>https://www.ukrinform.net/rubric-ato/4198658-share-of-jetpowered-drones-in-russian-attacks-rises-to-twothirds-military-spox-says.html</link>
+<guid isPermaLink="false">dda5615f1c25</guid>
+<pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Russia is increasingly using jet-powered drones in its air attacks on Ukraine.</description>
+</item>
+
+<item>
+<title>[Media] Belgium Officially Approves Transfer of 10 F-16 Fighter Jets to Ukraine</title>
+<link>https://militarnyi.com/en/news/belgium-officially-approves-transfer-of-10-f-16-fighter-jets-to-ukraine/</link>
+<guid isPermaLink="false">4d0f03393da6</guid>
+<pubDate>Thu, 24 Dec 2026 15:54:27 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Militarnyi · Back in June, Belgium had planned to transfer seven fighter jets to Ukraine by the end of the year.</description>
+</item>
+
+<item>
+<title>[Media] Finland Prevented Damage to Undersea Cables by Shadow Fleet Tanker</title>
+<link>https://militarnyi.com/en/news/finland-prevented-damage-to-undersea-cables-by-shadow-fleet-tanker/</link>
+<guid isPermaLink="false">f3daf8a683cd</guid>
+<pubDate>Thu, 24 Dec 2026 14:58:11 +0000</pubDate>
+<category>Naval</category>
+<description>Militarnyi · A sailor alerted Finnish authorities to the crew’s possible plans to drag the anchor along the seabed in the vicinity of undersea cables and the Balticconnector gas pipeline.</description>
+</item>
+
+<item>
+<title>[Media] AFU General Staff reports over 100 Russian ceasefire violations</title>
+<link>https://www.ukrinform.net/rubric-ato/4198633-afu-general-staff-reports-over-100-russian-ceasefire-violations.html</link>
+<guid isPermaLink="false">81f4193b1d40</guid>
+<pubDate>Thu, 24 Dec 2026 14:39:00 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Ukrinform · More than 100 violations by Russian forces have been recorded along the line of contact and in frontline communities since the ceasefire took effect.</description>
+</item>
+
+<item>
+<title>[Media] Russia Violates Ceasefire: Zelensky Reports Casualties From Attacks</title>
+<link>https://militarnyi.com/en/news/russia-violates-ceasefire-zelensky-reports-casualties-from-attacks/</link>
+<guid isPermaLink="false">46a28921da5b</guid>
+<pubDate>Thu, 24 Dec 2026 14:29:52 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Militarnyi · Russian forces continue to attack Ukrainian positions and communities near the front lines despite the ceasefire declared for the Christmas holidays.</description>
+</item>
+
+<item>
+<title>[Media] Belgian Defense Minister signs documents to transfer ten F-16 fighter jets to Ukraine</title>
+<link>https://www.ukrinform.net/rubric-defense/4198617-belgian-defense-minister-signs-documents-to-transfer-ten-f16-fighter-jets-to-ukraine.html</link>
+<guid isPermaLink="false">cca8f3015e07</guid>
+<pubDate>Thu, 24 Dec 2026 14:18:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · Belgian Defense Minister Theo Francken has signed the documents for the transfer of ten F-16 fighter jets to Ukraine.</description>
+</item>
+
+<item>
+<title>[Media] Bloomberg: Ammunition Shipments From North Korea to Russia Nearly Halted</title>
+<link>https://militarnyi.com/en/news/bloomberg-ammunition-shipments-from-north-korea-to-russia-nearly-halted/</link>
+<guid isPermaLink="false">627d94ace210</guid>
+<pubDate>Thu, 24 Dec 2026 14:07:46 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Militarnyi · Moscow has received at least 7.5 million large-caliber artillery rounds from Pyongyang. · Moscow</description>
+</item>
+
+<item>
+<title>[Media] Trump&#39;s Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks</title>
+<link>https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/</link>
+<guid isPermaLink="false">e9a884e398c5</guid>
+<pubDate>Thu, 24 Dec 2026 13:59:03 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>The Kyiv Independent · &#34;People have been killed and wounded,&#34; President Volodymyr Zelensky said.</description>
+</item>
+
+<item>
+<title>[Media] Air Bases With U.S. Aircraft and Nuclear Submarine Bases: Britain Has Banned Drone Flights Over More Than 150 Military Facilities</title>
+<link>https://militarnyi.com/en/news/air-bases-with-us-aircraft-and-nuclear-submarine-bases-britain-has-banned-drone-flights-over-more-than-150-military-facilities/</link>
+<guid isPermaLink="false">50249fde05e5</guid>
+<pubDate>Thu, 24 Dec 2026 13:20:05 +0000</pubDate>
+<category>Naval</category>
+<description>Militarnyi · The decision was made against the backdrop of Russian aggression in Europe and growing threats to military infrastructure.</description>
+</item>
+
+<item>
+<title>[Media] Zelensky discusses return of prisoners of war and Russian attacks on places of worship with Patriarch Bartholomew</title>
+<link>https://www.ukrinform.net/rubric-polytics/4198577-zelensky-discusses-return-of-prisoners-of-war-and-russian-attacks-on-places-of-worship-with-patriarch-bartholomew.html</link>
+<guid isPermaLink="false">f71b226c1a8c</guid>
+<pubDate>Thu, 24 Dec 2026 12:58:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · During a conversation with Ecumenical Patriarch Bartholomew, President Volodymyr Zelensky expressed the hope that the coming year would bring peace to Ukraine.</description>
+</item>
+
+<item>
+<title>[State claim] ‼️ Продолжаем ликвидировать последствия массированной вражеской атаки на Ростовскую область.</title>
+<link>https://t.me/Yuri_Slusar/8337</link>
+<guid isPermaLink="false">3c3e60f4a705</guid>
+<pubDate>Thu, 24 Dec 2026 12:33:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Zelensky thanks European leaders for support after Russian shelling and their stance on ceasefire</title>
+<link>https://www.ukrinform.net/rubric-polytics/4198562-zelensky-thanks-european-leaders-for-support-after-russian-shelling-and-their-stance-on-ceasefire.html</link>
+<guid isPermaLink="false">97301a4e6a6a</guid>
+<pubDate>Thu, 24 Dec 2026 12:27:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · President Volodymyr Zelensky thanked the European leaders who had supported Ukraine following the large-scale Russian shelling.</description>
+</item>
+
+<item>
+<title>[Media] Despite the Christmas Truce, Russia Attacked Zaporizhzhia With Drone. Explosion Was Heard in City</title>
+<link>https://militarnyi.com/en/news/despite-the-christmas-truce-russia-attacked-zaporizhzhia-with-drone-explosion-was-heard-in-city/</link>
+<guid isPermaLink="false">1e8c95fbc216</guid>
+<pubDate>Thu, 24 Dec 2026 11:54:46 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Militarnyi · Despite the ceasefire agreement, Russia attempted to attack Zaporizhzhia with a drone. · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve</title>
+<link>https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/</link>
+<guid isPermaLink="false">58c9a607be5c</guid>
+<pubDate>Thu, 24 Dec 2026 11:33:36 +0000</pubDate>
+<category>Infrastructure</category>
+<description>The Kyiv Independent · The casualties came amid a broader Russian assault on Ukraine&#39;s energy infrastructure on Dec.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Подольском районе Киева локализован пожар на месте взрыва, произошедшего в результате атаки РФ.</title>
+<link>https://t.me/astrapress/134828</link>
+<guid isPermaLink="false">cfee6b2bf940</guid>
+<pubDate>Thu, 24 Dec 2026 10:57:28 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Kyiv</description>
 </item>
 
 <item>
@@ -150,15 +294,6 @@
 <pubDate>Thu, 24 Dec 2026 01:27:17 +0000</pubDate>
 <category>Civilian damage</category>
 <description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
-<guid isPermaLink="false">84dd8bef7310</guid>
-<pubDate>Thu, 24 Dec 2026 00:26:51 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Russian equipment losses)</description>
 </item>
 
 <item>
@@ -1221,141 +1356,6 @@
 <pubDate>Tue, 22 Dec 2026 12:57:31 +0000</pubDate>
 <category>Air defence</category>
 <description>Militarnyi · The new air defense systems will protect Switzerland’s key energy and military facilities against attack drones and cruise missiles.</description>
-</item>
-
-<item>
-<title>[Media] Russia strikes Ukrenergo substation in Kharkiv</title>
-<link>https://www.ukrinform.net/rubric-ato/4197892-russia-strikes-ukrenergo-substation-in-kharkiv.html</link>
-<guid isPermaLink="false">9620fbb304fa</guid>
-<pubDate>Tue, 22 Dec 2026 12:57:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Russian forces have struck a Ukrenergo substation in Kharkiv with missiles, cutting power to several districts of the city. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] Russia strikes bridge over Dnipro in Kremenchuk</title>
-<link>https://www.ukrinform.net/rubric-ato/4197890-russia-strikes-bridge-over-dnipro-in-kremenchuk.html</link>
-<guid isPermaLink="false">40936133af28</guid>
-<pubDate>Tue, 22 Dec 2026 12:48:00 +0000</pubDate>
-<category>Logistics and supply</category>
-<description>Ukrinform · Russian forces have struck a bridge over the Dnipro River in Kremenchuk, Poltava region. · Dnipro, Poltava</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В результате российского удара по Чугуеву Харьковской области пострадали 6 человек, среди них 2 ребенка, — ГСЧС После атаки возникли пожары: горели конструкции заброшенного многоквартирн</title>
-<link>https://t.me/astrapress/134618</link>
-<guid isPermaLink="false">acff14ebfaa8</guid>
-<pubDate>Tue, 22 Dec 2026 12:45:06 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] Six Months on the Front Line: INGUAR-4 Recovers Dozens of Damaged Vehicles</title>
-<link>https://militarnyi.com/en/news/six-months-on-the-front-line-inguar-4-recovers-dozens-of-damaged-vehicles/</link>
-<guid isPermaLink="false">24ed86d72098</guid>
-<pubDate>Tue, 22 Dec 2026 12:39:58 +0000</pubDate>
-<category>Front line changes</category>
-<description>Militarnyi · Operational experience gained in the field enabled developers to improve the vehicle’s recovery equipment, crane system, and hydraulics.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Учащимся по всей России рассказали, как можно «применять в жизни» принципы основателя «красного террора» Дзержинского.</title>
-<link>https://t.me/astrapress/134608</link>
-<guid isPermaLink="false">7b2dc41489a1</guid>
-<pubDate>Tue, 22 Dec 2026 12:30:06 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Bryansk oblast</description>
-</item>
-
-<item>
-<title>[Media] Operation Whale: Skelia recounts liberation of Komyshuvakha</title>
-<link>https://www.ukrinform.net/rubric-ato/4197866-operation-whale-skelia-recounts-liberation-of-komyshuvakha.html</link>
-<guid isPermaLink="false">5986154650d0</guid>
-<pubDate>Tue, 22 Dec 2026 12:10:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · Soldiers of the Ukrainian Armed Forces’ 425th Separate Assault Regiment “Skelia” have released footage documenting the liberation of Komyshuvakha as part of Operation “Kyt” (“Whale”).</description>
-</item>
-
-<item>
-<title>[Media] New Investments Raise Quantum Systems’ Valuation to $11 Billion – the Company to Scale Up Drone Production</title>
-<link>https://militarnyi.com/en/news/new-investments-raise-quantum-systems-valuation-to-11-billion-the-company-to-scale-up-drone-production/</link>
-<guid isPermaLink="false">f84673c621f5</guid>
-<pubDate>Tue, 22 Dec 2026 11:47:45 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · The company plans to use the additional funding to scale up production, develop artificial intelligence systems and expand its range of autonomous platforms for air, land and maritime operations.</description>
-</item>
-
-<item>
-<title>[Media] Ukraine developing new 1,000-km-range ballistic missile</title>
-<link>https://www.ukrinform.net/rubric-ato/4197855-ukraine-developing-new-1000kmrange-ballistic-missile.html</link>
-<guid isPermaLink="false">516bff60f821</guid>
-<pubDate>Tue, 22 Dec 2026 11:45:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine is developing a new ballistic missile, to be known as FP-9, designed to strike targets up to 1,000 kilometers away, President Volodymyr Zelensky has said.</description>
-</item>
-
-<item>
-<title>[Media] Ukraine more than doubles drone procurement over 2026</title>
-<link>https://kyivindependent.com/ukraine-more-than-doubles-drone-procurement-over-2026/</link>
-<guid isPermaLink="false">8c5258eaff30</guid>
-<pubDate>Tue, 22 Dec 2026 11:22:22 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>The Kyiv Independent · Special attention was given to the contracting of interceptor drones, the ministry said, with contracting up fivefold.</description>
-</item>
-
-<item>
-<title>[Media] Zelensky: I received neither a message nor a phone call from Zaluzhnyi about resignation</title>
-<link>https://www.ukrinform.net/rubric-polytics/4197835-zelensky-i-received-neither-a-message-nor-a-phone-call-from-zaluzhnyi-about-resignation.html</link>
-<guid isPermaLink="false">d2d3d84d5c02</guid>
-<pubDate>Tue, 22 Dec 2026 11:17:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Ukrinform · President Volodymyr Zelensky said he had received neither a message nor a phone call from Ukraine&#39;s ambassador to the United Kingdom, Valerii Zaluzhnyi, notifying him of his intention to resign.</description>
-</item>
-
-<item>
-<title>[Media] Russia Claims Serial Production of Kamerton Hypersonic Missile Based on Amur System</title>
-<link>https://militarnyi.com/en/news/russia-claims-serial-production-of-kamerton-hypersonic-missile-based-on-amur-system/</link>
-<guid isPermaLink="false">807b14b0f9df</guid>
-<pubDate>Tue, 22 Dec 2026 11:00:13 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · The missile has been under development since 2014 as a ground-launched tactical missile system.</description>
-</item>
-
-<item>
-<title>[Media] FP-7 in Action: Zelensky Shows Footage of Russian Target Being Hit by Ballistic Missile for the First Time</title>
-<link>https://militarnyi.com/en/news/fp-7-in-action-zelensky-shows-footage-of-russian-target-being-hit-by-ballistic-missile-for-the-first-time/</link>
-<guid isPermaLink="false">310c455ad3f4</guid>
-<pubDate>Tue, 22 Dec 2026 10:41:54 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Militarnyi · According to the President, the domestically developed missile successfully struck an enemy military facility.</description>
-</item>
-
-<item>
-<title>[Media] Russian strike on Kharkiv injures two, cuts power to part of city</title>
-<link>https://www.ukrinform.net/rubric-ato/4197815-russian-strike-on-kharkiv-injures-two-cuts-power-to-part-of-city.html</link>
-<guid isPermaLink="false">b04fc4ca3d87</guid>
-<pubDate>Tue, 22 Dec 2026 10:36:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces struck Kharkiv&#39;s Industrialnyi district on the morning of December 22, injuring two people, according to preliminary reports. · Kharkiv</description>
-</item>
-
-<item>
-<title>[Media] NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships</title>
-<link>https://militarnyi.com/en/news/nato-deploys-counter-drone-systems-in-romania-following-attacks-on-black-sea-ships/</link>
-<guid isPermaLink="false">76c0d27da229</guid>
-<pubDate>Tue, 22 Dec 2026 10:04:16 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · Allies have deployed counter-UAS capabilities to Romania to deter Russian aggression in the Black Sea region. · Black Sea</description>
-</item>
-
-<item>
-<title>[Media] U.S. Orders First New-Class Medium Landing Ships from Fincantieri for Pacific Operations</title>
-<link>https://militarnyi.com/en/news/us-orders-first-new-class-medium-landing-ships-from-fincantieri-for-pacific-operations/</link>
-<guid isPermaLink="false">e04b2cf4f407</guid>
-<pubDate>Tue, 22 Dec 2026 09:55:58 +0000</pubDate>
-<category>Naval</category>
-<description>Militarnyi · The contract covers the construction of four ships, with an option to order three more.</description>
 </item>
 
 </channel>
