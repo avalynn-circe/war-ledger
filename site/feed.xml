@@ -6,15 +6,150 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:26:53 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 08:56:18 +0000</lastBuildDate>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
 <link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
 <guid isPermaLink="false">f0b77276881d</guid>
-<pubDate>Thu, 24 Dec 2026 00:26:51 +0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 08:56:14 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Estonia Received All K9 Kõu Self-Propelled Artillery Systems Purchased From South Korea</title>
+<link>https://militarnyi.com/en/news/estonia-received-all-k9-kou-self-propelled-artillery-systems-purchased-from-south-korea/</link>
+<guid isPermaLink="false">1ebcd65f83b1</guid>
+<pubDate>Thu, 24 Dec 2026 08:47:13 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Militarnyi · The delivery of the K9 Kõu self-propelled artillery systems strengthens Estonia’s artillery capabilities as part of the rearmament of NATO’s eastern flank amid the Russian threat.</description>
+</item>
+
+<item>
+<title>[Media] War update: 132 clashes on front line over past day, Pokrovsk sector sees heaviest fighting</title>
+<link>https://www.ukrinform.net/rubric-ato/4198452-war-update-132-clashes-on-front-line-over-past-day-pokrovsk-sector-sees-heaviest-fighting.html</link>
+<guid isPermaLink="false">6d567413deb7</guid>
+<pubDate>Thu, 24 Dec 2026 07:39:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · A total of 132 combat engagements between Ukraine’s Defense Forces and Russian invaders were recorded on the front line on December 23. · Pokrovsk</description>
+</item>
+
+<item>
+<title>[Media] General Staff: Russia has lost 1,703,459 troops in Ukraine since Feb. 24, 2022</title>
+<link>https://kyivindependent.com/general-staff-russia-has-lost-1-703-459-troops-in-ukraine-since-feb-24-2022/</link>
+<guid isPermaLink="false">96e3a63b76f0</guid>
+<pubDate>Thu, 24 Dec 2026 07:07:09 +0000</pubDate>
+<category>Claimed losses</category>
+<description>The Kyiv Independent · The number includes 1,448 casualties that Russian forces suffered over the past day.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Один человек погиб, шестеро получили ранения в результате украинской атаки на Ростовскую область, — губернатор «Трое пострадавших госпитализированы в больницы и находятся под наблюдением</title>
+<link>https://t.me/astrapress/134815</link>
+<guid isPermaLink="false">d2c37cddb13b</guid>
+<pubDate>Thu, 24 Dec 2026 06:46:20 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Rostov oblast, Tatarstan</description>
+</item>
+
+<item>
+<title>[Media] Russia’s war casualty toll in Ukraine up by 1,448 over past day</title>
+<link>https://www.ukrinform.net/rubric-ato/4198438-russias-war-casualty-toll-in-ukraine-up-by-1448-over-past-day.html</link>
+<guid isPermaLink="false">accd0bb37125</guid>
+<pubDate>Thu, 24 Dec 2026 06:33:00 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Ukrinform · Russia&#39;s total battlefield losses since the start of its full-scale invasion of Ukraine have reached approximately 1,703,459 personnel, including 1,448 over the past 24 hours.</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 52 launched · 40 intercepted · 7 impact locations</title>
+<link>https://t.me/kpszsu/107439</link>
+<guid isPermaLink="false">8eea0ab4d7e6</guid>
+<pubDate>Thu, 24 Dec 2026 06:23:31 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Air Force of Ukraine · Oryol, Millerovo, Hvardiiske (Crimea)</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 132 combat clashes · 171 guided aerial bombs dropped · 6,936 kamikaze drones used · 2,069 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43268</link>
+<guid isPermaLink="false">ee47ca86359c</guid>
+<pubDate>Thu, 24 Dec 2026 06:20:08 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Кам’янка, Кияниця, Гнилиця</description>
+</item>
+
+<item>
+<title>[Media] Poland set to deliver two MiG-29 fighter jets to Ukraine in early 2027</title>
+<link>https://www.ukrinform.net/rubric-defense/4198437-poland-set-to-deliver-two-mig29-fighter-jets-to-ukraine-in-early-2027.html</link>
+<guid isPermaLink="false">88e5e1a8da84</guid>
+<pubDate>Thu, 24 Dec 2026 06:15:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · The transfer of two Polish MiG-29 fighter jets to Ukraine is underway, and Kyiv is likely to receive them early next year. · Kyiv</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Брянской области в результате удара ВСУ погиб пенсионер, — власти По словам губернатора Брянской области Егора Ковальчука, из-за атаки украинского БПЛА по жилому дому в селе Воронок по</title>
+<link>https://t.me/astrapress/134814</link>
+<guid isPermaLink="false">902d65843c2e</guid>
+<pubDate>Thu, 24 Dec 2026 06:08:54 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Bryansk oblast</description>
+</item>
+
+<item>
+<title>[Media] Poland preparing 51st military aid package for Ukraine, Ambassador says</title>
+<link>https://www.ukrinform.net/rubric-polytics/4198430-poland-preparing-51st-military-aid-package-for-ukraine-ambassador-says.html</link>
+<guid isPermaLink="false">98c3a11a2caa</guid>
+<pubDate>Thu, 24 Dec 2026 05:38:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · Poland is currently preparing its 51st military aid package for Ukraine, which will focus on strengthening the country&#39;s air defense capabilities.</description>
+</item>
+
+<item>
+<title>[Media] Ukraine urges SpaceX and U.S. Air Force to explain Starlink restrictions on interceptor drones</title>
+<link>https://www.ukrinform.net/rubric-polytics/4198425-ukraine-urges-spacex-and-us-air-force-to-explain-starlink-restrictions-on-interceptor-drones.html</link>
+<guid isPermaLink="false">d7dddb5b76d2</guid>
+<pubDate>Thu, 24 Dec 2026 05:18:00 +0000</pubDate>
+<category>Air defence</category>
+<description>Ukrinform · Ukraine has repeatedly approached U.S.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Во время украинской атаки на Ростов-на-Дону был поврежден многоэтажный дом, — OSINT-анализ ASTRA Изучив фото, присланное читателями, OSINT-аналитик ASTRA пришел к выводу, что повреждения</title>
+<link>https://t.me/astrapress/134812</link>
+<guid isPermaLink="false">9a2704a3ccbf</guid>
+<pubDate>Thu, 24 Dec 2026 04:31:25 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Rostov oblast</description>
+</item>
+
+<item>
+<title>[State claim] К большому горю один человек погиб, шесть получили ранения в результате ночной вражеской атаки на Ростовскую область.</title>
+<link>https://t.me/Yuri_Slusar/8336</link>
+<guid isPermaLink="false">e4dab2d19bea</guid>
+<pubDate>Thu, 24 Dec 2026 04:16:41 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Zelensky briefs Pope Leo XIV on Russian attacks ahead of Christmas</title>
+<link>https://www.ukrinform.net/rubric-society/4198377-zelensky-briefs-pope-leo-xiv-on-russian-attacks-ahead-of-christmas.html</link>
+<guid isPermaLink="false">8846aab849e8</guid>
+<pubDate>Thu, 24 Dec 2026 03:25:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · President Volodymyr Zelensky has briefed Pope Leo XIV by phone on the impact of Russia’s attacks on Ukraine in the run-up to Christmas.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Зеленский предупреждал Трампа о том, что РФ готовит массированный ракетный удар по Украине и призвал его вмешаться, — Axios Президент Украины Владимир Зеленский в интервью Axios рассказа</title>
+<link>https://t.me/astrapress/134809</link>
+<guid isPermaLink="false">03800ad1f706</guid>
+<pubDate>Thu, 24 Dec 2026 01:27:17 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Kyiv</description>
 </item>
 
 <item>
@@ -24,6 +159,15 @@
 <pubDate>Thu, 24 Dec 2026 00:26:51 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] «Яндекс Карты» скрыли военные объекты по всей России с помощью «фейковых» лесов и полей, — The New York Times Журналисты The New York Times сравнивали снимки российских военных объектов </title>
+<link>https://t.me/astrapress/134807</link>
+<guid isPermaLink="false">5399cbd2b90f</guid>
+<pubDate>Thu, 24 Dec 2026 00:26:18 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Saratov oblast, Moscow, St Petersburg, Ryazan oblast</description>
 </item>
 
 <item>
@@ -75,7 +219,7 @@
 <title>[Media] War update: 123 Clashes along front line, Ukrainian forces repel 16 attacks on Pokrovsk axis</title>
 <link>https://www.ukrinform.net/rubric-ato/4198402-war-update-123-clashes-along-front-line-ukrainian-forces-repel-16-attacks-on-pokrovsk-axis.html</link>
 <guid isPermaLink="false">a048df12f728</guid>
-<pubDate>Wed, 23 Dec 2026 21:18:23 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 21:18:00 +0000</pubDate>
 <category>Front line changes</category>
 <description>Ukrinform · A total of 123 combat engagements between Ukraine’s Defense Forces and Russian troops were recorded along the front line on December 23, with the heaviest fighting continuing on the Pokrovsk axis. · Pokrovsk</description>
 </item>
@@ -1212,150 +1356,6 @@
 <pubDate>Tue, 22 Dec 2026 09:55:58 +0000</pubDate>
 <category>Naval</category>
 <description>Militarnyi · The contract covers the construction of four ships, with an option to order three more.</description>
-</item>
-
-<item>
-<title>[Media] Zelensky: Ukraine uses FP-7 ballistic missile for first time to strike Russian target</title>
-<link>https://www.ukrinform.net/rubric-ato/4197794-zelensky-ukraine-uses-fp7-ballistic-missile-for-first-time-to-strike-russian-target.html</link>
-<guid isPermaLink="false">d023ef0c75e1</guid>
-<pubDate>Tue, 22 Dec 2026 09:40:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Ukraine has successfully deployed its FP-7 ballistic missile against a Russian military target for the first time.</description>
-</item>
-
-<item>
-<title>[Media] Ukrainian Drones Strike Bridge in Henichesk, Disrupting Russia’s Alternative Route to Crimea</title>
-<link>https://militarnyi.com/en/news/ukrainian-drones-strike-bridge-in-henichesk-disrupting-russias-alternative-route-to-crimea/</link>
-<guid isPermaLink="false">f6c1be75aa6f</guid>
-<pubDate>Tue, 22 Dec 2026 09:31:39 +0000</pubDate>
-<category>Logistics and supply</category>
-<description>Militarnyi · Vladimir Saldo, the Russian-appointed “governor” of the Kherson region, claimed that more than ten drones had been launched at the bridge. · Crimea, Kherson</description>
-</item>
-
-<item>
-<title>[Media] Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says</title>
-<link>https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/</link>
-<guid isPermaLink="false">015661a43ef1</guid>
-<pubDate>Tue, 22 Dec 2026 09:04:33 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>The Kyiv Independent · Fire Point confirmed on Dec. · Kherson</description>
-</item>
-
-<item>
-<title>[Media] Nearly 30 Russian attacks on Sumy region in 24 hours cause damage</title>
-<link>https://www.ukrinform.net/rubric-ato/4197727-nearly-30-russian-attacks-on-sumy-region-in-24-hours-cause-damage.html</link>
-<guid isPermaLink="false">e13d80eaae06</guid>
-<pubDate>Tue, 22 Dec 2026 08:59:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · Over the course of 24 hours, from the morning of 21 December to the morning of 22 December, Russian troops carried out nearly 30 strikes on 10 settlements in nine local communities in the Sumy region, damaging and destroying infrastructure. · Sumy</description>
-</item>
-
-<item>
-<title>[Media] Ukraine strikes 2 bridges linking Crimea to Russian-occupied part of Kherson Oblast, military confirms</title>
-<link>https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/</link>
-<guid isPermaLink="false">c53925bbd83c</guid>
-<pubDate>Tue, 22 Dec 2026 08:44:34 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>The Kyiv Independent · Ukrainian forces struck the Syvash railway bridge and the Henichesk road bridge, which both ultimately connect Russian-occupied Kherson Oblast with Crimea, the General Staff and Ukraine&#39;s military intelligence (HUR) confirmed on Dec. · Crimea, Kherson</description>
-</item>
-
-<item>
-<title>[Media] 226 clashes reported on front line in 24 hours, with fighting fiercest in Kostiantynivka sector</title>
-<link>https://www.ukrinform.net/rubric-ato/4197767-226-clashes-reported-on-front-line-in-24-hours-with-fighting-fiercest-in-kostiantynivka-sector.html</link>
-<guid isPermaLink="false">dbc7b25e0a49</guid>
-<pubDate>Tue, 22 Dec 2026 08:43:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · Over the past 24 hours, on 21 December, 226 combat engagements between the Ukrainian Defence Forces and Russian invaders were recorded on the front line, 43 of which took place in the Kostiantynivka sector. · Kostiantynivka</description>
-</item>
-
-<item>
-<title>[Media] Russian drone attack damages critical infrastructure facility in Mykolaiv</title>
-<link>https://www.ukrinform.net/rubric-ato/4197723-russian-drone-attack-damages-critical-infrastructure-facility-in-mykolaiv.html</link>
-<guid isPermaLink="false">08942f36b48b</guid>
-<pubDate>Tue, 22 Dec 2026 08:27:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · In Mykolaiv, a critical infrastructure facility was damaged as a result of a Russian drone attack on 21 December. · Mykolaiv</description>
-</item>
-
-<item>
-<title>[Media] U.S. Congress Proposes Sale of 100 F-16 Fighter Jets to Ukraine</title>
-<link>https://militarnyi.com/en/news/us-congress-proposes-sale-of-100-f-16-fighter-jets-to-ukraine/</link>
-<guid isPermaLink="false">7b972beca9ad</guid>
-<pubDate>Tue, 22 Dec 2026 07:30:29 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · The fighter jets are intended to strengthen Ukraine’s air defense and protect critical infrastructure from Russian attacks.</description>
-</item>
-
-<item>
-<title>[Media] Russian forces attack Dnipropetrovsk region more than 10 times since evening, killing one and injuring one</title>
-<link>https://www.ukrinform.net/rubric-ato/4197721-russian-forces-attack-dnipropetrovsk-region-more-than-10-times-since-evening-killing-one-and-injuring-one.html</link>
-<guid isPermaLink="false">7c210a509339</guid>
-<pubDate>Tue, 22 Dec 2026 07:27:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Since the evening of 21 December, Russian invaders have attacked the Dnipropetrovsk region more than 10 times; one person has been killed and another injured. · Dnipropetrovsk oblast</description>
-</item>
-
-<item>
-<title>[Media] Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast</title>
-<link>https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/</link>
-<guid isPermaLink="false">442e4d0292f4</guid>
-<pubDate>Tue, 22 Dec 2026 06:54:38 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · Russian forces also launched 154 drones at Ukraine overnight on Dec. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 226 combat clashes · 139 guided aerial bombs dropped · 3,832 kamikaze drones used · 1,790 shellings</title>
-<link>https://t.me/GeneralStaffZSU/43253</link>
-<guid isPermaLink="false">c65f2cf16bf3</guid>
-<pubDate>Tue, 22 Dec 2026 06:50:52 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Вільшанка</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
-<guid isPermaLink="false">84dd8bef7310</guid>
-<pubDate>Tue, 22 Dec 2026 06:48:47 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Russian equipment losses)</description>
-</item>
-
-<item>
-<title>[Media] Russian mass attack on Zaporizhzhia injures 25 people</title>
-<link>https://www.ukrinform.net/rubric-ato/4197679-russian-mass-attack-on-zaporizhzhia-injures-25-people.html</link>
-<guid isPermaLink="false">b7d27e6e7110</guid>
-<pubDate>Tue, 22 Dec 2026 06:35:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · In Zaporizhzhia, 25 people were injured as a result of a massive Russian attack; fires broke out in the city, and buildings and cars were damaged. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В оккупированном Геническе ВСУ ударили по мосту, обеспечивающему альтернативный выход с материка в Крым, — Сальдо Назначенный Россией «глава» оккупированной части Херсонской области Влад</title>
-<link>https://t.me/astrapress/134570</link>
-<guid isPermaLink="false">0ac463586b4c</guid>
-<pubDate>Tue, 22 Dec 2026 06:32:38 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea, Kherson, Krasnodar krai</description>
-</item>
-
-<item>
-<title>[Media] General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022</title>
-<link>https://kyivindependent.com/general-staff-russia-has-lost-1-700-473-troops-in-ukraine-since-feb-24-2022/</link>
-<guid isPermaLink="false">2599c2575d30</guid>
-<pubDate>Tue, 22 Dec 2026 06:13:44 +0000</pubDate>
-<category>Claimed losses</category>
-<description>The Kyiv Independent · The number includes 1,899 casualties that Russian forces suffered over the past day.</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 154 launched · 114 intercepted · 19 impact locations</title>
-<link>https://t.me/kpszsu/106931</link>
-<guid isPermaLink="false">5b2af240db29</guid>
-<pubDate>Tue, 22 Dec 2026 05:59:44 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Air Force of Ukraine · Oryol, Millerovo, Shatalovo, Bryansk, Hvardiiske (Crimea)</description>
 </item>
 
 </channel>

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-24T00:26:53+00:00",
+ "generated_at": "2026-12-24T08:56:16+00:00",
  "events": [
   {
    "date": "2026-12-23",
@@ -1828,7 +1828,7 @@
    "lang": "en",
    "extraction": "rules",
    "also_reported_by": [],
-   "published": "2026-12-23T21:18:23+00:00",
+   "published": "2026-12-23T21:18:00+00:00",
    "source_tier": "media",
    "corrected": null,
    "quote_en": null,
