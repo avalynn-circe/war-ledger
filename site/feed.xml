@@ -6,7 +6,70 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 23:00:21 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:14:16 +0000</lastBuildDate>
+
+<item>
+<title>[Unconfirmed] ФСБ заявила, что предотвратила в Москве подрыв автомобиля у дома высокопоставленного военного ФСБ распространила пресс-релиз о том, что сорвала в Москве покушение на высокопоставленного </title>
+<link>https://t.me/astrapress/134859</link>
+<guid isPermaLink="false">16871eeca624</guid>
+<pubDate>Fri, 25 Dec 2026 06:06:41 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Moscow, Perm krai, Tatarstan, Krasnodar krai, St Petersburg</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 101 combat clashes · 4,033 kamikaze drones used · 665 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43275</link>
+<guid isPermaLink="false">344d15a384c8</guid>
+<pubDate>Fri, 25 Dec 2026 06:06:10 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Kyiv sets up resilience centres in areas left without heating by infrastructure damage</title>
+<link>https://www.ukrinform.net/rubric-defense/4198736-kyiv-sets-up-resilience-centres-in-areas-left-without-heating-by-infrastructure-damage.html</link>
+<guid isPermaLink="false">6417f047c9cc</guid>
+<pubDate>Fri, 25 Dec 2026 05:33:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Resilience centres are being set up in several districts of Kyiv where, following enemy attacks and damage to critical infrastructure, there is no heating supply. · Kyiv</description>
+</item>
+
+<item>
+<title>[Media] 99 clashes reported on front line, with Kostiantynivka and Pokrovsk sectors remaining hottest despite ceasefire</title>
+<link>https://www.ukrinform.net/rubric-ato/4198718-99-clashes-reported-on-front-line-with-kostiantynivka-and-pokrovsk-sectors-remaining-hottest-despite-ceasefire.html</link>
+<guid isPermaLink="false">629cc6481f08</guid>
+<pubDate>Fri, 25 Dec 2026 04:36:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · There have been 99 combat engagements on the front line, with more than 20 enemy attacks repelled by the Defence Forces in the Pokrovsk and Kostiantynivka sectors. · Kostiantynivka, Pokrovsk</description>
+</item>
+
+<item>
+<title>[Media] Shooting down Russian targets over Ukraine would not constitute entry into war – Ukraine’s Ambassador to Poland</title>
+<link>https://www.ukrinform.net/rubric-polytics/4198627-shooting-down-russian-targets-over-ukraine-would-not-constitute-entry-into-war-ukraines-ambassador-to-poland.html</link>
+<guid isPermaLink="false">22095969ba9c</guid>
+<pubDate>Fri, 25 Dec 2026 03:32:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · Ukraine proposed back in 2024 that Poland consider shooting down Russian missiles and drones over Ukrainian territory.</description>
+</item>
+
+<item>
+<title>[Media] Moldova’s President launches fundraiser to support Ukrainians</title>
+<link>https://www.ukrinform.net/rubric-polytics/4198603-moldovas-president-launches-fundraiser-to-support-ukrainians.html</link>
+<guid isPermaLink="false">4f62d684cb86</guid>
+<pubDate>Fri, 25 Dec 2026 02:26:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Moldovan President Maia Sandu has announced the launch of a fundraising campaign to support Ukrainians affected by Russian attacks on cities and energy infrastructure.</description>
+</item>
+
+<item>
+<title>[Media] President receives credentials from ambassadors of Israel, Japan, Kenya and San Marino</title>
+<link>https://www.ukrinform.net/rubric-polytics/4198575-president-receives-credentials-from-ambassadors-of-israel-japan-kenya-and-san-marino.html</link>
+<guid isPermaLink="false">873d94ecf894</guid>
+<pubDate>Fri, 25 Dec 2026 00:26:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · The new Ambassador of the State of Israel to Ukraine, Roi Rosenblit, presented his credentials to President Volodymyr Zelensky. · Kyiv</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1293,69 +1356,6 @@
 <pubDate>Tue, 22 Dec 2026 14:54:33 +0000</pubDate>
 <category>Logistics and supply</category>
 <description>Militarnyi · According to preliminary reports, there were no fatalities or injuries. · Dnipro</description>
-</item>
-
-<item>
-<title>[Media] Slovakia Plans to Procure 40 Turkish Sungur MANPADS Instead of Polish Piorun Systems</title>
-<link>https://militarnyi.com/en/news/slovakia-plans-to-procure-40-turkish-sungur-manpads-instead-of-polish-piorun-systems/</link>
-<guid isPermaLink="false">772cda64f6cd</guid>
-<pubDate>Tue, 22 Dec 2026 14:50:01 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · The Turkish offer proved more favorable than the Polish one and includes a more modern technical solution.</description>
-</item>
-
-<item>
-<title>[Media] US lawmakers call for selling 100 F-16s to Ukraine by 2030</title>
-<link>https://kyivindependent.com/us-lawmakers-urge-selling-100-f-16s-to-ukraine-by-2030/</link>
-<guid isPermaLink="false">a241b73e8b08</guid>
-<pubDate>Tue, 22 Dec 2026 14:35:21 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>The Kyiv Independent · The first 16 F-16 jets could be delivered to Ukraine as early as next year, according to a letter from a bipartisan group of U.S.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Грузии основателя «Бессмертного войска» приговорили к 10 годам за шпионаж Тбилисский городской суд приговорил к десяти годам лишения свободы Гулбаата Рцхиладзе, основателя движения «Бе</title>
-<link>https://t.me/astrapress/134629</link>
-<guid isPermaLink="false">10a4feeee16d</guid>
-<pubDate>Tue, 22 Dec 2026 14:30:01 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Moscow</description>
-</item>
-
-<item>
-<title>[Media] Poland Ordered 2,000 K-Crusher Interceptor Drones as Part of the Mały Łowik System</title>
-<link>https://militarnyi.com/en/news/poland-ordered-2000-k-crusher-interceptor-drones-as-part-of-the-maly-lowik-system/</link>
-<guid isPermaLink="false">ab4389625160</guid>
-<pubDate>Tue, 22 Dec 2026 13:57:08 +0000</pubDate>
-<category>Air defence</category>
-<description>Militarnyi · The Polish Mały Łowik system combines compact interceptor drones, handheld launchers, and autonomous target guidance.</description>
-</item>
-
-<item>
-<title>[Media] Saudi Arabia May Spend $12 Billion to Track Ballistic Missile Launches</title>
-<link>https://militarnyi.com/en/news/saudi-arabia-may-spend-12-billion-to-track-ballistic-missile-launches/</link>
-<guid isPermaLink="false">9ff8fc534dd0</guid>
-<pubDate>Tue, 22 Dec 2026 13:35:14 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Militarnyi · Along with the satellites, Saudi Arabia plans to acquire ground control stations and secure communications equipment.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Германия допустила возможность окончания российско-украинской войны весной 2027 года Канцлер Германии Фридрих Мерц в интервью подкасту Machtwechsel издания Die Welt заявил, что весной 20</title>
-<link>https://t.me/astrapress/134626</link>
-<guid isPermaLink="false">2eb254ad7efc</guid>
-<pubDate>Tue, 22 Dec 2026 13:30:52 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Moscow</description>
-</item>
-
-<item>
-<title>[Media] Drone debris falls on grounds of student dormitory in Kyiv</title>
-<link>https://www.ukrinform.net/rubric-ato/4197920-drone-debris-falls-on-grounds-of-student-dormitory-in-kyiv.html</link>
-<guid isPermaLink="false">0f51cda997dd</guid>
-<pubDate>Tue, 22 Dec 2026 13:28:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · In the Holosiivskyi district of Kyiv, debris from a Russian drone fell onto the grounds of an educational institution’s hall of residence. · Kyiv</description>
 </item>
 
 </channel>
