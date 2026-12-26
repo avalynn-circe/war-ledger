@@ -6,7 +6,52 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 19:54:53 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:08:04 +0000</lastBuildDate>
+
+<item>
+<title>[Media] Youth and Sports Ministry opens exhibition on sports facilities destroyed by Russian attacks</title>
+<link>https://www.ukrinform.net/rubric-vidbudova/4198817-youth-and-sports-ministry-opens-exhibition-on-sports-facilities-destroyed-by-russian-attacks.html</link>
+<guid isPermaLink="false">553da3f68806</guid>
+<pubDate>Fri, 25 Dec 2026 23:30:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · The Ministry of Youth and Sports of Ukraine has opened an exhibition dedicated to the country&#39;s sports facilities destroyed by Russian aggression.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Рейсовый автобус и фура столкнулись под Воронежем.</title>
+<link>https://t.me/astrapress/134906</link>
+<guid isPermaLink="false">53899747e3dc</guid>
+<pubDate>Fri, 25 Dec 2026 23:12:08 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Voronezh oblast</description>
+</item>
+
+<item>
+<title>[Media] Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends</title>
+<link>https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/</link>
+<guid isPermaLink="false">43fbd5e8654c</guid>
+<pubDate>Fri, 25 Dec 2026 22:21:48 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>The Kyiv Independent · The attacks come just one hour after a Christmas ceasefire negotiated by the U.S. · Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Power outage schedules to be in effect in most Ukrainian regions on Saturday</title>
+<link>https://www.ukrinform.net/rubric-economy/4198991-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-saturday.html</link>
+<guid isPermaLink="false">526bb2edc5ff</guid>
+<pubDate>Fri, 25 Dec 2026 20:58:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Hourly power outage schedules will be in effect in most regions of Ukraine on Saturday, December 26.</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks damage over 200 apartment buildings in Zaporizhzhia in one week – PM Koretsky</title>
+<link>https://www.ukrinform.net/rubric-vidbudova/4198987-russian-attacks-damage-over-200-apartment-buildings-in-zaporizhzhia-in-one-week-pm-koretsky.html</link>
+<guid isPermaLink="false">f80861a0127a</guid>
+<pubDate>Fri, 25 Dec 2026 20:32:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Prime Minister of Ukraine Sergii Koretsky inspected residential buildings in Zaporizhzhia that were damaged by Russian attacks. · Zaporizhzhia</description>
+</item>
 
 <item>
 <title>[Unconfirmed] В Запорожской области российские дроны атаковали автомобиль с эвакуировавшимися гражданскими.</title>
@@ -1311,51 +1356,6 @@
 <pubDate>Wed, 23 Dec 2026 07:35:32 +0000</pubDate>
 <category>Air attacks on Ukraine</category>
 <description>Militarnyi · Kyiv and the surrounding region were targeted by a multi-type missile strike, including supersonic anti-ship missiles launched from strategic bombers. · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] До двух возросло число погибших в результате российской атаки в Киеве, еще 18 пострадали, — ГСЧС «Количество погибших увеличилось до 2 человек, еще 18 пострадали в результате российской </title>
-<link>https://t.me/astrapress/134696</link>
-<guid isPermaLink="false">357056f66ec3</guid>
-<pubDate>Wed, 23 Dec 2026 07:35:02 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russian strike on Zaporizhzhia this morning injures one person</title>
-<link>https://www.ukrinform.net/rubric-ato/4198080-russian-strike-on-zaporizhzhia-this-morning-injures-one-person.html</link>
-<guid isPermaLink="false">9d059265e19d</guid>
-<pubDate>Wed, 23 Dec 2026 07:27:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · A woman has been injured in Zaporizhzhia following a morning attack by Russian troops. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Russian missile attack on Kyiv kills two and injures 18, death toll rises</title>
-<link>https://www.ukrinform.net/rubric-ato/4198078-russian-missile-attack-on-kyiv-kills-two-and-injures-18-death-toll-rises.html</link>
-<guid isPermaLink="false">2763eaafb691</guid>
-<pubDate>Wed, 23 Dec 2026 06:59:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · In Kyiv, the death toll from the enemy attack has risen to two, with 18 people injured. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russian attack on Odesa damages infrastructure and residential building overnight</title>
-<link>https://www.ukrinform.net/rubric-ato/4198075-russian-attack-on-odesa-damages-infrastructure-and-residential-building-overnight.html</link>
-<guid isPermaLink="false">d3b1f23993a6</guid>
-<pubDate>Wed, 23 Dec 2026 06:35:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · In Odesa, on the night of 23 December, infrastructure and a residential building were damaged as a result of a Russian attack. · Odesa</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 105 combat clashes · 220 guided aerial bombs dropped · 8,941 kamikaze drones used · 2,303 shellings · 22 settlements shelled</title>
-<link>https://t.me/GeneralStaffZSU/43260</link>
-<guid isPermaLink="false">5cf4dd8e1543</guid>
-<pubDate>Wed, 23 Dec 2026 06:21:01 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine · Air strikes on: Сінне, Фотовиж, Піщане, Хотінь · Sumy oblast: Миропілля, Нова Січ, Кіндратівка, Нова Гута, Кореньок, Сопич, Олексіївка, Лужки, Тополі, Уланове, Яструбщина, Sumy oblast: населені пункти Миропілля, Нова Січ, Кіндратівка, Нова Гута, Кореньок, Сопич, Олексіївка, Лужки, Тополі, Уланове, Яструбщина</description>
 </item>
 
 </channel>

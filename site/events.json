@@ -1,6 +1,99 @@
 {
- "generated_at": "2026-12-25 19:54",
+ "generated_at": "2026-12-26 00:08",
  "days": [
+  {
+   "date": "2026-12-26",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "category": "air_attack",
+     "source_id": "kyivindependent",
+     "source_name": "The Kyiv Independent",
+     "source_side": "media",
+     "source_url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "quote": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
+     "time": "00:21",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "The attacks come just one hour after a Christmas ceasefire negotiated by the U.S.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Kyiv"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-25T22:21:48+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "43fbd5e8654c"
+    },
+    {
+     "date": "2026-12-26",
+     "category": "air_attack",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-vidbudova/4198817-youth-and-sports-ministry-opens-exhibition-on-sports-facilities-destroyed-by-russian-attacks.html",
+     "quote": "Youth and Sports Ministry opens exhibition on sports facilities destroyed by Russian attacks",
+     "time": "01:30",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "The Ministry of Youth and Sports of Ukraine has opened an exhibition dedicated to the country's sports facilities destroyed by Russian aggression.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-25T23:30:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "553da3f68806"
+    },
+    {
+     "date": "2026-12-26",
+     "category": "civilian_damage",
+     "source_id": "astra",
+     "source_name": "ASTRA",
+     "source_side": "monitoring",
+     "source_url": "https://t.me/astrapress/134906",
+     "quote": "Рейсовый автобус и фура столкнулись под Воронежем.",
+     "time": "01:12",
+     "actor": "Ukraine",
+     "target": "Russia",
+     "action": "as reported, unconfirmed",
+     "detail": null,
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Voronezh oblast"
+     ],
+     "lang": "ru",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-25T23:12:08+00:00",
+     "source_tier": "unconfirmed",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "53899747e3dc"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "events": [
@@ -554,7 +647,12 @@
      ],
      "lang": "ru",
      "extraction": "rules",
-     "also_reported_by": [],
+     "also_reported_by": [
+      {
+       "name": "ASTRA",
+       "url": "https://t.me/astrapress/134900"
+      }
+     ],
      "published": "2026-12-25T19:45:39+00:00",
      "source_tier": "unconfirmed",
      "corrected": null,
@@ -562,6 +660,36 @@
      "detail_en": null,
      "locations_en": null,
      "id": "568dbd0638aa"
+    },
+    {
+     "date": "2026-12-25",
+     "category": "civilian_damage",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-vidbudova/4198987-russian-attacks-damage-over-200-apartment-buildings-in-zaporizhzhia-in-one-week-pm-koretsky.html",
+     "quote": "Russian attacks damage over 200 apartment buildings in Zaporizhzhia in one week – PM Koretsky",
+     "time": "22:32",
+     "actor": "Russia",
+     "target": "Ukraine",
+     "action": null,
+     "detail": "Prime Minister of Ukraine Sergii Koretsky inspected residential buildings in Zaporizhzhia that were damaged by Russian attacks.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [
+      "Zaporizhzhia"
+     ],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-25T20:32:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "f80861a0127a"
     },
     {
      "date": "2026-12-25",
@@ -1675,6 +1803,34 @@
      "detail_en": null,
      "locations_en": null,
      "id": "fc202eded3e7"
+    },
+    {
+     "date": "2026-12-25",
+     "category": "infrastructure",
+     "source_id": "ukrinform",
+     "source_name": "Ukrinform",
+     "source_side": "media",
+     "source_url": "https://www.ukrinform.net/rubric-economy/4198991-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-saturday.html",
+     "quote": "Power outage schedules to be in effect in most Ukrainian regions on Saturday",
+     "time": "22:58",
+     "actor": null,
+     "target": null,
+     "action": null,
+     "detail": "Hourly power outage schedules will be in effect in most regions of Ukraine on Saturday, December 26.",
+     "weapons": [],
+     "counts": {},
+     "breakdown": [],
+     "locations": [],
+     "lang": "en",
+     "extraction": "rules",
+     "also_reported_by": [],
+     "published": "2026-12-25T20:58:00+00:00",
+     "source_tier": "media",
+     "corrected": null,
+     "quote_en": null,
+     "detail_en": null,
+     "locations_en": null,
+     "id": "526bb2edc5ff"
     }
    ]
   },
