@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-26T23:43:27+00:00",
+ "events": [
+  {
+   "date": "2026-12-27",
+   "category": "losses_claimed",
+   "source_id": "oryx_ukraine",
+   "source_name": "Oryx (Ukrainian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+   "quote": "Ukraine - 12490, of which: destroyed: 9856, damaged: 735, abandoned: 695, captured: 1204",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Ukraine",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 12490,
+    "destroyed": 9856,
+    "damaged": 735,
+    "abandoned": 695,
+    "captured": 1204
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 1480
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 570
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 1631
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 1503
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 1023
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 2267
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 105
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 305
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 19
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 37
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 310
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1023
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 140
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 8
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 51
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 179
+    },
+    {
+     "label": "Radars And Communications Equipment",
+     "count": 152
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 12
+    },
+    {
+     "label": "Aircraft",
+     "count": 122
+    },
+    {
+     "label": "Helicopters",
+     "count": 59
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 29
+    },
+    {
+     "label": "Naval Ships",
+     "count": 44
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 1421
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-26T23:43:23.548239+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "f0b77276881d"
+  }
+ ]
+}

@@ -6,7 +6,79 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:55:05 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 23:43:27 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">f0b77276881d</guid>
+<pubDate>Sat, 26 Dec 2026 23:43:23 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] До 6 возросло число пострадавших в результате российской атаки в Запорожье, среди них — ребенок, еще один человек погиб, — ОВА «Количество раненых в результате российского удара по Хорти</title>
+<link>https://t.me/astrapress/135003</link>
+<guid isPermaLink="false">42eb1039d015</guid>
+<pubDate>Sat, 26 Dec 2026 21:33:46 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
+<link>https://t.me/DeepStateUA/24329</link>
+<guid isPermaLink="false">3f747d325e55</guid>
+<pubDate>Sat, 26 Dec 2026 21:15:08 +0000</pubDate>
+<category>Front line changes</category>
+<description>DeepState · Білогір&#39;я</description>
+</item>
+
+<item>
+<title>[Unconfirmed] США перебросили во Флориду не менее 16 самолетов-заправщиков на фоне подготовки к возможной военной операции против Кубы.</title>
+<link>https://t.me/astrapress/134997</link>
+<guid isPermaLink="false">c68173804a6b</guid>
+<pubDate>Sat, 26 Dec 2026 20:06:16 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Tatarstan</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 130 combat clashes · 164 guided aerial bombs dropped · 3,200 kamikaze drones used · 1,250 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43293</link>
+<guid isPermaLink="false">701a98e3fc21</guid>
+<pubDate>Sat, 26 Dec 2026 20:01:28 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Unconfirmed] ВС РФ ударили по жилой многоэтажке в Запорожье, — ОВА «Враг атаковал многоэтажный дом в Хортицком районе Запорожья.</title>
+<link>https://t.me/astrapress/134996</link>
+<guid isPermaLink="false">c753b961682a</guid>
+<pubDate>Sat, 26 Dec 2026 19:55:32 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] Three trucks catch fire, house damaged in Russian attack on Kyiv region</title>
+<link>https://www.ukrinform.net/rubric-ato/4199202-three-trucks-catch-fire-house-damaged-in-russian-attack-on-kyiv-region.html</link>
+<guid isPermaLink="false">1beb5a58940a</guid>
+<pubDate>Sat, 26 Dec 2026 19:23:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · A Russian drone attack on Kyiv region’s Bucha district sparked fires in three trucks. · Kyiv</description>
+</item>
+
+<item>
+<title>[State claim] Главное за день ❗️ В период действия режима прекращения огня в зоне спецоперации зафиксировано 5924 случая нарушения перемирия украинской стороной.</title>
+<link>https://t.me/mod_russia/70310</link>
+<guid isPermaLink="false">a55a9d6b6af0</guid>
+<pubDate>Sat, 26 Dec 2026 19:12:32 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1284,78 +1356,6 @@
 <pubDate>Thu, 24 Dec 2026 03:25:00 +0000</pubDate>
 <category>Air attacks on Ukraine</category>
 <description>Ukrinform · President Volodymyr Zelensky has briefed Pope Leo XIV by phone on the impact of Russia’s attacks on Ukraine in the run-up to Christmas.</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Зеленский предупреждал Трампа о том, что РФ готовит массированный ракетный удар по Украине и призвал его вмешаться, — Axios Президент Украины Владимир Зеленский в интервью Axios рассказа</title>
-<link>https://t.me/astrapress/134809</link>
-<guid isPermaLink="false">03800ad1f706</guid>
-<pubDate>Thu, 24 Dec 2026 01:27:17 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] «Яндекс Карты» скрыли военные объекты по всей России с помощью «фейковых» лесов и полей, — The New York Times Журналисты The New York Times сравнивали снимки российских военных объектов </title>
-<link>https://t.me/astrapress/134807</link>
-<guid isPermaLink="false">5399cbd2b90f</guid>
-<pubDate>Thu, 24 Dec 2026 00:26:18 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Saratov oblast, Moscow, St Petersburg, Ryazan oblast</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
-<link>https://t.me/DeepStateUA/24314</link>
-<guid isPermaLink="false">605fcf8cbd84</guid>
-<pubDate>Wed, 23 Dec 2026 23:50:07 +0000</pubDate>
-<category>Front line changes</category>
-<description>DeepState · Білогір&#39;я</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Ростове-на-Дону во время атаки БПЛА загорелась заправка «Донрегионгаз», — OSINT-анализ ASTRA Губернатор Ростовской области об отражении воздушной атаки объявил около 22:00.</title>
-<link>https://t.me/astrapress/134805</link>
-<guid isPermaLink="false">fa54a4a11d0d</guid>
-<pubDate>Wed, 23 Dec 2026 22:35:38 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Media] France condemns Russian strikes on Ukraine, says they reveal Moscow’s lack of willingness to negotiate in good faith</title>
-<link>https://www.ukrinform.net/rubric-polytics/4198355-france-condemns-russian-strikes-on-ukraine-says-they-reveal-moscows-lack-of-willingness-to-negotiate-in-good-faith.html</link>
-<guid isPermaLink="false">554d2089d5ba</guid>
-<pubDate>Wed, 23 Dec 2026 22:33:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · France has condemned Russia’s massive attacks on Ukraine overnight on December 23, saying they are further evidence that Moscow has no intention of engaging in good-faith negotiations to end its war of aggression. · Moscow</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В результате атаки на Ростовскую область есть пострадавшие, — губернатор региона «Продолжается массированная вражеская атака на наш регион.</title>
-<link>https://t.me/astrapress/134798</link>
-<guid isPermaLink="false">723fda9177e3</guid>
-<pubDate>Wed, 23 Dec 2026 21:54:43 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Media] Photograph of Ukrainian boy injured in Russian attack on Vinnytsia named UNICEF’s Photo of Year in Germany</title>
-<link>https://www.ukrinform.net/rubric-society/4198087-photograph-of-ukrainian-boy-injured-in-russian-attack-on-vinnytsia-named-unicefs-photo-of-year-in-germany.html</link>
-<guid isPermaLink="false">0939fdacf625</guid>
-<pubDate>Wed, 23 Dec 2026 21:29:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · The German Committee for the United Nations Children’s Fund (UNICEF) has named a portrait of ten-year-old Ukrainian Roman Oleksiv as the best photograph of 2026. · Vinnytsia</description>
-</item>
-
-<item>
-<title>[Media] War update: 123 Clashes along front line, Ukrainian forces repel 16 attacks on Pokrovsk axis</title>
-<link>https://www.ukrinform.net/rubric-ato/4198402-war-update-123-clashes-along-front-line-ukrainian-forces-repel-16-attacks-on-pokrovsk-axis.html</link>
-<guid isPermaLink="false">a048df12f728</guid>
-<pubDate>Wed, 23 Dec 2026 21:18:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · A total of 123 combat engagements between Ukraine’s Defense Forces and Russian troops were recorded along the front line on December 23, with the heaviest fighting continuing on the Pokrovsk axis. · Pokrovsk</description>
 </item>
 
 </channel>
