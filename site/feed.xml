@@ -6,7 +6,97 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:08:04 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:02:05 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">f0b77276881d</guid>
+<pubDate>Sat, 26 Dec 2026 06:02:03 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">84dd8bef7310</guid>
+<pubDate>Sat, 26 Dec 2026 06:02:02 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Russian air attack damages residential area in Vinnytsia</title>
+<link>https://www.ukrinform.net/rubric-ato/4199024-russian-air-attack-damages-residential-area-in-vinnytsia.html</link>
+<guid isPermaLink="false">862dece8b456</guid>
+<pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · A residential area in one of Vinnytsia&#39;s neighborhoods has been damaged in a Russian air attack. · Vinnytsia</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Минобороны РФ: силы ПВО за ночь сбили 87 украинских БПЛА Дроны сбили над территориями Астраханской, Белгородской, Брянской, Воронежской, Саратовской, Нижегородской, Пензенской, Ростовско</title>
+<link>https://t.me/astrapress/134920</link>
+<guid isPermaLink="false">f244f4a0a2a4</guid>
+<pubDate>Sat, 26 Dec 2026 05:45:37 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Astrakhan oblast, Belgorod oblast, Bryansk oblast, Voronezh oblast, Saratov oblast, Nizhny Novgorod oblast</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 87 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/70292</link>
+<guid isPermaLink="false">fd55911a51e3</guid>
+<pubDate>Sat, 26 Dec 2026 05:42:01 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Astrakhan oblast, Belgorod oblast, Bryansk oblast, Voronezh oblast, Saratov oblast, Nizhny Novgorod oblast, Penza oblast, Rostov oblast, Chuvashia, Mari El, Crimea</description>
+</item>
+
+<item>
+<title>[Media] At least 11 injured in Russian missile attack on Kyiv, water supply disrupted in several districts</title>
+<link>https://www.ukrinform.net/rubric-ato/4199020-at-least-11-injured-in-russian-missile-attack-on-kyiv-water-supply-disrupted-in-several-districts.html</link>
+<guid isPermaLink="false">95b7fe085835</guid>
+<pubDate>Sat, 26 Dec 2026 05:18:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · At least 11 people have been injured in a Russian missile attack on Kyiv, while several districts are without water following a strike on an infrastructure facility. · Kyiv</description>
+</item>
+
+<item>
+<title>[State claim] ❗️ С окончанием действия режима прекращения огня Вооруженные Силы Российской Федерации сегодня ночью нанесли групповой удар высокоточным оружием наземного базирования.</title>
+<link>https://t.me/mod_russia/70291</link>
+<guid isPermaLink="false">b9fc09b23d6c</guid>
+<pubDate>Sat, 26 Dec 2026 04:53:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ministry of Defence of Russia</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Профинансировала терроризм на 173 рубля.</title>
+<link>https://t.me/astrapress/134919</link>
+<guid isPermaLink="false">3c1350be5583</guid>
+<pubDate>Sat, 26 Dec 2026 04:46:43 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Ryazan oblast</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Сразу после окончания «Рождественского перемирия» ВС РФ атаковали Киев баллистикой Мэр украинской столицы Виталий Кличко сообщил, что удары пришлись по энергообъектам города.</title>
+<link>https://t.me/astrapress/134913</link>
+<guid isPermaLink="false">733281f609ca</guid>
+<pubDate>Sat, 26 Dec 2026 03:41:32 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>ASTRA · Kyiv</description>
+</item>
+
+<item>
+<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область около 50 БПЛА уничтожены в городе Каменске-Шахтинском, а также в 6 районах области: Чертковском, Миллеровском, Тарас</title>
+<link>https://t.me/Yuri_Slusar/8350</link>
+<guid isPermaLink="false">df6a35c8e421</guid>
+<pubDate>Sat, 26 Dec 2026 03:30:17 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
 
 <item>
 <title>[Media] Youth and Sports Ministry opens exhibition on sports facilities destroyed by Russian attacks</title>
@@ -18,20 +108,20 @@
 </item>
 
 <item>
-<title>[Unconfirmed] Рейсовый автобус и фура столкнулись под Воронежем.</title>
+<title>[Unconfirmed] Из-за гололеда рейсовый автобус и фура столкнулись под Воронежем.</title>
 <link>https://t.me/astrapress/134906</link>
-<guid isPermaLink="false">53899747e3dc</guid>
+<guid isPermaLink="false">bbd97950220b</guid>
 <pubDate>Fri, 25 Dec 2026 23:12:08 +0000</pubDate>
 <category>Civilian damage</category>
 <description>ASTRA · Voronezh oblast</description>
 </item>
 
 <item>
-<title>[Media] Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends</title>
+<title>[Media] 11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends</title>
 <link>https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/</link>
-<guid isPermaLink="false">43fbd5e8654c</guid>
+<guid isPermaLink="false">bf9dfa6f374a</guid>
 <pubDate>Fri, 25 Dec 2026 22:21:48 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
+<category>Civilian damage</category>
 <description>The Kyiv Independent · The attacks come just one hour after a Christmas ceasefire negotiated by the U.S. · Kyiv</description>
 </item>
 
@@ -1266,96 +1356,6 @@
 <pubDate>Wed, 23 Dec 2026 09:33:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · Fourteen people have been injured in a combined missile and drone attack on Kyiv since midnight on Wednesday, December 23. · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] ВС РФ атакуют мосты в Киеве, движение по ним перекрыто, семь человек пострадали «Взрывы в столице.</title>
-<link>https://t.me/astrapress/134702</link>
-<guid isPermaLink="false">14fc37000584</guid>
-<pubDate>Wed, 23 Dec 2026 09:22:10 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Ленинградской области объявили ракетную опасность, в Тихвинском районе губернатор давал указание включить сирены «Внимание, объявлена ракетная опасность.</title>
-<link>https://t.me/astrapress/134701</link>
-<guid isPermaLink="false">4841e56ea610</guid>
-<pubDate>Wed, 23 Dec 2026 09:04:46 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Leningrad oblast, Tatarstan, St Petersburg</description>
-</item>
-
-<item>
-<title>[Media] Kyiv under ballistic missile attack as Russians target Northern Bridge, mayor says</title>
-<link>https://www.ukrinform.net/rubric-ato/4198099-kyiv-under-ballistic-missile-attack-as-russians-target-northern-bridge-mayor-says.html</link>
-<guid isPermaLink="false">9b23f820c18b</guid>
-<pubDate>Wed, 23 Dec 2026 08:58:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · Russian forces are once again attacking Kyiv with ballistic missiles. · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Энергетики в Киеве восстановили электроснабжение для 360 000 семей после массированной атаки, — ДТЭК «Враг повредил энергетические объекты.</title>
-<link>https://t.me/astrapress/134700</link>
-<guid isPermaLink="false">9ad3d796ffeb</guid>
-<pubDate>Wed, 23 Dec 2026 08:46:42 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Зеленский: со вчерашнего дня Россия атаковала Украину почти 30 ракетами и более 140 БПЛА «К сожалению, массированные удары по Украине продолжаются – атаки осуществляются волнами, фактиче</title>
-<link>https://t.me/astrapress/134699</link>
-<guid isPermaLink="false">e4af0236bd8d</guid>
-<pubDate>Wed, 23 Dec 2026 08:35:26 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kyiv, Zaporizhzhia, Poltava, Cherkasy</description>
-</item>
-
-<item>
-<title>[Media] Russian drone strike damages civilian infrastructure in Vinnytsia</title>
-<link>https://www.ukrinform.net/rubric-ato/4198095-russian-drone-strike-damages-civilian-infrastructure-in-vinnytsia.html</link>
-<guid isPermaLink="false">971fde1dd34d</guid>
-<pubDate>Wed, 23 Dec 2026 08:28:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Civilian infrastructure has been damaged in Vinnytsia as a result of a Russian drone attack. · Vinnytsia</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Один человек погиб, еще один ранен в результате российской утренней атаки в Запорожье, — ОВА «Один человек погиб, еще один ранен – уточнены последствия утренней российской атаки на Запор</title>
-<link>https://t.me/astrapress/134698</link>
-<guid isPermaLink="false">6f0c1a84e03c</guid>
-<pubDate>Wed, 23 Dec 2026 08:15:02 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Western Intelligence Suspects Russian Drone Attack Behind Explosions Near Belgrade</title>
-<link>https://militarnyi.com/en/news/western-intelligence-suspects-russian-drone-attack-behind-explosions-near-belgrade/</link>
-<guid isPermaLink="false">6860280b4cf5</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:58 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Militarnyi · Drones reportedly attacked a Serbian ammunition factory on Russia’s orders.</description>
-</item>
-
-<item>
-<title>[Media] Russian night attack on Dnipropetrovsk region kills one and injures another</title>
-<link>https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html</link>
-<guid isPermaLink="false">cabdffe7e7a9</guid>
-<pubDate>Wed, 23 Dec 2026 07:58:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · In the Dnipropetrovsk region, one person was killed and another injured as a result of a Russian attack on the night of 23 December. · Dnipropetrovsk oblast</description>
-</item>
-
-<item>
-<title>[Media] Russia Attacks Kyiv with Kh-22/Kh-32 Supersonic and Zircon Hypersonic Missiles</title>
-<link>https://militarnyi.com/en/news/russia-attacks-kyiv-with-kh-22kh-32-supersonic-and-zircon-hypersonic-missiles/</link>
-<guid isPermaLink="false">b58ca2a897a0</guid>
-<pubDate>Wed, 23 Dec 2026 07:35:32 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Militarnyi · Kyiv and the surrounding region were targeted by a multi-type missile strike, including supersonic anti-ship missiles launched from strategic bombers. · Kyiv</description>
 </item>
 
 </channel>
