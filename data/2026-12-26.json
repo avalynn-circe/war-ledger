@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-27T05:53:31+00:00",
+ "generated_at": "2026-12-27T13:28:12+00:00",
  "events": [
   {
    "date": "2026-12-26",
@@ -2173,7 +2173,7 @@
    "source_name": "Militarnyi",
    "source_side": "media",
    "source_url": "https://militarnyi.com/en/news/diplomats-leave-cuba-as-us-moves-warships-near-island/",
-   "quote": "Diplomats Leave Cuba as U.S. Moves Warships Near Island",
+   "quote": "US Navy Warships Spotted Off Cuba as Diplomats Leave the Island",
    "time": "14:24",
    "actor": null,
    "target": null,
@@ -2192,7 +2192,7 @@
    "quote_en": null,
    "detail_en": null,
    "locations_en": null,
-   "id": "b0d6d3a0ee13"
+   "id": "4040ce4190ba"
   },
   {
    "date": "2026-12-26",
