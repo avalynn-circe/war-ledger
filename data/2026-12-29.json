@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T03:01:10+00:00",
+ "events": [
+  {
+   "date": "2026-12-29",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135199",
+   "quote": "Военный суд РФ осудил трех жителей оккупированного Бердянска по обвинениям в «терроризме» на сроки от 23 лет до пожизненного 25-летний Дамиан Омельяненко приговорен к 25 годам колонии строгого режима, его друг, 28-летний Артур Шашенок — к 23 годам, 46-летнему Алексею Макаренко суд назначил пожизненное лишение свободы.",
+   "time": "04:10",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [
+    {
+     "name": "Reconnaissance UAV (Orlan/Zala/Supercam)"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Tatarstan"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-29T02:10:40+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "50ad746ac2f9"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "civilian_damage",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/russian-drone-attack-kills-4-civilians-in-kharkiv-oblast/",
+   "quote": "Russian drone attack kills 4 civilians in Kharkiv Oblast",
+   "time": "04:52",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "Two civilian cars traveling along a road caught fire in the attack, killing three men and a woman inside the vehicles.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kharkiv"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-29T02:52:42+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "6393d7b472f6"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135196",
+   "quote": "Следствие не установило, где, с кем и когда политолог Александр Кынев якобы забрал наркотики из тайника в Москве, — адвокат Выдержку из обвинительного заключения опубликовал адвокат политолога Михаил Бирюков.",
+   "time": "00:20",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Moscow"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-28T22:20:28+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "8ea1fc26e86f"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "losses_claimed",
+   "source_id": "oryx_russia",
+   "source_name": "Oryx (Russian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+   "quote": "Russia - 24404, of which: destroyed: 19353, damaged: 1014, abandoned: 1195, captured: 2842",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Russia",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 24404,
+    "destroyed": 19353,
+    "damaged": 1014,
+    "abandoned": 1195,
+    "captured": 2842
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 4466
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 2443
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 6511
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 761
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 65
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 445
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 323
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 744
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 47
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 184
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 632
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1077
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 654
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 71
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 12
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 471
+    },
+    {
+     "label": "Radars",
+     "count": 144
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 108
+    },
+    {
+     "label": "Aircraft",
+     "count": 210
+    },
+    {
+     "label": "Helicopters",
+     "count": 189
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 26
+    },
+    {
+     "label": "Naval Ships and Submarines",
+     "count": 41
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 4780
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-29T03:01:06.890383+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "84dd8bef7310"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "losses_claimed",
+   "source_id": "oryx_ukraine",
+   "source_name": "Oryx (Ukrainian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+   "quote": "Ukraine - 12490, of which: destroyed: 9856, damaged: 735, abandoned: 695, captured: 1204",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Ukraine",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 12490,
+    "destroyed": 9856,
+    "damaged": 735,
+    "abandoned": 695,
+    "captured": 1204
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 1480
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 570
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 1631
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 1503
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 1023
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 2267
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 105
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 305
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 19
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 37
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 310
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1023
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 140
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 8
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 51
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 179
+    },
+    {
+     "label": "Radars And Communications Equipment",
+     "count": 152
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 12
+    },
+    {
+     "label": "Aircraft",
+     "count": 122
+    },
+    {
+     "label": "Helicopters",
+     "count": 59
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 29
+    },
+    {
+     "label": "Naval Ships",
+     "count": 44
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 1421
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-29T03:01:07.473236+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "f0b77276881d"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "weapons_deliveries",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
+   "quote": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says",
+   "time": "00:01",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "According to Ukraine's military, Russia may be attempting to threaten and coerce detained civilians in an effort to cover up the humanitarian crisis caused by the Russian occupation of the narrow Black Sea peninsula.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Black Sea"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-28T22:01:56+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "eddfab07e44f"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "naval",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-economy/4199575-russian-shadow-fleet-tankers-linger-near-critical-undersea-cable-off-uk-coast-the-telegraph.html",
+   "quote": "Russian shadow fleet tankers linger near critical undersea cable off UK coast – The Telegraph",
+   "time": "02:22",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Russian shadow fleet tankers linger near critical undersea cable off UK coast – The Telegraph Two Russian shadow fleet tankers have been loitering for several days near an undersea communications cable considered critical to the United Kingdom's national security.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-29T00:22:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "9b727207a5f0"
+  }
+ ]
+}
