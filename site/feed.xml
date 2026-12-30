@@ -6,7 +6,106 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:15:38 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 02:45:02 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">f0b77276881d</guid>
+<pubDate>Wed, 30 Dec 2026 02:44:59 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Республике Адыгея, вероятно, поражена авиабаза «Ханская», военный аэродром Минобороны РФ, используемый российской боевой авиацией, — OSINT-анализа ASTRA Беспилотная опасность в регионе</title>
+<link>https://t.me/astrapress/135301</link>
+<guid isPermaLink="false">8495eea1ab4d</guid>
+<pubDate>Wed, 30 Dec 2026 02:36:57 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Krasnodar krai</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Аннексированный Крым под атакой БПЛА, в Севастополе работают ПВО и мобильные огневые группы, — «власти» «По предварительной информации сбито 5 БПЛА в Гагаринском районе и в районе Северн</title>
+<link>https://t.me/astrapress/135300</link>
+<guid isPermaLink="false">fe95e3bf5494</guid>
+<pubDate>Wed, 30 Dec 2026 01:37:17 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Crimea</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Белгородской области при атаках беспилотников пострадали три человека, в том числе спасатель, — оперштаб В Белгороде при детонации беспилотника женщина получила осколочное ранение кист</title>
+<link>https://t.me/astrapress/135296</link>
+<guid isPermaLink="false">c224f4fc2d8f</guid>
+<pubDate>Wed, 30 Dec 2026 01:21:39 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Belgorod oblast</description>
+</item>
+
+<item>
+<title>[Media] Ukrainian missile reportedly strikes southern Russian air base</title>
+<link>https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/</link>
+<guid isPermaLink="false">2a041ec2aa99</guid>
+<pubDate>Wed, 30 Dec 2026 00:58:47 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>The Kyiv Independent · Explosions and a fire broke out at the Khanskaya military air base, according to eyewitness footage published by Ukrainian monitoring channel Exilenova Plus.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] ВС РФ атаковали Киев баллистическими ракетами, — мэр По словам Виталия Кличко, в Днепровском районе зафиксировано попадание в здание заведения соцсферы.</title>
+<link>https://t.me/astrapress/135294</link>
+<guid isPermaLink="false">23bc704f8ea3</guid>
+<pubDate>Wed, 30 Dec 2026 00:43:19 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>ASTRA · Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Sevastopol builds protective “sarcophags” around substations using missile launch containers – social media</title>
+<link>https://www.ukrinform.net/rubric-economy/4199832-sevastopol-builds-protective-sarcophagi-around-substations-using-missile-launch-containers-social-media.html</link>
+<guid isPermaLink="false">e8b65f65e63d</guid>
+<pubDate>Wed, 30 Dec 2026 00:22:00 +0000</pubDate>
+<category>Naval</category>
+<description>Ukrinform · Protective structures dubbed “sarcophags” are being erected around electrical substations in temporarily occupied Sevastopol, with missile transport-and-launch containers reportedly being used as construction materials. · Crimea</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Запорожье в результате удара российского дрона погибла участница Паралимпиады 2004 года, ее муж и две их собаки, — СМИ «Суспільне» сообщает, что супруги погибли 28 декабря, в результат</title>
+<link>https://t.me/astrapress/135292</link>
+<guid isPermaLink="false">5a2aa9df2df4</guid>
+<pubDate>Tue, 29 Dec 2026 23:37:27 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Media] 1 killed, 4 injured as Russia targets Kyiv with missiles, drones hours before New Year&#39;s ceasefire begins</title>
+<link>https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/</link>
+<guid isPermaLink="false">4571d9c99d25</guid>
+<pubDate>Tue, 29 Dec 2026 23:18:46 +0000</pubDate>
+<category>Civilian damage</category>
+<description>The Kyiv Independent · Russia targeted Kyiv in a ballistic missile attack, striking a social services building overnight on Dec. · Kyiv</description>
+</item>
+
+<item>
+<title>[Media] Widespread power cuts hit Odesa region during air raid alert as energy workers race to restore supply</title>
+<link>https://www.ukrinform.net/rubric-ato/4200119-widespread-power-cuts-hit-odesa-region-during-air-raid-alert-as-energy-workers-race-to-restore-supply.html</link>
+<guid isPermaLink="false">ed8363cae65e</guid>
+<pubDate>Tue, 29 Dec 2026 21:58:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · During the air raid alert in Odesa and the surrounding region, there were widespread power cuts; power companies are working flat out. · Odesa</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В аэропорту Кишинева эвакуировали персонал и пассажиров из-за угрозы взрыва, — СМИ Пограничная полиция сообщает, что поступило сообщение о заминировании в международном аэропорту имени Е</title>
+<link>https://t.me/astrapress/135290</link>
+<guid isPermaLink="false">a44419e42508</guid>
+<pubDate>Tue, 29 Dec 2026 21:41:17 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Tatarstan</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1257,105 +1356,6 @@
 <pubDate>Sun, 27 Dec 2026 18:19:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · The number of people injured in a Russian drone attack on Kremenchuk, Poltava region, has risen to 29, including a child. · Poltava</description>
-</item>
-
-<item>
-<title>[Media] Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack</title>
-<link>https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/</link>
-<guid isPermaLink="false">5a7d0f328e7b</guid>
-<pubDate>Sun, 27 Dec 2026 17:51:16 +0000</pubDate>
-<category>Civilian damage</category>
-<description>The Kyiv Independent · A 13-year-old is among the injured victims, Kyiv Mayor Vitali Klitschko reported. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russian drone attack on Kyiv kills one, injures four, including 13-year-old child</title>
-<link>https://www.ukrinform.net/rubric-ato/4199410-russian-drone-attack-on-kyiv-kills-one-injures-four-including-13yearold-child.html</link>
-<guid isPermaLink="false">4c942b42f631</guid>
-<pubDate>Sun, 27 Dec 2026 17:50:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · The number of people injured in Russia’s drone attack on Kyiv on Sunday, December 27, has risen to four, including a 13-year-old child. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russian attack on Zaporizhzhia injures thee, damages buildings and six cars</title>
-<link>https://www.ukrinform.net/rubric-ato/4199408-russian-attack-on-zaporizhzhia-injures-two-damages-buildings-and-six-cars.html</link>
-<guid isPermaLink="false">8c95a88efed3</guid>
-<pubDate>Sun, 27 Dec 2026 17:34:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Three men were injured and nearby buildings and six cars were damaged in a Russian attack on Zaporizhzhia. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 16 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/70336</link>
-<guid isPermaLink="false">7a95ec422f8b</guid>
-<pubDate>Sun, 27 Dec 2026 17:31:48 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Belgorod oblast, Kursk oblast, Krasnodar krai</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Воздушные силы ВСУ: Россия в течение дня атаковала Украину 161 ударным БПЛА, в том числе 129 реактивными С 7:00 до 18:30 по киевскому времени средства ПВО сбили или подавили 127 российск</title>
-<link>https://t.me/astrapress/135064</link>
-<guid isPermaLink="false">4edfdc02c32a</guid>
-<pubDate>Sun, 27 Dec 2026 17:23:01 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Drone hits apartment building in Kyiv’s Desnianskyi district, sparking fire</title>
-<link>https://www.ukrinform.net/rubric-ato/4199407-drone-hits-apartment-building-in-kyivs-desnianskyi-district-sparking-fire.html</link>
-<guid isPermaLink="false">4d1fae09a2bd</guid>
-<pubDate>Sun, 27 Dec 2026 17:23:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · A Russian drone strike caused a fire in an 18-story apartment building in Kyiv’s Desnianskyi district. · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] До трех возросло число пострадавших в Киеве в результате российских ударов, один человек погиб, — мэр «На данный момент один человек погиб и трое пострадали в результате атак противника </title>
-<link>https://t.me/astrapress/135062</link>
-<guid isPermaLink="false">c4ee64c7218e</guid>
-<pubDate>Sun, 27 Dec 2026 17:13:01 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Kyiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Три человека пострадали при российской атаке в Запорожье, — ОВА «Два мужчины в возрасте 60 и 76 лет получили ранения в результате российского обстрела.</title>
-<link>https://t.me/astrapress/135059</link>
-<guid isPermaLink="false">620657a90429</guid>
-<pubDate>Sun, 27 Dec 2026 17:05:56 +0000</pubDate>
-<category>Civilian damage</category>
-<description>ASTRA · Zaporizhzhia, Tatarstan</description>
-</item>
-
-<item>
-<title>[Media] Injury toll in Russian attack on Kyiv rises to three, one person killed</title>
-<link>https://www.ukrinform.net/rubric-ato/4199391-injury-toll-in-russian-attack-on-kyiv-rises-to-three-one-person-killed.html</link>
-<guid isPermaLink="false">868f4ef7e896</guid>
-<pubDate>Sun, 27 Dec 2026 16:40:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · The number of people injured in a Russian attack on Kyiv on Sunday has risen to three. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles</title>
-<link>https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/</link>
-<guid isPermaLink="false">316678c4452c</guid>
-<pubDate>Sun, 27 Dec 2026 16:34:37 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>The Kyiv Independent · Key developments on Dec.</description>
-</item>
-
-<item>
-<title>[Media] SSU Destroyed Ka-52 at Khalino Airfield Near Kursk — Strike Took Place in August</title>
-<link>https://militarnyi.com/en/news/ssu-destroyed-ka-52-at-khalino-airfield-near-kursk-strike-took-place-in-august/</link>
-<guid isPermaLink="false">97ac8e0addbd</guid>
-<pubDate>Sun, 27 Dec 2026 16:22:59 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Militarnyi · The SSU Counterintelligence Department destroyed a Russian Ka-52 helicopter in a drone strike. · Kursk oblast</description>
 </item>
 
 </channel>

@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T02:45:01+00:00",
+ "events": [
+  {
+   "date": "2026-12-30",
+   "category": "air_attack",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135294",
+   "quote": "ВС РФ атаковали Киев баллистическими ракетами, — мэр По словам Виталия Кличко, в Днепровском районе зафиксировано попадание в здание заведения соцсферы.",
+   "time": "02:43",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kyiv"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-30T00:43:19+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "23bc704f8ea3"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "civilian_damage",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+   "quote": "1 killed, 4 injured as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+   "time": "01:18",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": null,
+   "detail": "Russia targeted Kyiv in a ballistic missile attack, striking a social services building overnight on Dec.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kyiv"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-29T23:18:46+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "4571d9c99d25"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135292",
+   "quote": "В Запорожье в результате удара российского дрона погибла участница Паралимпиады 2004 года, ее муж и две их собаки, — СМИ «Суспільне» сообщает, что супруги погибли 28 декабря, в результате российского дронового удара по частному дому в Днепровском районе Запорожья.",
+   "time": "01:37",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [
+    {
+     "name": "Reconnaissance UAV (Orlan/Zala/Supercam)"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Zaporizhzhia"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-29T23:37:27+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "5a2aa9df2df4"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135296",
+   "quote": "В Белгородской области при атаках беспилотников пострадали три человека, в том числе спасатель, — оперштаб В Белгороде при детонации беспилотника женщина получила осколочное ранение кисти.",
+   "time": "03:21",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Belgorod oblast"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-30T01:21:39+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "c224f4fc2d8f"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "strikes_in_russia",
+   "source_id": "kyivindependent",
+   "source_name": "The Kyiv Independent",
+   "source_side": "media",
+   "source_url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/",
+   "quote": "Ukrainian missile reportedly strikes southern Russian air base",
+   "time": "02:58",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": null,
+   "detail": "Explosions and a fire broke out at the Khanskaya military air base, according to eyewitness footage published by Ukrainian monitoring channel Exilenova Plus.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-30T00:58:47+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "2a041ec2aa99"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135300",
+   "quote": "Аннексированный Крым под атакой БПЛА, в Севастополе работают ПВО и мобильные огневые группы, — «власти» «По предварительной информации сбито 5 БПЛА в Гагаринском районе и в районе Северной стороны.",
+   "time": "03:37",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Crimea"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-30T01:37:17+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "fe95e3bf5494"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "strikes_in_russia",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135301",
+   "quote": "В Республике Адыгея, вероятно, поражена авиабаза «Ханская», военный аэродром Минобороны РФ, используемый российской боевой авиацией, — OSINT-анализа ASTRA Беспилотная опасность в регионе была объявлена около двух часов ночи.",
+   "time": "04:36",
+   "actor": "Ukraine",
+   "target": "Russia",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [
+    {
+     "name": "Guided aerial bomb (KAB/FAB)"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Krasnodar krai"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-30T02:36:57+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "8495eea1ab4d"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "losses_claimed",
+   "source_id": "oryx_ukraine",
+   "source_name": "Oryx (Ukrainian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+   "quote": "Ukraine - 12490, of which: destroyed: 9856, damaged: 735, abandoned: 695, captured: 1204",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Ukraine",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 12490,
+    "destroyed": 9856,
+    "damaged": 735,
+    "abandoned": 695,
+    "captured": 1204
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 1480
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 570
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 1631
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 1503
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 1023
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 2267
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 105
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 305
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 19
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 37
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 310
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1023
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 140
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 8
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 51
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 179
+    },
+    {
+     "label": "Radars And Communications Equipment",
+     "count": 152
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 12
+    },
+    {
+     "label": "Aircraft",
+     "count": 122
+    },
+    {
+     "label": "Helicopters",
+     "count": 59
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 29
+    },
+    {
+     "label": "Naval Ships",
+     "count": 44
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 1421
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-30T02:44:59.874561+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "f0b77276881d"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "naval",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-economy/4199832-sevastopol-builds-protective-sarcophagi-around-substations-using-missile-launch-containers-social-media.html",
+   "quote": "Sevastopol builds protective “sarcophags” around substations using missile launch containers – social media",
+   "time": "02:22",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "Protective structures dubbed “sarcophags” are being erected around electrical substations in temporarily occupied Sevastopol, with missile transport-and-launch containers reportedly being used as construction materials.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Crimea"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-30T00:22:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "e8b65f65e63d"
+  }
+ ]
+}
