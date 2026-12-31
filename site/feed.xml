@@ -6,7 +6,16 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 23:34:01 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 01:06:07 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Russia → Ukraine · advanced near</title>
+<link>https://t.me/DeepStateUA/24355</link>
+<guid isPermaLink="false">c8dd6ed034ea</guid>
+<pubDate>Thu, 31 Dec 2026 00:30:34 +0000</pubDate>
+<category>Front line changes</category>
+<description>DeepState · Білицького</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -24,6 +33,15 @@
 <pubDate>Wed, 30 Dec 2026 23:33:56 +0000</pubDate>
 <category>Claimed losses</category>
 <description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Khmelnytskyi region hands over five vehicles worth UAH 11.7M to AFU</title>
+<link>https://www.ukrinform.net/rubric-society/4200204-khmelnytskyi-region-hands-over-five-vehicles-worth-uah-117m-to-afu.html</link>
+<guid isPermaLink="false">4585b8fb39eb</guid>
+<pubDate>Wed, 30 Dec 2026 23:32:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · The Khmelnytskyi region has handed over five vehicles worth nearly UAH 11.7 million to units of the Armed Forces of Ukraine. · Khmelnytskyi</description>
 </item>
 
 <item>
@@ -1338,24 +1356,6 @@
 <pubDate>Mon, 28 Dec 2026 21:25:00 +0000</pubDate>
 <category>Front line changes</category>
 <description>Ukrinform · A total of 156 combat engagements were recorded along the front line, including 37 on the Pokrovsk axis, where Russian forces suffered nearly 80 casualties. · Pokrovsk</description>
-</item>
-
-<item>
-<title>[Media] Death toll from Russian drone attacks on Shostka rises to three</title>
-<link>https://www.ukrinform.net/rubric-ato/4199753-death-toll-from-russian-drone-attacks-on-shostka-rises-to-three.html</link>
-<guid isPermaLink="false">bb5cfdea5816</guid>
-<pubDate>Mon, 28 Dec 2026 20:49:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Three people have been killed in Russian drone strikes at two locations in Shostka, Sumy region, on December 28. · Sumy</description>
-</item>
-
-<item>
-<title>[Media] Ukraine becomes 13th country worldwide and second in Europe with ballistic missile capabilities – Zelensky</title>
-<link>https://www.ukrinform.net/rubric-society/4199750-ukraine-becomes-13th-country-worldwide-and-second-in-europe-with-ballistic-missile-capabilities-zelensky.html</link>
-<guid isPermaLink="false">2af66f23390a</guid>
-<pubDate>Mon, 28 Dec 2026 20:34:07 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · President Volodymyr Zelensky met with representatives of regional youth congresses to discuss technological development, IT startups, and defense technologies.</description>
 </item>
 
 </channel>

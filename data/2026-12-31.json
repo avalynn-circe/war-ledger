@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-30T23:34:00+00:00",
+ "generated_at": "2026-12-31T01:06:06+00:00",
  "events": [
   {
    "date": "2026-12-31",
@@ -63,6 +63,38 @@
    "detail_en": null,
    "locations_en": null,
    "id": "92c0c0df7e34"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "front_line",
+   "source_id": "deepstate",
+   "source_name": "DeepState",
+   "source_side": "osint",
+   "source_url": "https://t.me/DeepStateUA/24355",
+   "quote": "🔄 Мапу оновлено ⚔️ Ворог просунувся поблизу Білицького.",
+   "time": null,
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "advanced near",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Білицького"
+   ],
+   "lang": "uk",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2026-12-31T00:30:34+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": [
+    "Білицького"
+   ],
+   "id": "c8dd6ed034ea"
   },
   {
    "date": "2026-12-31",
@@ -182,7 +214,12 @@
    "locations": [],
    "lang": "en",
    "extraction": "structured",
-   "also_reported_by": [],
+   "also_reported_by": [
+    {
+     "name": "Oryx (Russian equipment losses)",
+     "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html"
+    }
+   ],
    "published": "2026-12-30T23:33:56.834369+00:00",
    "source_tier": "osint",
    "corrected": null,
@@ -309,7 +346,12 @@
    "locations": [],
    "lang": "en",
    "extraction": "structured",
-   "also_reported_by": [],
+   "also_reported_by": [
+    {
+     "name": "Oryx (Ukrainian equipment losses)",
+     "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html"
+    }
+   ],
    "published": "2026-12-30T23:33:57.452099+00:00",
    "source_tier": "osint",
    "corrected": null,
@@ -317,6 +359,36 @@
    "detail_en": null,
    "locations_en": null,
    "id": "f0b77276881d"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "weapons_deliveries",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-society/4200204-khmelnytskyi-region-hands-over-five-vehicles-worth-uah-117m-to-afu.html",
+   "quote": "Khmelnytskyi region hands over five vehicles worth UAH 11.7M to AFU",
+   "time": "01:32",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "The Khmelnytskyi region has handed over five vehicles worth nearly UAH 11.7 million to units of the Armed Forces of Ukraine.",
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Khmelnytskyi"
+   ],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2026-12-30T23:32:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "4585b8fb39eb"
   }
  ]
 }
