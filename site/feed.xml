@@ -6,7 +6,61 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 17:56:33 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 23:40:32 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">0b9152d1eb20</guid>
+<pubDate>Thu, 31 Dec 2026 23:40:30 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">47e1005219f8</guid>
+<pubDate>Thu, 31 Dec 2026 23:40:27 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Один человек пострадал в результате атаки ВСУ в Белгородской области, — Оперштаб «В поселке Разумное Белгородского округа FPV дрон нанес удар по многоквартирному дому.</title>
+<link>https://t.me/astrapress/135466</link>
+<guid isPermaLink="false">a0889df5d402</guid>
+<pubDate>Thu, 31 Dec 2026 23:37:18 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Belgorod oblast</description>
+</item>
+
+<item>
+<title>[Media] War update: 96 combat clashes recorded despite ceasefire, most on Pokrovsk axis – General Staff</title>
+<link>https://www.ukrinform.net/rubric-ato/4200821-war-update-96-combat-clashes-recorded-despite-ceasefire-most-on-pokrovsk-axis-general-staff.html</link>
+<guid isPermaLink="false">dd5bfd8e5819</guid>
+<pubDate>Thu, 31 Dec 2026 20:45:25 +0000</pubDate>
+<category>Front activity</category>
+<description>Ukrinform · Despite the ceasefire, 96 combat engagements between Ukrainian and Russian forces were recorded on December 31, with the heaviest fighting reported on the Pokrovsk axis. · Pokrovsk</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 96 combat clashes · 3,142 kamikaze drones used · 750 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43347</link>
+<guid isPermaLink="false">b96ae72b5ada</guid>
+<pubDate>Thu, 31 Dec 2026 20:02:52 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Russia has violated New Year ceasefire nearly 4,000 times – General Staff</title>
+<link>https://www.ukrinform.net/rubric-ato/4200811-russia-has-violated-new-year-ceasefire-nearly-4000-times-general-staff.html</link>
+<guid isPermaLink="false">d11105b0309c</guid>
+<pubDate>Thu, 31 Dec 2026 19:26:01 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Ukrinform · Russia has committed 3,940 ceasefire violations during the second phase of the truce, killing three civilians and injuring 11 others.</description>
+</item>
 
 <item>
 <title>[Media] Russian FPV drone kills 33-year-old civic activist fighting on Ukraine&#39;s front line</title>
@@ -1302,60 +1356,6 @@
 <pubDate>Tue, 29 Dec 2026 16:32:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · Russian forces have struck a five-story apartment building with an aerial bomb in the Shakhtarske community of the Dnipropetrovsk region’s Synelnykove district. · Dnipropetrovsk oblast</description>
-</item>
-
-<item>
-<title>[Media] Ukraine to receive more air defense interceptors, including Patriot missiles</title>
-<link>https://www.ukrinform.net/rubric-polytics/4200037-ukraine-to-receive-more-air-defense-interceptors-including-patriot-missiles.html</link>
-<guid isPermaLink="false">73f77ecdb9ad</guid>
-<pubDate>Tue, 29 Dec 2026 16:21:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Ukrinform · President Volodymyr Zelensky has secured agreements with several countries to provide Ukraine with additional interceptor missiles for its air defense systems, including Patriot systems.</description>
-</item>
-
-<item>
-<title>[Media] Zelensky thanks Romania for €56M PURL contribution, expects anti-ballistic missiles</title>
-<link>https://www.ukrinform.net/rubric-ato/4200000-zelensky-thanks-romania-for-56m-purl-contribution-expects-antiballistic-missiles.html</link>
-<guid isPermaLink="false">638c6be0e5ad</guid>
-<pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Ukrinform · President of Ukraine Volodymyr Zelensky has thanked Romania for contributing €56 million to the PURL initiative and said Ukraine is also expecting deliveries of anti-ballistic missiles from the country.</description>
-</item>
-
-<item>
-<title>[Media] Kyiv halts most electric public transport services as Russian strikes strain power supply</title>
-<link>https://kyivindependent.com/kyiv-halts-most-electric-public-transport-services-as-russian-strikes-strain-power-supply/</link>
-<guid isPermaLink="false">a63d8e5c1117</guid>
-<pubDate>Tue, 29 Dec 2026 14:51:50 +0000</pubDate>
-<category>Infrastructure</category>
-<description>The Kyiv Independent · Most surface electric transport in Kyiv was suspended on Dec. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russia Gets Fourth Batch of Su-35S Fighters This Year</title>
-<link>https://militarnyi.com/en/news/russia-receives-fourth-batch-of-su-35s-fighters-this-year/</link>
-<guid isPermaLink="false">396970a9727a</guid>
-<pubDate>Tue, 29 Dec 2026 14:35:26 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · The Russian Aerospace Forces have received the fourth and final batch of Su-35S multirole fighters this year.</description>
-</item>
-
-<item>
-<title>[Media] Zelensky: Ukraine Has Yet to Receive Promised NASAMS Missiles</title>
-<link>https://militarnyi.com/en/news/zelensky-ukraine-has-yet-to-receive-promised-nasams-missiles/</link>
-<guid isPermaLink="false">29e627667fda</guid>
-<pubDate>Tue, 29 Dec 2026 14:16:15 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Militarnyi · The delivery of missiles for Ukraine’s NASAMS air defense systems has been delayed by at least two weeks.</description>
-</item>
-
-<item>
-<title>[Media] Unique plant collections at Uman’s Sofiyivka Arboretum threatened by Russian attacks</title>
-<link>https://www.ukrinform.net/rubric-society/4199950-unique-plant-collections-at-umans-sofiyivka-arboretum-threatened-by-russian-attacks.html</link>
-<guid isPermaLink="false">1cccae8c0861</guid>
-<pubDate>Tue, 29 Dec 2026 13:22:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · The preservation of unique plant collections at the Sofiyivka National Dendrological Park in Uman, Cherkasy region, has been put at risk after Russian drone strikes on December 27 damaged the glazing of its greenhouses and laboratory. · Cherkasy</description>
 </item>
 
 </channel>
