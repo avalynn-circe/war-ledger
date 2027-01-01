@@ -1,0 +1,260 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-01T23:47:02+00:00",
+ "events": [
+  {
+   "date": "2027-01-02",
+   "category": "losses_claimed",
+   "source_id": "oryx_russia",
+   "source_name": "Oryx (Russian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
+   "quote": "Russia - 24437, of which: destroyed: 19384, damaged: 1013, abandoned: 1196, captured: 2844",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Russia",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 24437,
+    "destroyed": 19384,
+    "damaged": 1013,
+    "abandoned": 1196,
+    "captured": 2844
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 4468
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 2449
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 6507
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 763
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 65
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 448
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 323
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 745
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 47
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 183
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 632
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1080
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 661
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 71
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 13
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 471
+    },
+    {
+     "label": "Radars",
+     "count": 144
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 108
+    },
+    {
+     "label": "Aircraft",
+     "count": 211
+    },
+    {
+     "label": "Helicopters",
+     "count": 190
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 26
+    },
+    {
+     "label": "Naval Ships and Submarines",
+     "count": 41
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 4791
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2027-01-01T23:46:59.122860+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "47e1005219f8"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "losses_claimed",
+   "source_id": "oryx_ukraine",
+   "source_name": "Oryx (Ukrainian equipment losses)",
+   "source_side": "osint",
+   "source_url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
+   "quote": "Ukraine - 12506, of which: destroyed: 9865, damaged: 741, abandoned: 697, captured: 1203",
+   "time": null,
+   "actor": "Oryx",
+   "target": "Ukraine",
+   "action": "visually confirmed equipment losses, cumulative",
+   "detail": null,
+   "weapons": [],
+   "counts": {
+    "total": 12506,
+    "destroyed": 9865,
+    "damaged": 741,
+    "abandoned": 697,
+    "captured": 1203
+   },
+   "breakdown": [
+    {
+     "label": "Tanks",
+     "count": 1480
+    },
+    {
+     "label": "Armoured Fighting Vehicles",
+     "count": 569
+    },
+    {
+     "label": "Infantry Fighting Vehicles",
+     "count": 1630
+    },
+    {
+     "label": "Armoured Personnel Carriers",
+     "count": 1502
+    },
+    {
+     "label": "Mine-Resistant Ambush Protected (MRAP) Vehicles",
+     "count": 1028
+    },
+    {
+     "label": "Infantry Mobility Vehicles",
+     "count": 2266
+    },
+    {
+     "label": "Command Posts And Communications Stations",
+     "count": 105
+    },
+    {
+     "label": "Engineering Vehicles And Equipment",
+     "count": 305
+    },
+    {
+     "label": "Self-Propelled Anti-Tank Missile Systems",
+     "count": 19
+    },
+    {
+     "label": "Artillery and Missile Support Vehicles And Equipment",
+     "count": 40
+    },
+    {
+     "label": "Towed Artillery",
+     "count": 312
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "count": 1031
+    },
+    {
+     "label": "Rocket and Missile Artillery",
+     "count": 141
+    },
+    {
+     "label": "Anti-Aircraft Guns",
+     "count": 8
+    },
+    {
+     "label": "Self-Propelled Anti-Aircraft Guns",
+     "count": 51
+    },
+    {
+     "label": "Surface-To-Air Missile Systems",
+     "count": 179
+    },
+    {
+     "label": "Radars And Communications Equipment",
+     "count": 152
+    },
+    {
+     "label": "Jammers And Deception Systems",
+     "count": 12
+    },
+    {
+     "label": "Aircraft",
+     "count": 122
+    },
+    {
+     "label": "Helicopters",
+     "count": 59
+    },
+    {
+     "label": "Unmanned Combat Aerial Vehicles",
+     "count": 29
+    },
+    {
+     "label": "Naval Ships",
+     "count": 44
+    },
+    {
+     "label": "Trucks and similar vehicles",
+     "count": 1422
+    }
+   ],
+   "locations": [],
+   "lang": "en",
+   "extraction": "structured",
+   "also_reported_by": [],
+   "published": "2027-01-01T23:46:59.857382+00:00",
+   "source_tier": "osint",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "0b9152d1eb20"
+  }
+ ]
+}

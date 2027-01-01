@@ -6,7 +6,97 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 16:45:43 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:47:03 +0000</lastBuildDate>
+
+<item>
+<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
+<guid isPermaLink="false">0b9152d1eb20</guid>
+<pubDate>Fri, 01 Jan 2027 23:46:59 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Ukrainian equipment losses)</description>
+</item>
+
+<item>
+<title>[Verified OSINT] Oryx → Russia · visually confirmed equipment losses, cumulative</title>
+<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html</link>
+<guid isPermaLink="false">47e1005219f8</guid>
+<pubDate>Fri, 01 Jan 2027 23:46:59 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Oryx (Russian equipment losses)</description>
+</item>
+
+<item>
+<title>[Media] Ukraine, Türkiye, Bulgaria and Romania to discuss Black Sea security on Jan 7</title>
+<link>https://www.ukrinform.net/rubric-polytics/4200845-ukraine-turkiye-bulgaria-and-romania-to-discuss-black-sea-security-on-jan-7.html</link>
+<guid isPermaLink="false">cdc262aa42b0</guid>
+<pubDate>Fri, 01 Jan 2027 21:40:00 +0000</pubDate>
+<category>Naval</category>
+<description>Ukrinform · A meeting on Black Sea security involving the naval commanders of Ukraine, Türkiye, Bulgaria and Romania will take place in Istanbul on January 7. · Black Sea</description>
+</item>
+
+<item>
+<title>[Media] War update: 44 clashes on front lines, most on Pokrovsk axis</title>
+<link>https://www.ukrinform.net/rubric-ato/4201050-war-update-44-clashes-on-front-lines-most-on-pokrovsk-axis.html</link>
+<guid isPermaLink="false">71ba1cf99fee</guid>
+<pubDate>Fri, 01 Jan 2027 20:56:00 +0000</pubDate>
+<category>Front line changes</category>
+<description>Ukrinform · Since the beginning of January 1, despite the announced ceasefire, Ukrainian forces have engaged Russian invaders in 44 combat clashes along the front line. · Pokrovsk</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 44 combat clashes · 4,624 kamikaze drones used · 761 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43353</link>
+<guid isPermaLink="false">ea28f9b2f331</guid>
+<pubDate>Fri, 01 Jan 2027 20:13:57 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Ukraine’s energy sector withstood over 10,000 Russian attacks in 2026</title>
+<link>https://www.ukrinform.net/rubric-economy/4201037-ukraines-energy-sector-withstood-over-10000-russian-attacks-in-2026.html</link>
+<guid isPermaLink="false">1d7997b67f1b</guid>
+<pubDate>Fri, 01 Jan 2027 18:57:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Ukraine’s power system maintained its integrity and functionality in 2026 despite withstanding more than 10,000 Russian attacks.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] В Уганде задержан Z-блогер Федор Громов по подозрению в вербовке 95 африканцев на войну в Украине Об этом сообщило местное издание ChimpReports, обратил внимание медиа проект бывших росс</title>
+<link>https://t.me/astrapress/135500</link>
+<guid isPermaLink="false">afcba2a7f3e4</guid>
+<pubDate>Fri, 01 Jan 2027 18:41:17 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Donetsk oblast</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Два человека пострадали в результате атак украинских дронов в Белгородской области, — оперштаб «В городе Шебекино в результате атаки дрона на автомобиль пострадал мужчина — у него диагно</title>
+<link>https://t.me/astrapress/135498</link>
+<guid isPermaLink="false">7a3faae294f5</guid>
+<pubDate>Fri, 01 Jan 2027 17:53:02 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Belgorod oblast, Tatarstan</description>
+</item>
+
+<item>
+<title>[Media] Zelensky discusses development of Freyja anti-ballistic missile system with Frederiksen</title>
+<link>https://www.ukrinform.net/rubric-polytics/4201021-zelensky-discusses-development-of-freyja-antiballistic-missile-system-with-frederiksen.html</link>
+<guid isPermaLink="false">7f495481a37c</guid>
+<pubDate>Fri, 01 Jan 2027 16:56:00 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Ukrinform · President of Ukraine Volodymyr Zelensky coordinated this year’s priorities with Danish Prime Minister Mette Frederiksen during a phone call and agreed to hold talks with partners in the near future.</description>
+</item>
+
+<item>
+<title>[Unconfirmed] На 300 тысяч рублей оштрафовали в Екатеринбурге местную жительницу, которая отправила Александру и Лидии Невзоровым Telegram-звезд на сумму меньше полутора тысяч рублей О решении Октябрь</title>
+<link>https://t.me/astrapress/135493</link>
+<guid isPermaLink="false">128a6b5a73db</guid>
+<pubDate>Fri, 01 Jan 2027 16:54:21 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Tatarstan, Ryazan oblast</description>
+</item>
 
 <item>
 <title>[Media] U.S. Army Has Received the First Upgraded Prototype of M1E3 Abrams Tank</title>
@@ -1266,96 +1356,6 @@
 <pubDate>Wed, 30 Dec 2026 05:59:00 +0000</pubDate>
 <category>Infrastructure</category>
 <description>Ukrinform · As a result of Russian strikes, Kharkiv has been left without electricity. · Kharkiv</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 69 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/70391</link>
-<guid isPermaLink="false">311d0d52f31a</guid>
-<pubDate>Wed, 30 Dec 2026 05:33:39 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Kursk oblast, Rostov oblast, Krasnodar krai, Crimea, над акваториями Черного, Sea of Azov</description>
-</item>
-
-<item>
-<title>[Media] Russian missile attack on Kyiv injures three people</title>
-<link>https://www.ukrinform.net/rubric-ato/4200147-russian-missile-attack-on-kyiv-injures-three-people.html</link>
-<guid isPermaLink="false">ef08288748b4</guid>
-<pubDate>Wed, 30 Dec 2026 05:33:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · At least three people have been injured as a result of a missile attack on Kyiv. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Russia&#39;s Arctic LNG fleet is empty with nowhere to go days before EU ban</title>
-<link>https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/</link>
-<guid isPermaLink="false">2ffd19631703</guid>
-<pubDate>Wed, 30 Dec 2026 05:00:47 +0000</pubDate>
-<category>Naval</category>
-<description>The Kyiv Independent · For Russian LNG company Novatek, which has sought to assure that it has alternative customers, the empty ships are a first sign that &#34;(Vladimir) Putin&#39;s flagship Arctic gas project is in serious jeopardy,&#34; said Urgewald sanctions campaigner Sebastian Roetters.</description>
-</item>
-
-<item>
-<title>[Media] Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne</title>
-<link>https://kyivindependent.com/court-sentences-man-to-15-years-in-prison-for-attempting-to-coordinate-russian-strikes-on-military-targets-in-rivne/</link>
-<guid isPermaLink="false">f6c71f65d161</guid>
-<pubDate>Wed, 30 Dec 2026 04:53:48 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>The Kyiv Independent · The unnamed individual, which the SBU described as a Russian military intelligence agent, was found guilty of high treason under martial law for attempting to direct Russian strikes against various targets, including mobile fire groups, radar stations, and surface-to-air missile systems, authorities said. · Rivne</description>
-</item>
-
-<item>
-<title>[State claim] ❗️ Сегодня ночью Вооруженными Силами Российской Федерации нанесен массированный удар высокоточным оружием наземного и воздушного базирования, ударными беспилотными летательными аппаратам</title>
-<link>https://t.me/mod_russia/70390</link>
-<guid isPermaLink="false">efabe3f775b1</guid>
-<pubDate>Wed, 30 Dec 2026 04:52:45 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ministry of Defence of Russia</description>
-</item>
-
-<item>
-<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городе Таганроге.</title>
-<link>https://t.me/Yuri_Slusar/8381</link>
-<guid isPermaLink="false">554ed28add9d</guid>
-<pubDate>Wed, 30 Dec 2026 03:45:18 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Governor of Rostov oblast · Rostov oblast</description>
-</item>
-
-<item>
-<title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
-<link>https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html</link>
-<guid isPermaLink="false">f0b77276881d</guid>
-<pubDate>Wed, 30 Dec 2026 02:44:59 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Oryx (Ukrainian equipment losses)</description>
-</item>
-
-<item>
-<title>[Unconfirmed] В Республике Адыгея, вероятно, поражена авиабаза «Ханская», военный аэродром Минобороны РФ, используемый российской боевой авиацией, — OSINT-анализа ASTRA Беспилотная опасность в регионе</title>
-<link>https://t.me/astrapress/135301</link>
-<guid isPermaLink="false">8495eea1ab4d</guid>
-<pubDate>Wed, 30 Dec 2026 02:36:57 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Krasnodar krai</description>
-</item>
-
-<item>
-<title>[Media] Spox Trehubov says Russian forces are unlikely to capture Vovchansk in 2027</title>
-<link>https://www.ukrinform.net/rubric-ato/4199919-spox-trehubov-says-russian-forces-are-unlikely-to-capture-vovchansk-in-2027.html</link>
-<guid isPermaLink="false">fe9bab80b566</guid>
-<pubDate>Wed, 30 Dec 2026 02:27:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · The town of Vovchansk in the Kharkiv region has been completely destroyed as a result of systematic attacks by Russian forces seeking to drive the Defence Forces out of it, but it is unlikely they will succeed in doing so even by 2027. · Vovchansk, Kharkiv</description>
-</item>
-
-<item>
-<title>[Unconfirmed] Аннексированный Крым под атакой БПЛА, в Севастополе работают ПВО и мобильные огневые группы, — «власти» «По предварительной информации сбито 5 БПЛА в Гагаринском районе и в районе Северн</title>
-<link>https://t.me/astrapress/135300</link>
-<guid isPermaLink="false">fe95e3bf5494</guid>
-<pubDate>Wed, 30 Dec 2026 01:37:17 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>ASTRA · Crimea</description>
 </item>
 
 </channel>
