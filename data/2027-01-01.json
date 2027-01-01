@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2026-12-31T23:40:32+00:00",
+ "generated_at": "2027-01-01T07:03:25+00:00",
  "events": [
   {
    "date": "2027-01-01",
@@ -35,6 +35,125 @@
    "detail_en": null,
    "locations_en": null,
    "id": "a0889df5d402"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135469",
+   "quote": "Четыре человека получили ранения в результате российской атаки на Херсонскую область, — ОВА За прошедшие сутки под обстрелами беспилотников и артиллерии находились Антоновка, Садовое, Днепровское, Дарьевка, Понятовка, Микильское, Ингулец, Хрещеновка, Шевченковка, Золотая Балка, Веселое и Херсон.",
+   "time": "08:12",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Kherson"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2027-01-01T06:12:11+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "e9c7d9fd190d"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "civilian_damage",
+   "source_id": "astra",
+   "source_name": "ASTRA",
+   "source_side": "monitoring",
+   "source_url": "https://t.me/astrapress/135470",
+   "quote": "Один человек получил ранения в результате российских обстрелов Запорожской области, — власти Всего в течение суток ВС РФ нанесли 311 ударов по 39 населенным пунктам Запорожской области, сообщил глава Совета обороны области Иван Федоров.",
+   "time": "08:20",
+   "actor": "Russia",
+   "target": "Ukraine",
+   "action": "as reported, unconfirmed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [],
+   "locations": [
+    "Zaporizhzhia"
+   ],
+   "lang": "ru",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2027-01-01T06:20:01+00:00",
+   "source_tier": "unconfirmed",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "77392bfab107"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "losses_claimed",
+   "source_id": "generalstaff",
+   "source_name": "General Staff of the Armed Forces of Ukraine",
+   "source_side": "ua_official",
+   "source_url": "https://t.me/GeneralStaffZSU/43351",
+   "quote": "втрати російських загарбників склали 759 осіб",
+   "time": null,
+   "actor": "Ukraine (General Staff)",
+   "target": "Russia",
+   "action": "Russian losses in the past 24 hours, as claimed",
+   "detail": null,
+   "weapons": [],
+   "counts": {},
+   "breakdown": [
+    {
+     "label": "personnel",
+     "delta": 759
+    },
+    {
+     "label": "armoured fighting vehicles",
+     "delta": 3
+    },
+    {
+     "label": "ground robotic systems",
+     "delta": 6
+    },
+    {
+     "label": "UAVs",
+     "delta": 816
+    },
+    {
+     "label": "vehicles and fuel tankers",
+     "delta": 152
+    },
+    {
+     "label": "special equipment",
+     "delta": 2
+    }
+   ],
+   "locations": [],
+   "lang": "uk",
+   "extraction": "structured",
+   "also_reported_by": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4200848-russias-war-casualty-toll-in-ukraine-up-by-759-over-past-day.html",
+     "quote": "Russia’s war casualty toll in Ukraine up by 759 over past day"
+    }
+   ],
+   "published": "2027-01-01T06:02:59+00:00",
+   "source_tier": "operational",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "103c9866f47e"
   },
   {
    "date": "2027-01-01",
@@ -154,7 +273,12 @@
    "locations": [],
    "lang": "en",
    "extraction": "structured",
-   "also_reported_by": [],
+   "also_reported_by": [
+    {
+     "name": "Oryx (Russian equipment losses)",
+     "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html"
+    }
+   ],
    "published": "2026-12-31T23:40:27.437092+00:00",
    "source_tier": "osint",
    "corrected": null,
@@ -281,7 +405,12 @@
    "locations": [],
    "lang": "en",
    "extraction": "structured",
-   "also_reported_by": [],
+   "also_reported_by": [
+    {
+     "name": "Oryx (Ukrainian equipment losses)",
+     "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html"
+    }
+   ],
    "published": "2026-12-31T23:40:30.359630+00:00",
    "source_tier": "osint",
    "corrected": null,
@@ -289,6 +418,38 @@
    "detail_en": null,
    "locations_en": null,
    "id": "0b9152d1eb20"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "weapons_deliveries",
+   "source_id": "ukrinform",
+   "source_name": "Ukrinform",
+   "source_side": "media",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4200843-ukraine-in-talks-with-us-on-delivery-of-100-new-f16-fighter-jets-zelensky.html",
+   "quote": "Ukraine in talks with U.S. on delivery of 100 new F-16 fighter jets – Zelensky",
+   "time": "07:45",
+   "actor": null,
+   "target": null,
+   "action": null,
+   "detail": "President of Ukraine Volodymyr Zelensky said Ukraine is negotiating with the United States on the delivery of 100 new F-16 fighter jets.",
+   "weapons": [
+    {
+     "name": "F-16"
+    }
+   ],
+   "counts": {},
+   "breakdown": [],
+   "locations": [],
+   "lang": "en",
+   "extraction": "rules",
+   "also_reported_by": [],
+   "published": "2027-01-01T05:45:00+00:00",
+   "source_tier": "media",
+   "corrected": null,
+   "quote_en": null,
+   "detail_en": null,
+   "locations_en": null,
+   "id": "39fcb7dd20c1"
   }
  ]
 }

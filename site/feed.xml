@@ -6,7 +6,43 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 23:40:32 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 07:03:26 +0000</lastBuildDate>
+
+<item>
+<title>[Unconfirmed] Один человек получил ранения в результате российских обстрелов Запорожской области, — власти Всего в течение суток ВС РФ нанесли 311 ударов по 39 населенным пунктам Запорожской области, </title>
+<link>https://t.me/astrapress/135470</link>
+<guid isPermaLink="false">77392bfab107</guid>
+<pubDate>Fri, 01 Jan 2027 06:20:01 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Zaporizhzhia</description>
+</item>
+
+<item>
+<title>[Unconfirmed] Четыре человека получили ранения в результате российской атаки на Херсонскую область, — ОВА За прошедшие сутки под обстрелами беспилотников и артиллерии находились Антоновка, Садовое, Дн</title>
+<link>https://t.me/astrapress/135469</link>
+<guid isPermaLink="false">e9c7d9fd190d</guid>
+<pubDate>Fri, 01 Jan 2027 06:12:11 +0000</pubDate>
+<category>Civilian damage</category>
+<description>ASTRA · Kherson</description>
+</item>
+
+<item>
+<title>[Operational report] Ukraine (General Staff) → Russia · Russian losses in the past 24 hours, as claimed</title>
+<link>https://t.me/GeneralStaffZSU/43351</link>
+<guid isPermaLink="false">103c9866f47e</guid>
+<pubDate>Fri, 01 Jan 2027 06:02:59 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Media] Ukraine in talks with U.S. on delivery of 100 new F-16 fighter jets – Zelensky</title>
+<link>https://www.ukrinform.net/rubric-ato/4200843-ukraine-in-talks-with-us-on-delivery-of-100-new-f16-fighter-jets-zelensky.html</link>
+<guid isPermaLink="false">39fcb7dd20c1</guid>
+<pubDate>Fri, 01 Jan 2027 05:45:00 +0000</pubDate>
+<category>Weapons and deliveries</category>
+<description>Ukrinform · President of Ukraine Volodymyr Zelensky said Ukraine is negotiating with the United States on the delivery of 100 new F-16 fighter jets.</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1320,42 +1356,6 @@
 <pubDate>Tue, 29 Dec 2026 18:20:00 +0000</pubDate>
 <category>Naval</category>
 <description>Ukrinform · Ukraine is counting on Turkey’s support in restoring freedom of navigation in the Black Sea and considers Ankara a key partner in this effort. · Black Sea</description>
-</item>
-
-<item>
-<title>[State claim] Ukraine → Russia · 10 UAVs intercepted, as claimed</title>
-<link>https://t.me/mod_russia/70384</link>
-<guid isPermaLink="false">09f19a0e2d6f</guid>
-<pubDate>Tue, 29 Dec 2026 17:11:34 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ministry of Defence of Russia · Belgorod oblast, Crimea, Sea of Azov</description>
-</item>
-
-<item>
-<title>[Media] Russian strike on Zaporizhzhia dormitory kills one, injures nine</title>
-<link>https://www.ukrinform.net/rubric-ato/4200046-russian-strike-on-zaporizhzhia-dormitory-kills-one-injures-nine.html</link>
-<guid isPermaLink="false">0eb2b5769f8b</guid>
-<pubDate>Tue, 29 Dec 2026 16:42:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · A 70-year-old woman was killed in a Russian strike on a dormitory in Zaporizhzhia, and her body was recovered from the rubble. · Zaporizhzhia</description>
-</item>
-
-<item>
-<title>[Media] Operation MoLoChKa Restricts Russian Shadow Fleet Shipping in Black Sea</title>
-<link>https://militarnyi.com/en/news/operation-molochka-restricts-russian-shadow-fleet-shipping-in-black-sea/</link>
-<guid isPermaLink="false">9f5e00707597</guid>
-<pubDate>Tue, 29 Dec 2026 16:32:04 +0000</pubDate>
-<category>Naval</category>
-<description>Militarnyi · As part of Operation MoLoChKa, Russia&#39;s ability to conduct maritime transport in the Sea of Azov and the northeastern part of the Black Sea has been significantly restricted. · Black Sea, Sea of Azov</description>
-</item>
-
-<item>
-<title>[Media] Russia drops glide bomb on apartment building in Dnipropetrovsk region</title>
-<link>https://www.ukrinform.net/rubric-ato/4200041-russia-drops-glide-bomb-on-apartment-building-in-dnipropetrovsk-region.html</link>
-<guid isPermaLink="false">e5af008e30c6</guid>
-<pubDate>Tue, 29 Dec 2026 16:32:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · Russian forces have struck a five-story apartment building with an aerial bomb in the Shakhtarske community of the Dnipropetrovsk region’s Synelnykove district. · Dnipropetrovsk oblast</description>
 </item>
 
 </channel>
