@@ -6,7 +6,88 @@
 <atom:link href="https://avalynn-circe.github.io/war-ledger/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every entry as its source published it, newest first. Figures are each source's claims; see the tier on each item.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 23:47:03 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:34:37 +0000</lastBuildDate>
+
+<item>
+<title>[Media] Russia violated New Year ceasefire nearly 10,000 times – General Staff</title>
+<link>https://www.ukrinform.net/rubric-ato/4201079-russia-violated-new-year-ceasefire-nearly-10000-times-general-staff.html</link>
+<guid isPermaLink="false">3c6dd7be9335</guid>
+<pubDate>Sat, 02 Jan 2027 06:07:00 +0000</pubDate>
+<category>Claimed losses</category>
+<description>Ukrinform · Russia violated the second phase of the ceasefire 9,775 times.</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 48 combat clashes · 8 guided aerial bombs dropped · 6,615 kamikaze drones used · 951 shellings</title>
+<link>https://t.me/GeneralStaffZSU/43356</link>
+<guid isPermaLink="false">fdef9da5cde1</guid>
+<pubDate>Sat, 02 Jan 2027 06:03:37 +0000</pubDate>
+<category>Front activity</category>
+<description>General Staff of the Armed Forces of Ukraine</description>
+</item>
+
+<item>
+<title>[Operational report] Russia → Ukraine · 107 launched · 92 intercepted · 9 impact locations</title>
+<link>https://t.me/kpszsu/109195</link>
+<guid isPermaLink="false">2e015f1e0dce</guid>
+<pubDate>Sat, 02 Jan 2027 06:01:42 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>Air Force of Ukraine</description>
+</item>
+
+<item>
+<title>[State claim] Ukraine → Russia · 91 UAVs intercepted, as claimed</title>
+<link>https://t.me/mod_russia/70487</link>
+<guid isPermaLink="false">a96f3efa531f</guid>
+<pubDate>Sat, 02 Jan 2027 05:38:46 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>Ministry of Defence of Russia · Belgorod oblast, Bryansk oblast, Voronezh oblast, Kaluga oblast, Kursk oblast, Lipetsk oblast, Rostov oblast, Ryazan oblast, Tula oblast, Krasnodar krai, Crimea, Black Sea</description>
+</item>
+
+<item>
+<title>[Media] Russian attack on Sumy injures three people, including teenager</title>
+<link>https://www.ukrinform.net/rubric-ato/4201075-russian-attack-on-sumy-injures-three-people-including-teenager.html</link>
+<guid isPermaLink="false">9e29d89831c3</guid>
+<pubDate>Sat, 02 Jan 2027 05:31:05 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Ukrinform · Three people, including a teenager, were injured in a Russian attack on a residential building in Sumy. · Sumy</description>
+</item>
+
+<item>
+<title>[Media] New Year passes without mass Russian attack, despite Moscow&#39;s 9,775 ceasefire violations, military says</title>
+<link>https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/</link>
+<guid isPermaLink="false">234379a788f8</guid>
+<pubDate>Sat, 02 Jan 2027 05:08:41 +0000</pubDate>
+<category>Air attacks on Ukraine</category>
+<description>The Kyiv Independent · Russia&#39;s ceasefire violations led to the deaths of 16 civilians, while 44 others were injured, Ukraine&#39;s General Staff reported after the end of the second holiday truce. · Moscow</description>
+</item>
+
+<item>
+<title>[Unconfirmed] «Москва — это десерт»: гендиректор Fire Point о сроках дальнобойных ударов украинской баллистике FP-9 Первое боевое применение дальнобойных баллистических ракет FP-9 может состояться уже</title>
+<link>https://t.me/astrapress/135532</link>
+<guid isPermaLink="false">77f7530be1fc</guid>
+<pubDate>Sat, 02 Jan 2027 05:03:27 +0000</pubDate>
+<category>Strikes in Russia and occupied territory</category>
+<description>ASTRA · Moscow, Bryansk oblast, Crimea</description>
+</item>
+
+<item>
+<title>[State claim] Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в Чертковском и Каменском районах.</title>
+<link>https://t.me/Yuri_Slusar/8391</link>
+<guid isPermaLink="false">24ecf9433c09</guid>
+<pubDate>Sat, 02 Jan 2027 04:09:36 +0000</pubDate>
+<category>Civilian damage</category>
+<description>Governor of Rostov oblast · Rostov oblast</description>
+</item>
+
+<item>
+<title>[Media] Russian attacks on Naftogaz facilities more than doubled in 2026</title>
+<link>https://www.ukrinform.net/rubric-economy/4200919-russian-attacks-on-naftogaz-facilities-more-than-doubled-in-2026.html</link>
+<guid isPermaLink="false">ddae1f77c767</guid>
+<pubDate>Sat, 02 Jan 2027 01:41:00 +0000</pubDate>
+<category>Infrastructure</category>
+<description>Ukrinform · Russian forces attacked Naftogaz Group facilities 506 times in 2026, more than twice the number of attacks recorded in 2025.</description>
+</item>
 
 <item>
 <title>[Verified OSINT] Oryx → Ukraine · visually confirmed equipment losses, cumulative</title>
@@ -1275,87 +1356,6 @@
 <pubDate>Wed, 30 Dec 2026 08:25:00 +0000</pubDate>
 <category>Civilian damage</category>
 <description>Ukrinform · The number of people injured in the Russian attack on Kyiv on December 30 has risen to six. · Kyiv</description>
-</item>
-
-<item>
-<title>[Media] Ukraine&#39;s defense industry can produce more weapons than state buys – expert</title>
-<link>https://www.ukrinform.net/rubric-economy/4200201-ukraines-defense-industry-can-produce-more-weapons-than-state-buys-expert.html</link>
-<guid isPermaLink="false">ca46348e4224</guid>
-<pubDate>Wed, 30 Dec 2026 08:14:00 +0000</pubDate>
-<category>Weapons and deliveries</category>
-<description>Ukrinform · Ukraine&#39;s defense industry has expanded so much that it can now produce far more weapons than the state can afford to buy, while European partners are taking a growing interest in Ukrainian military technology.</description>
-</item>
-
-<item>
-<title>[Media] Cherkasy region attacked with Russian ballistic missiles overnight, critical infrastructure facility damaged</title>
-<link>https://www.ukrinform.net/rubric-ato/4200199-cherkasy-region-attacked-with-russian-ballistic-missiles-overnight-critical-infrastructure-facility-damaged.html</link>
-<guid isPermaLink="false">f3608726cd29</guid>
-<pubDate>Wed, 30 Dec 2026 07:58:00 +0000</pubDate>
-<category>Air attacks on Ukraine</category>
-<description>Ukrinform · A critical infrastructure facility was damaged in a Russian ballistic missile attack on the Cherkasy region. · Cherkasy</description>
-</item>
-
-<item>
-<title>[Media] Russian military airfield in Adygea reportedly hit – media</title>
-<link>https://www.ukrinform.net/rubric-ato/4200198-russian-military-airfield-in-adygea-reportedly-hit-media.html</link>
-<guid isPermaLink="false">ba51deab2d33</guid>
-<pubDate>Wed, 30 Dec 2026 07:39:00 +0000</pubDate>
-<category>Strikes in Russia and occupied territory</category>
-<description>Ukrinform · The Khanskaya military airfield in the Republic of Adygea, Russia, which is used by Russian combat aircraft, was reportedly hit overnight on December 30.</description>
-</item>
-
-<item>
-<title>[Media] General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022</title>
-<link>https://kyivindependent.com/general-staff-russia-has-lost-1-713-144-troops-in-ukraine-since-feb-24-2022/</link>
-<guid isPermaLink="false">2387175be84a</guid>
-<pubDate>Wed, 30 Dec 2026 07:23:12 +0000</pubDate>
-<category>Claimed losses</category>
-<description>The Kyiv Independent · Russian forces suffered 2,144 casualties over the past day.</description>
-</item>
-
-<item>
-<title>[Media] War update: 124 clashes on front line over past day, Kostiantynivka and Sloviansk sectors hottest</title>
-<link>https://www.ukrinform.net/rubric-ato/4200190-war-update-124-clashes-on-front-line-over-past-day-kostiantynivka-and-sloviansk-sectors-hottest.html</link>
-<guid isPermaLink="false">aa870e8ece19</guid>
-<pubDate>Wed, 30 Dec 2026 07:20:00 +0000</pubDate>
-<category>Front line changes</category>
-<description>Ukrinform · Over the past day, December 29, a total of 124 combat engagements between the Ukrainian Defense Forces and Russian invaders were recorded along the front line. · Kostiantynivka, Sloviansk</description>
-</item>
-
-<item>
-<title>[Media] Russia loses another 2,144 troops in war against Ukraine</title>
-<link>https://www.ukrinform.net/rubric-ato/4200167-russia-loses-another-2144-troops-in-war-against-ukraine.html</link>
-<guid isPermaLink="false">00238689ce0d</guid>
-<pubDate>Wed, 30 Dec 2026 06:58:00 +0000</pubDate>
-<category>Claimed losses</category>
-<description>Ukrinform · Total combat losses suffered by Russian forces since the start of the full-scale invasion of Ukraine on 24 February 2022 up to 30 December 2026 amount to approximately 1,713,144 personnel, including 2,144 over the past 24 hours.</description>
-</item>
-
-<item>
-<title>[Media] Kyiv missile attack toll rises to four injured</title>
-<link>https://www.ukrinform.net/rubric-ato/4200165-kyiv-missile-attack-toll-rises-to-four-injured.html</link>
-<guid isPermaLink="false">c92884095237</guid>
-<pubDate>Wed, 30 Dec 2026 06:27:00 +0000</pubDate>
-<category>Civilian damage</category>
-<description>Ukrinform · In Kyiv, the number of people injured in the overnight rocket attack has risen to four, including a 14-year-old girl. · Kyiv</description>
-</item>
-
-<item>
-<title>[Operational report] Russia → Ukraine · 124 combat clashes · 6,637 kamikaze drones used · 1,913 shellings</title>
-<link>https://t.me/GeneralStaffZSU/43317</link>
-<guid isPermaLink="false">6e025a55665a</guid>
-<pubDate>Wed, 30 Dec 2026 06:02:07 +0000</pubDate>
-<category>Front activity</category>
-<description>General Staff of the Armed Forces of Ukraine</description>
-</item>
-
-<item>
-<title>[Media] Kharkiv left completely without power, public transport suspended</title>
-<link>https://www.ukrinform.net/rubric-emergencies/4200164-kharkiv-left-completely-without-power-public-transport-suspended.html</link>
-<guid isPermaLink="false">1f7f3cfbc5e0</guid>
-<pubDate>Wed, 30 Dec 2026 05:59:00 +0000</pubDate>
-<category>Infrastructure</category>
-<description>Ukrinform · As a result of Russian strikes, Kharkiv has been left without electricity. · Kharkiv</description>
 </item>
 
 </channel>
